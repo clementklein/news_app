@@ -1,451 +1,7 @@
 {
- "maj": "2026-11-28T12:42:53.113700+00:00",
- "lot": "2026-11-28",
+ "maj": "2026-11-29T12:56:54.119523+00:00",
+ "lot": "2026-11-29",
  "articles": [
-  {
-   "id": "223ef659272d",
-   "cat": "sante",
-   "titre": "ZENITH-FLEX",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4613807/fr/zenith-flex",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-11-19T11:10:03+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "8ab1fb85cfc0",
-   "cat": "sante",
-   "titre": "Décision n° 2026.0214/DC/SEM du 18 novembre 2026 du collège de la Haute Autorité de santé portant refus d’accès précoce de la spécialité DATROWAY (datopotamab déruxtécan)",
-   "resume": "Refus d’accès précoce à la spécialité DATROWAY (datopotamab déruxtécan) dans l'indication « en monothérapie dans le traitement de première ligne des patients adultes atteints d’un cancer du sein triple négatif (CSTN) non résécable ou métastatique qui ne sont pas éligibles à un traitement par inhibit",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4614467/fr/decision-n-2026-0214/dc/sem-du-18-novembre-2026-du-college-de-la-haute-autorite-de-sante-portant-refus-d-acces-precoce-de-la-specialite-datroway-datopotamab-deruxtecan",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-11-20T13:17:54+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "e9b6a1a340ca",
-   "cat": "sante",
-   "titre": "JOBST FARROWWRAP",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4613804/fr/jobst-farrowwrap",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-11-19T11:10:03+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "a314ccda5d57",
-   "cat": "sante",
-   "titre": "Avis n°2026.0066/AC/SED du 18 novembre 2026 du collège de la Haute Autorité de santé relatif au projet d’arrêté modifiant l’arrêté du 6 octobre 2016 limitant la pratique de l’acte de « Rétrécissement de l’orifice atrioventriculaire gauche par dispositif par voie veineuse transcutanée et voie transseptable avec guidage par échographie-doppler par voie transoesophagienne » à certains établissements de santé en application des dispositions de l’article L. 1151-1 du code de la santé publique",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4614366/fr/avis-n2026-0066/ac/sed-du-18-novembre-2026-du-college-de-la-haute-autorite-de-sante-relatif-au-projet-d-arrete-modifiant-l-arrete-du-6-octobre-2016-limitant-la-pratique-de-l-acte-de-retrecissement-de-l-orifice-atrioventriculaire-gauche-par-dispositif-par-voie-veineuse-transcutanee-et-voie-transseptable-avec-guidage-par-echographie-doppler-par-voie-transoesophagienne-a-certains-etablissements-de-sante-en-application-des-dispositions-de-l-article-l-1151-1-du-code-de-la-sante-publique",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-11-20T08:52:24+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "1a0abf122992",
-   "cat": "sante",
-   "titre": "ZENITH SPIRAL-Z",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4613801/fr/zenith-spiral-z",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-11-19T11:10:03+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "5756853b455c",
-   "cat": "sante",
-   "titre": "[Comment] Sacituzumab tirumotecan in previously treated endometrial cancer",
-   "resume": "Endometrial cancer is the most common gynaecological cancer in high-income countries, the sixth most common cancer in women worldwide,1 and one of few cancers for which both the incidence and mortality rate are increasing.2,3 Although 75% of endometrial cancers present with early-stage disease when ",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02250-6/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-21T00:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "60cd18aaeb1d",
-   "cat": "sante",
-   "titre": "ESPRIT BTK",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4613795/fr/esprit-btk",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-11-19T11:10:02+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "ad5443c2cb79",
-   "cat": "sante",
-   "titre": "[Comment] Retraction: Pharmacogenetics of morphine poisoning in a breastfed neonate of a codeine-prescribed mother",
-   "resume": "On Feb 3, 2026, The Lancet published an Expression of Concern1 for a 2006 Case Report by Gideon Koren and colleagues,2 having received new allegations of falsification of toxicological data, authorship issues, and ethical concerns. These new allegations were referred to the Research Integrity Office",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02255-5/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-21T00:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "b749b5039680",
-   "cat": "sante",
-   "titre": "[Comment] Offline: A manifesto for protecting public health",
-   "resume": "Public health institutions are being threatened by political attack. Governments that dislike being held accountable for their public health responsibilities deploy multiple means to undermine these institutions. At the European Public Health Conference, held in Bilbao, Spain, last week, Christina P",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02336-6/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-21T00:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "5f3fc628cc9e",
-   "cat": "sante",
-   "titre": "[World Report] Türkiye's coal industry draws criticism",
-   "resume": "Türkiye, which is cohosting COP31, is one of the world's biggest consumers of coal, with implications for health. Kaya Genc reports from Istanbul.",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02342-1/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-21T00:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "0d12a885a4c2",
-   "cat": "sante",
-   "titre": "[World Report] Mental health in Colombia: the long legacy of armed conflict",
-   "resume": "10 years after a historic peace deal, ongoing fighting, taboos, and lack of capacity are barriers to mental health care. Daniela Díaz Rangel and Amy Booth report.",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02343-3/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-21T00:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "96a5fe4eb67a",
-   "cat": "sante",
-   "titre": "[World Report] Research Focus: Te Poutoko Ora a Kiwa (Centre for Pacific and Global Health)",
-   "resume": "Based at the University of Auckland, the Centre seeks to better understand the intersections between health, climate change, and social inequities. Sima Barmania reports from Auckland.",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02344-5/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-21T00:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "9af5828e2342",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Dominican Republic Emission Reductions Program - P161182 - Sequence No : 11",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026121530483",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "ae7a7f128241",
-   "cat": "economie",
-   "titre": "Project Information Document-Integrated Safeguards Data Sheet - Cameroon-Chad Transport Corridor - P167798",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026132068723",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "e814fb8c690a",
-   "cat": "economie",
-   "titre": "Official Documents- Amendment No. 2 to the Administration Agreement with the Federal Ministry of Finance of Austria for TF074063.pdf",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026092071471",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "d63ad78c9770",
-   "cat": "economie",
-   "titre": "Initial Project Information Document (PID) - Digital Malawi Acceleration Project (DMAP) - P505095",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026094027855",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "a04a92bb1e72",
-   "cat": "economie",
-   "titre": "Environmental and Social Commitment Plan (ESCP) - Bangladesh: Digital Service Transformation for Access and  Resilience  - P511786",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026024019808",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "32f4b5f18f33",
-   "cat": "economie",
-   "titre": "Appraisal Environmental and Social Review Summary (ESRS) - Bangladesh: Digital Service Transformation for Access and  Resilience  - P511786",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026024021018",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "663c55fbcef0",
-   "cat": "economie",
-   "titre": "Turkmenistan - EUROPE AND CENTRAL ASIA - P175131 - COVID-19 Response Project - Audited Financial Statement",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026034034500",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "69c425b259c7",
-   "cat": "economie",
-   "titre": "Official Documents- Amendment No. 11 to the Administration Agreement with the Gates Foundation for TF073724.pdf",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026094531252",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "c6c780802fbe",
-   "cat": "economie",
-   "titre": "Revised  Stakeholder Engagement Plan (SEP) Uganda Health Services Transformation Program (P518373)",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026095582435",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "e762fdb8988b",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Mexico Credit Enhancement Platform for Sustainable and Resilient Transport - P181737 - Sequence No : 2",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026180011595",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "a4a852a00f59",
-   "cat": "economie",
-   "titre": "Initial Project Information Document (PID) - Burundi Youth Employment Project  - P520096",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026004510821",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "f1ab98a10dbe",
-   "cat": "economie",
-   "titre": "Additional Financing Stakeholder Engagement Plan (SEP) - CAR - Emergency Infrastructure and Connectivity Recovery Project - P176450 - AF No: 3",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112026034517628",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-20T05:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "225fa61de12d",
-   "cat": "geopolitique",
-   "titre": "Cisjordanie : les attaques de colons contre les récoltes d’olives atteignent un niveau record",
-   "resume": "Plus de 400 attaques de colons israéliens ayant fait des victimes ou causé des dégâts matériels ont été recensées pendant la récolte des olives cette année en Cisjordanie occupée, un bilan sans précédent, ont alerté vendredi des agences de l’ONU et des organisations humanitaires. Elles dénoncent éga",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159885",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-20T12:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "77daf3efe495",
-   "cat": "geopolitique",
-   "titre": "Multiannual Financial Framework - President Costa’s proposal",
-   "resume": "President of the European Council, António Costa, presented his proposal to reach an agreement on the 2028-2034 Multiannual Financial Framework during a press conference on 21 November 2026.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/21/multiannual-financial-framework-president-costa-s-proposal/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-11-21T10:43:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "de31620dde34",
-   "cat": "geopolitique",
-   "titre": "Maintien de la paix : avec 500 demandes de paternité en suspens, l'ONU accroît la pression sur les États membres",
-   "resume": "Quelque 500 demandes de reconnaissance de paternité ou de pension alimentaire restent en suspens à la suite de cas d’exploitation et d’atteintes sexuelles dans le cadre des opérations de paix. Pour aider les familles à obtenir une réponse, l’ONU précise désormais dans son tableau de bord public quel",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159886",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-20T12:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "4913e17b6cac",
-   "cat": "geopolitique",
-   "titre": "Weekly schedule of President António Costa",
-   "resume": "Weekly schedule of President António Costa, 21-29 November 2026.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/20/weekly-schedule-of-president-antonio-costa/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-11-20T20:15:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "b52b400216fc",
-   "cat": "geopolitique",
-   "titre": "Conflits, El Niño, routes maritimes perturbées : le PAM compte secourir 91 millions de personnes en 2027",
-   "resume": "La faim aiguë touche 266 millions de personnes dans 47 pays, soit plus du double d’il y a dix ans. Les guerres, El Niño et les perturbations du trafic maritime menacent d’alourdir ce bilan. Le Programme alimentaire mondial (PAM) demande plus de 12 milliards de dollars pour secourir 91 millions de pe",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159880",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-20T12:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "a6a214526ba8",
-   "cat": "geopolitique",
-   "titre": "Statement by Eurogroup President Kyriakos Pierrakakis on the nominations for the post of ECB executive board members",
-   "resume": "Eurogroup President issued a statement on the nominations for the post of ECB executive board members.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/20/statement-by-the-eurogroup-president-on-the-nominations-for-the-post-of-ecb-executive-board-members/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-11-20T16:35:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "c5c05c6ce0de",
-   "cat": "geopolitique",
-   "titre": "Rohingyas : après le verdict historique, le Président de l’Assemblée générale réclame justice et réparation",
-   "resume": "Au lendemain de la décision historique de la Cour internationale de Justice (CIJ), qui a reconnu le Myanmar coupable de génocide à l’encontre des Rohingyas, le président de l’Assemblée générale de l’ONU, Khalilur Rahman, s’est rendu vendredi dans les camps de réfugiés de Cox’s Bazar, au Bangladesh. ",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159884",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-20T12:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "65146a16f15b",
-   "cat": "geopolitique",
-   "titre": "Calendrier à venir: 23 novembre - 6 décembre 2026",
-   "resume": "Aperçu des principaux sujets qui seront examinés lors des sessions du Conseil de l'UE au cours des deux prochaines semaines et événements médias à venir.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/20/forward-look-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-11-20T16:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "ceb51e150a56",
-   "cat": "geopolitique",
-   "titre": "Afghanistan : privées de droits, les femmes sont aussi privées de soins",
-   "resume": "Depuis leur retour au pouvoir en 2021, les talibans n’ont cessé de durcir les restrictions visant les femmes et les filles en Afghanistan. Exclues des formations médicales et confrontées à des obstacles croissants pour accéder aux soignants masculins, elles voient leurs possibilités de recevoir des ",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159879",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-20T12:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "b0bb70012fb0",
-   "cat": "geopolitique",
-   "titre": "European Peace Facility: Council mobilises additional €1 billion in new military aid to Ukraine",
-   "resume": "The Council has adopted two decisions mobilising €1 billion of European Peace Facility funds in support of the Armed Forces of Ukraine through the joint procurement of both lethal and non-lethal equipment.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/20/european-peace-facility-council-mobilises-additional-1-billion-in-new-military-aid-to-ukraine/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-11-20T14:50:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "811720164d03",
-   "cat": "geopolitique",
-   "titre": "COP31 : le bras de fer sur les énergies fossiles menace l'accord final",
-   "resume": "Un groupe de pays d’Europe, d’Afrique, d’Amérique latine et du Pacifique rejette le projet d’accord de la COP31 et réclame des engagements plus fermes sur la sortie des combustibles fossiles et le financement climatique. Alors que c'est officiellement le dernier jour du sommet d’Antalya, les divisio",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159882",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-20T12:00:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "80500b37bbaf",
-   "cat": "geopolitique",
-   "titre": "Media advisory - Agriculture and Fisheries Council of 23 November 2026",
-   "resume": "Main agenda items, approximate timing, public sessions and press opportunities.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/20/media-advisory-agriculture-and-fisheries-council-of-23-november-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-11-20T14:30:00+00:00",
-   "lot": "2026-11-21"
-  },
-  {
-   "id": "1ec0c2acedd7",
-   "cat": "jobs",
-   "titre": "2026-18174 - Technicien supérieur de recherche en microbiologie H/F/X",
-   "resume": "Métier : Autres domaines Ingénierie de la recherche/Technicien supérieur de recherche Type de contrat : Contrat à durée déterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en pl",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18174&idOrigine=502&LCID=1036&offerReference=2026-18174",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-11-20T15:14:58+00:00",
-   "lot": "2026-11-21"
-  },
   {
    "id": "9f493727a579",
    "cat": "sante",
@@ -3049,59 +2605,383 @@
    "type_source": "entreprise",
    "publie": "2026-11-28T00:02:03+00:00",
    "lot": "2026-11-28"
+  },
+  {
+   "id": "4a7b7464af9a",
+   "cat": "sante",
+   "titre": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMicm2611165?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-11-28T12:30:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "3a528b643f1f",
+   "cat": "sante",
+   "titre": "Unmatched",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2606463?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-11-28T12:30:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "1c78de111370",
+   "cat": "sante",
+   "titre": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2612255?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-11-28T12:30:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "665304abb524",
+   "cat": "sante",
+   "titre": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2612982?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-11-28T12:30:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "524acc6b4113",
+   "cat": "sante",
+   "titre": "[Correspondence] Indonesia's fires are a health emergency",
+   "resume": "Since July, 2026, fires have burned across Kalimantan, Sumatra, and Papua. By Sept 9, Indonesia's Ministry of Health estimated that smoke had affected 12·5 million people;1 by Nov 2, facilities in seven provinces had recorded 401 586 acute respiratory infections, of which 91 913 were in children age",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02162-8/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-11-28T00:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "0931eaabdef3",
+   "cat": "sante",
+   "titre": "Forecasting, artificial intelligence and methods for epidemic modelling",
+   "resume": "Better methods give better answers. We develop forecasting tools, statistical methods and new ways of using data, including artificial intelligence, so that models can draw the most from imperfect epidemic data and guide decisions […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/project/forecasting-artificial-intelligence-and-methods-for-epidemic-modelling/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-11-27T09:43:39+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "612cce33ea3c",
+   "cat": "sante",
+   "titre": "[Correspondence] Did you say plague?",
+   "resume": "At a time of uncertainty about a death in Russia possibly being caused by pneumonic plague, there is also certainty that plague is not a disease of the past.1",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02143-4/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-11-28T00:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "8d5db09e96cc",
+   "cat": "sante",
+   "titre": "Who infects whom? Transmission in households and individual determinants of infection",
+   "resume": "Households are natural laboratories to study transmission: people share close contacts, and infections can be followed day by day. We develop methods to reconstruct who infected whom, and to measure how age, behaviour, immunity […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/project/who-infects-whom-transmission-in-households-and-individual-determinants-of-infection/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-11-27T09:40:18+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "5731eb15f838",
+   "cat": "sante",
+   "titre": "[Correspondence] The PSMAddition trial in metastatic prostate cancer",
+   "resume": "We read with great interest the report of the phase 3 PSMAddition trial by Scott T Tagawa and colleagues,1 which evaluated [177Lu]Lu-PSMA-617 added to androgen-deprivation therapy (ADT) plus an androgen receptor pathway inhibitor (ARPI) in prostate-specific membrane antigen (PSMA)-positive metastati",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02003-9/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-11-28T00:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "8d08415fdf61",
+   "cat": "sante",
+   "titre": "Modelling immunity and immunisation: who is protected, how well, and for how long?",
+   "resume": "Our protection against infectious diseases comes from past infections, from vaccines and, increasingly, from monoclonal antibodies. We study how well this protection works, how long it lasts and which antibodies matter, and we help […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/project/modelling-immunity-and-immunisation-who-is-protected-how-well-and-for-how-long/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-11-27T09:31:02+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "0c1a7135fef6",
+   "cat": "sante",
+   "titre": "[Correspondence] The PSMAddition trial in metastatic prostate cancer",
+   "resume": "Scott T Tagawa and colleagues report that adding [177Lu]Lu-PSMA-617 to androgen-deprivation therapy plus an androgen receptor pathway inhibitor (ARPI) reduced radiographic progression or death (hazard ratio 0·72; 95% CI 0·58–0·90) in metastatic androgen pathway modulator-naive/sensitive prostate can",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02002-7/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-11-28T00:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "11b75fff9551",
+   "cat": "sante",
+   "titre": "Postdoctoral Position in the Humoral Immunology Unit, Institut Pasteur",
+   "resume": "The Humoral Immunology Unitin the Department of Immunology at the Institut Pasteur (Paris)[1] is seeking a highly motivated postdoctoral researcher. Our laboratory investigates the molecular and functional basis of pathogens-specific B-cell responses, with a particular […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/job/postdoctoral-position-in-the-humoral-immunology-unit-institut-pasteur/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-11-27T09:24:05+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "dee489f28cff",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Integrated Persistent Organic Pollutants (POPs) and Chemical Hotspots Management Project - P178935 - Sequence No : 4",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826195020228",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-29T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "bd5225dd3181",
+   "cat": "economie",
+   "titre": "Bangladesh - SOUTH ASIA- P501274- Host and Rohingya Enhancement of Lives Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112926042030899",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-29T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "41263150b13d",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Real Estate Cadastre and Geospatial Infrastructure Project - P164555",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826191031593",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-29T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "a0caa89bbf23",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Sustainable Agricultural Value-chains Intensification for Growth (SAVIG)  - P513429 - Sequence No : 1",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112926055526699",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-29T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "698aea15cc32",
+   "cat": "economie",
+   "titre": "Iraq - MID EAST,NORTH AFRICA,AFG,PAK- P507282- Iraq Railways Extension and Modernization Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826090033902",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "12be239df498",
+   "cat": "economie",
+   "titre": "Western and Central Africa - WESTERN AND CENTRAL AFRICA- P176932- Digital Transformation for Africa  Western Africa Regional Digital Integration Program SOP1 - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826081579341",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "1b69f8d3152f",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Sri Lanka’s Maternal and Early Childhood Nutrition Services Project - P180886 - Sequence No : 1",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826054533447",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "c9dd27b2e536",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Social Protection Modernization and Economic Inclusion Project - P178878 - Sequence No : 7",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826155517852",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "1e42c422aa7f",
+   "cat": "economie",
+   "titre": "Environmental and Social Commitment Plan (ESCP) Kyrgyz Republic: Rural Sanitation and Fecal Sludge Management Project (P509563)",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826085541479",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "14b865b0bf8f",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Turkmenistan Monitoring Reporting and Verification System for Methane Emissions in the Oil and Gas Sector - P513679",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826071029176",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "6fa149bfb908",
+   "cat": "economie",
+   "titre": "Environmental and Social Commitment Plan (ESCP) Kenya Agriconnect Implementation Support Project  (P517246)",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826150018206",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "642c5684d23d",
+   "cat": "economie",
+   "titre": "Sierra Leone - WESTERN AND CENTRAL AFRICA- P177077- Sierra Leone Digital Transformation Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099112826083541637",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-11-28T05:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "80c5322c32aa",
+   "cat": "geopolitique",
+   "titre": "Haïti : cultiver pour manger, vendre pour revivre après les violences des gangs",
+   "resume": "Chassée de son foyer par les violences des gangs armés, Minouche Frédéric avait tout perdu : ses biens, ses animaux d’élevage et ses moyens de subsistance. Grâce à un programme de production alimentaire d’urgence de la FAO, cette mère de famille haïtienne entrevoit aujourd’hui la possibilité de nour",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159916",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-11-28T12:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "bb17fd08578f",
+   "cat": "geopolitique",
+   "titre": "GPS et radio : la guerre des signaux menace aussi les civils",
+   "resume": "Des convois humanitaires dans les zones de conflit aux avions de ligne et aux navires marchands, la sécurité des déplacements dépend de plus en plus du GPS, de la navigation par satellite et des communications radio. Mais ces signaux sont de plus en plus souvent brouillés ou falsifiés, exposant les ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159895",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-11-28T12:00:00+00:00",
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "7f2cbd8dc321",
+   "cat": "jobs",
+   "titre": "2026-17852 - Responsable du Service Prévention des Risques de l'Institut Pasteur - H/F/X",
+   "resume": "Métier : Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur./Aide technique (Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur.) Type de contrat : Contrat à durée indéterminée Description du poste : Le/la Responsable Service SPR met en œuvre la politique de Prévention des Risques et",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17852&idOrigine=502&LCID=1036&offerReference=2026-17852",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-11-29T00:02:11+00:00",
+   "lot": "2026-11-29"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "The Lancet": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "NEJM": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "ONU Info": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "INSEE": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "OCDE": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "Aidoc": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "HAS guides": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "HAS DM": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-11-28"
+   "derniere_activite": "2026-11-29"
   }
  },
  "sources_silencieuses": [
