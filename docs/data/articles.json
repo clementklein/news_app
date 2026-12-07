@@ -1,331 +1,7 @@
 {
- "maj": "2026-12-06T12:53:20.463807+00:00",
- "lot": "2026-12-06",
+ "maj": "2026-12-07T14:42:06.967219+00:00",
+ "lot": "2026-12-07",
  "articles": [
-  {
-   "id": "4a7b7464af9a",
-   "cat": "sante",
-   "titre": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMicm2611165?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-11-28T12:30:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "3a528b643f1f",
-   "cat": "sante",
-   "titre": "Unmatched",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2606463?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-11-28T12:30:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "1c78de111370",
-   "cat": "sante",
-   "titre": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2612255?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-11-28T12:30:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "665304abb524",
-   "cat": "sante",
-   "titre": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2612982?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-11-28T12:30:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "524acc6b4113",
-   "cat": "sante",
-   "titre": "[Correspondence] Indonesia's fires are a health emergency",
-   "resume": "Since July, 2026, fires have burned across Kalimantan, Sumatra, and Papua. By Sept 9, Indonesia's Ministry of Health estimated that smoke had affected 12·5 million people;1 by Nov 2, facilities in seven provinces had recorded 401 586 acute respiratory infections, of which 91 913 were in children age",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02162-8/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-28T00:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "0931eaabdef3",
-   "cat": "sante",
-   "titre": "Forecasting, artificial intelligence and methods for epidemic modelling",
-   "resume": "Better methods give better answers. We develop forecasting tools, statistical methods and new ways of using data, including artificial intelligence, so that models can draw the most from imperfect epidemic data and guide decisions […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/project/forecasting-artificial-intelligence-and-methods-for-epidemic-modelling/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-11-27T09:43:39+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "612cce33ea3c",
-   "cat": "sante",
-   "titre": "[Correspondence] Did you say plague?",
-   "resume": "At a time of uncertainty about a death in Russia possibly being caused by pneumonic plague, there is also certainty that plague is not a disease of the past.1",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02143-4/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-28T00:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "8d5db09e96cc",
-   "cat": "sante",
-   "titre": "Who infects whom? Transmission in households and individual determinants of infection",
-   "resume": "Households are natural laboratories to study transmission: people share close contacts, and infections can be followed day by day. We develop methods to reconstruct who infected whom, and to measure how age, behaviour, immunity […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/project/who-infects-whom-transmission-in-households-and-individual-determinants-of-infection/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-11-27T09:40:18+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "5731eb15f838",
-   "cat": "sante",
-   "titre": "[Correspondence] The PSMAddition trial in metastatic prostate cancer",
-   "resume": "We read with great interest the report of the phase 3 PSMAddition trial by Scott T Tagawa and colleagues,1 which evaluated [177Lu]Lu-PSMA-617 added to androgen-deprivation therapy (ADT) plus an androgen receptor pathway inhibitor (ARPI) in prostate-specific membrane antigen (PSMA)-positive metastati",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02003-9/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-28T00:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "8d08415fdf61",
-   "cat": "sante",
-   "titre": "Modelling immunity and immunisation: who is protected, how well, and for how long?",
-   "resume": "Our protection against infectious diseases comes from past infections, from vaccines and, increasingly, from monoclonal antibodies. We study how well this protection works, how long it lasts and which antibodies matter, and we help […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/project/modelling-immunity-and-immunisation-who-is-protected-how-well-and-for-how-long/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-11-27T09:31:02+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "0c1a7135fef6",
-   "cat": "sante",
-   "titre": "[Correspondence] The PSMAddition trial in metastatic prostate cancer",
-   "resume": "Scott T Tagawa and colleagues report that adding [177Lu]Lu-PSMA-617 to androgen-deprivation therapy plus an androgen receptor pathway inhibitor (ARPI) reduced radiographic progression or death (hazard ratio 0·72; 95% CI 0·58–0·90) in metastatic androgen pathway modulator-naive/sensitive prostate can",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02002-7/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-11-28T00:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "11b75fff9551",
-   "cat": "sante",
-   "titre": "Postdoctoral Position in the Humoral Immunology Unit, Institut Pasteur",
-   "resume": "The Humoral Immunology Unitin the Department of Immunology at the Institut Pasteur (Paris)[1] is seeking a highly motivated postdoctoral researcher. Our laboratory investigates the molecular and functional basis of pathogens-specific B-cell responses, with a particular […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/job/postdoctoral-position-in-the-humoral-immunology-unit-institut-pasteur/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-11-27T09:24:05+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "dee489f28cff",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Integrated Persistent Organic Pollutants (POPs) and Chemical Hotspots Management Project - P178935 - Sequence No : 4",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826195020228",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-29T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "bd5225dd3181",
-   "cat": "economie",
-   "titre": "Bangladesh - SOUTH ASIA- P501274- Host and Rohingya Enhancement of Lives Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112926042030899",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-29T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "41263150b13d",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - Real Estate Cadastre and Geospatial Infrastructure Project - P164555",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826191031593",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-29T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "a0caa89bbf23",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Sustainable Agricultural Value-chains Intensification for Growth (SAVIG)  - P513429 - Sequence No : 1",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112926055526699",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-29T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "698aea15cc32",
-   "cat": "economie",
-   "titre": "Iraq - MID EAST,NORTH AFRICA,AFG,PAK- P507282- Iraq Railways Extension and Modernization Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826090033902",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "12be239df498",
-   "cat": "economie",
-   "titre": "Western and Central Africa - WESTERN AND CENTRAL AFRICA- P176932- Digital Transformation for Africa  Western Africa Regional Digital Integration Program SOP1 - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826081579341",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "1b69f8d3152f",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Sri Lanka’s Maternal and Early Childhood Nutrition Services Project - P180886 - Sequence No : 1",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826054533447",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "c9dd27b2e536",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Social Protection Modernization and Economic Inclusion Project - P178878 - Sequence No : 7",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826155517852",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "1e42c422aa7f",
-   "cat": "economie",
-   "titre": "Environmental and Social Commitment Plan (ESCP) Kyrgyz Republic: Rural Sanitation and Fecal Sludge Management Project (P509563)",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826085541479",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "14b865b0bf8f",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - Turkmenistan Monitoring Reporting and Verification System for Methane Emissions in the Oil and Gas Sector - P513679",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826071029176",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "6fa149bfb908",
-   "cat": "economie",
-   "titre": "Environmental and Social Commitment Plan (ESCP) Kenya Agriconnect Implementation Support Project  (P517246)",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826150018206",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "642c5684d23d",
-   "cat": "economie",
-   "titre": "Sierra Leone - WESTERN AND CENTRAL AFRICA- P177077- Sierra Leone Digital Transformation Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099112826083541637",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-11-28T05:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "80c5322c32aa",
-   "cat": "geopolitique",
-   "titre": "Haïti : cultiver pour manger, vendre pour revivre après les violences des gangs",
-   "resume": "Chassée de son foyer par les violences des gangs armés, Minouche Frédéric avait tout perdu : ses biens, ses animaux d’élevage et ses moyens de subsistance. Grâce à un programme de production alimentaire d’urgence de la FAO, cette mère de famille haïtienne entrevoit aujourd’hui la possibilité de nour",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159916",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-28T12:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "bb17fd08578f",
-   "cat": "geopolitique",
-   "titre": "GPS et radio : la guerre des signaux menace aussi les civils",
-   "resume": "Des convois humanitaires dans les zones de conflit aux avions de ligne et aux navires marchands, la sécurité des déplacements dépend de plus en plus du GPS, de la navigation par satellite et des communications radio. Mais ces signaux sont de plus en plus souvent brouillés ou falsifiés, exposant les ",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/11/1159895",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-11-28T12:00:00+00:00",
-   "lot": "2026-11-29"
-  },
-  {
-   "id": "7f2cbd8dc321",
-   "cat": "jobs",
-   "titre": "2026-17852 - Responsable du Service Prévention des Risques de l'Institut Pasteur - H/F/X",
-   "resume": "Métier : Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur./Aide technique (Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur.) Type de contrat : Contrat à durée indéterminée Description du poste : Le/la Responsable Service SPR met en œuvre la politique de Prévention des Risques et",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17852&idOrigine=502&LCID=1036&offerReference=2026-17852",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-11-29T00:02:11+00:00",
-   "lot": "2026-11-29"
-  },
   {
    "id": "dda8ade1132d",
    "cat": "sante",
@@ -2641,59 +2317,419 @@
    "type_source": "organisation",
    "publie": "2026-12-04T08:25:00+00:00",
    "lot": "2026-12-06"
+  },
+  {
+   "id": "566e2b3cabd9",
+   "cat": "sante",
+   "titre": "The National Clinical Research Program: a new chapter for clinical research in Brazil",
+   "resume": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04788-7 The National Clinical Research Program: a new chapter for clinical research in Brazil",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04788-7",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-07T00:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "19a1f1169f5e",
+   "cat": "sante",
+   "titre": "Hugo Raimundo-Bernard",
+   "resume": "Sorry, this entry is only available in FR.",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/member/hugo-raimundo-bernard/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-07T12:15:07+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "3e081fb5cdcd",
+   "cat": "sante",
+   "titre": "Décision n° 2026.0224/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé prenant acte de la renonciation à l’accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
+   "resume": "Décision n° 2026.0224/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé prenant acte de la renonciation à l’accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4630048/fr/decision-n-2026-0224/dc/sevoqss-du-26-novembre-2026-du-college-de-la-haute-autorite-de-sante-prenant-acte-de-la-renonciation-a-l-accreditation-de-la-qualite-de-la-pratique-professionnelle-des-medecins-et-des-equipes-medicales",
+   "source": "HAS bulletin officiel",
+   "type_source": "organisation",
+   "publie": "2026-12-07T09:15:01+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "cc9747d5b41e",
+   "cat": "sante",
+   "titre": "Acute infections and long-term conditions",
+   "resume": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04779-8 Drawing on common mechanisms underlying the relationship between acute infections and long-term health conditions, this Perspective highlights the need for clinical guidelines and health systems to take an integrated",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04779-8",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-07T00:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "e5eb36143782",
+   "cat": "sante",
+   "titre": "Décision n° 2026.0218/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
+   "resume": "Décision n° 2026.0218/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4630041/fr/decision-n-2026-0218/dc/sevoqss-du-26-novembre-2026-du-college-de-la-haute-autorite-de-sante-portant-accreditation-de-la-qualite-de-la-pratique-professionnelle-des-medecins-et-des-equipes-medicales",
+   "source": "HAS bulletin officiel",
+   "type_source": "organisation",
+   "publie": "2026-12-07T08:57:41+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "e5c81ba8790c",
+   "cat": "sante",
+   "titre": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial",
+   "resume": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04763-2 Adeno-associated virus gene therapy targeting the ear inner hair cells showed no dose-limiting toxicities and led to hearing improvements in eight participants, at 26 weeks of follow-up.",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04763-2",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-07T00:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "cadddf540772",
+   "cat": "sante",
+   "titre": "Décision n° 2026.0219/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
+   "resume": "Décision n° 2026.0219/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4630026/fr/decision-n-2026-0219/dc/sevoqss-du-26-novembre-2026-du-college-de-la-haute-autorite-de-sante-portant-accreditation-de-la-qualite-de-la-pratique-professionnelle-des-medecins-et-des-equipes-medicales",
+   "source": "HAS bulletin officiel",
+   "type_source": "organisation",
+   "publie": "2026-12-07T08:36:47+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "c76ebc5a7acf",
+   "cat": "sante",
+   "titre": "[Correspondence] LatAm-FINGERS: from evidence to equitable implementation",
+   "resume": "Crivelli and colleagues provide landmark evidence that a culturally adapted multidomain intervention improves cognitive performance among Latin American populations at increased dementia risk.1 The magnitude of the cognitive effect was notable relative to earlier multidomain trials in high-income co",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01992-6/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-05T00:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "cb64807da87f",
+   "cat": "sante",
+   "titre": "[Correspondence] LatAm-FINGERS: from evidence to equitable implementation – Authors' reply",
+   "resume": "We thank Barbosa and colleagues for their thoughtful comments on LatAm-FINGERS1 and agree that translating efficacy into equitable access is an essential next challenge. However, the distinction between a randomised controlled trial and health-system delivery is important. Implementation will have i",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02288-9/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-05T00:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "68a0e9ba74d5",
+   "cat": "sante",
+   "titre": "[Department of Error] Department of Error",
+   "resume": "Briggs AM, Bowden JL, Risberg MA, et al. Strengthening health systems to prioritise, provide care, and prevent osteoarthritis: a roadmap for global health policy. Lancet 2026; 408: 2475–92—In this Health Policy, the colours of the key representing the prevalence per 100 000 people in figure 1 have b",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02451-7/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-05T00:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "a10255dccded",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Nurek Hydropower Rehabilitation Project Phase 2 - P173804 - Sequence No : 13",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120626213593560",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "ed7a9bbdffca",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - The Resilient Kerala Program - P174778 - Sequence No : 12",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726014019646",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "2eee13a08692",
+   "cat": "economie",
+   "titre": "Madagascar - EASTERN AND SOUTHERN AFRICA- P178701- Digital and Energy Connectivity for Inclusion in Madagascar Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726040515720",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "e02744f56078",
+   "cat": "economie",
+   "titre": "Kenya - EASTERN AND SOUTHERN AFRICA- P509738- Kenya Watershed Services Improvement Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726055030047",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "c3950c66e6a0",
+   "cat": "economie",
+   "titre": "Bangladesh - SOUTH ASIA- P170688- Bangladesh Private Investment  and  Digital Entrepreneurship Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726065067683",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "c45ff6c12e80",
+   "cat": "economie",
+   "titre": "Angola - EASTERN AND SOUTHERN AFRICA- P180693- Angola Digital Acceleration Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726050025500",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "df2cafe4fe1b",
+   "cat": "economie",
+   "titre": "Kyrgyz Republic - EUROPE AND CENTRAL ASIA- P177871- Electricity Sector Modernization and Sustainability Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726055083596",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "e914a625c2e1",
+   "cat": "economie",
+   "titre": "China - EAST ASIA AND PACIFIC- P162178- China Food Safety Improvement Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726042589243",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "17c41d9558bc",
+   "cat": "economie",
+   "titre": "Niger - WESTERN AND CENTRAL AFRICA- P167543- Niger: Smart Villages for rural growth and digital inclusion - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726050523611",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "c6bf84561948",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Albania National Water Supply and Sanitation Sector Modernization Program - P170891 - Sequence No : 9",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726051526242",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "04a54dd7d67e",
+   "cat": "economie",
+   "titre": "Djibouti - MID EAST,NORTH AFRICA,AFG,PAK- P180696- Economic and Financial Governance Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726072025751",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "c6558874dade",
+   "cat": "economie",
+   "titre": "Congo, Democratic Republic of - EASTERN AND SOUTHERN AFRICA- P168756- DRC Multisectoral Nutrition and Health Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099120726033512312",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-07T05:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "bb1eed74d7e8",
+   "cat": "geopolitique",
+   "titre": "Lac Baïkal : un observatoire du changement climatique",
+   "resume": "Le lac Baïkal, véritable mer intérieure dans le sud de la Sibérie, s’invite à des milliers de kilomètres de ses rives, au siège new-yorkais des Nations Unies. Une exposition artistique consacrée au plus profond et plus ancien lac du monde, qui renferme à lui seul près d’un cinquième des réserves d’e",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159939",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-06T12:00:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "75209e97b5d5",
+   "cat": "geopolitique",
+   "titre": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
+   "resume": "The Council has agreed its position on the European Social Security Pass (ESSPASS), which will enable EU citizens to request, store and present their social security documents digitally.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/esspass-council-backs-digital-social-security-documents-to-facilitate-free-movement-in-the-eu/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-07T10:55:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "2733c05af663",
+   "cat": "geopolitique",
+   "titre": "Press briefing - Transport, Telecommunications and Energy Council (Energy) of 10 December and Environment Council of 11 December 2026",
+   "resume": "The press briefing ahead of the upcoming Transport, Telecommunications and Energy Council (Energy) and Environment Council will take place on Tuesday, 8 December 2026 at 12.45.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/press-briefing-transport-telecommunications-and-energy-council-energy-of-10-december-and-environment-council-of-11-december-2026/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-07T10:36:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "557ef7b53c69",
+   "cat": "geopolitique",
+   "titre": "Adoption par le Conseil de nouvelles règles visant à moderniser la législation de l'UE relative aux matériels de reproduction des végétaux",
+   "resume": "Le Conseil adopte formellement une nouvelle réglementation actualisant les règles de l'UE relatives à la production et à la commercialisation des matériels de reproduction des végétaux.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/council-adopts-new-rules-to-modernise-eu-legislation-on-plant-reproductive-material/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-07T08:50:00+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "2f49b5753e4e",
+   "cat": "jobs",
+   "titre": "2026-18071 - Chargé·e du référentiel et de la planification maintenance - H/F/X",
+   "resume": "Métier : Batiment process/Technicien supérieur (Batiment process) Type de contrat : Contrat à durée déterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Paris (15è arron",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18071&idOrigine=502&LCID=1036&offerReference=2026-18071",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-07T13:04:56+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "30386284cf70",
+   "cat": "jobs",
+   "titre": "2026-18301 - Médecin H/F/X - Centre de Santé (infectiologie)",
+   "resume": "Métier : Medecin/Cadre médical (Medecin) Type de contrat : Contrat à durée indéterminée Description du poste : Le Centre médical de l'Institut Pasteur est un centre de santé ouvert au grand public. Médecins généralistes et spécialistes proposent une offre de soins à destination des voyageurs (vaccin",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18301&idOrigine=502&LCID=1036&offerReference=2026-18301",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-07T10:16:15+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "3aed91178743",
+   "cat": "jobs",
+   "titre": "2026-17058 - Ingénieur système Linux H/F/X",
+   "resume": "Métier : Informatique/Ingénieur technique confirmé (Informatique) Type de contrat : Contrat à durée indéterminée Description du poste : 🔬 L'Institut Pasteur, Institut de recherche Interdisciplinaire et International, contribue depuis plus de 130 ans à l'histoire de la science, de la médecine et de l",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17058&idOrigine=502&LCID=1036&offerReference=2026-17058",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-07T00:01:54+00:00",
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "7f2cbd8dc321",
+   "cat": "jobs",
+   "titre": "2026-17852 - Responsable du Service Prévention des Risques de l'Institut Pasteur - H/F/X",
+   "resume": "Métier : Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur./Aide technique (Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur.) Type de contrat : Contrat à durée indéterminée Description du poste : Le/la Responsable Service SPR met en œuvre la politique de Prévention des Risques et",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17852&idOrigine=502&LCID=1036&offerReference=2026-17852",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-04T16:40:35+00:00",
+   "lot": "2026-12-07"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-06"
+   "derniere_activite": "2026-12-07"
   }
  },
  "sources_silencieuses": [
