@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-09T17:38:35.654286+00:00",
- "lot": "2026-12-09",
+ "maj": "2026-12-10T19:14:44.928965+00:00",
+ "lot": "2026-12-10",
  "articles": [
   {
    "id": "02e0a53099de",
@@ -2761,59 +2761,527 @@
    "type_source": "entreprise",
    "publie": "2026-12-09T14:27:19+00:00",
    "lot": "2026-12-09"
+  },
+  {
+   "id": "f78c4b194613",
+   "cat": "sante",
+   "titre": "Targeting inflammation to intercept lung precancers",
+   "resume": "Nature Medicine, Published online: 10 December 2026; doi:10.1038/s41591-026-04753-4 Multi-omics tissue profiling implicates inflammatory signaling in early lung carcinogenesis, while a phase 2 trial tests IL-1β blockade in patients with high-risk lung nodules; together, the results suggest a rationa",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04753-4",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-10T00:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "aa566855b9c3",
+   "cat": "sante",
+   "titre": "Coronary-Artery Bypass Grafting",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 23, Page 2344-2357, December 10, 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMra2516382?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-09T10:11:37+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "b4e3d2bfa9f8",
+   "cat": "sante",
+   "titre": "QuickStats: Percentage of Residential Care Communities That Use Electronic Health Records, by Number of Beds - United States, 2018, 2020, 2022, and 2025",
+   "resume": "This report describes the percentage of residential care communities that use electronic health records.",
+   "limite": 0,
+   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767037",
+   "source": "CDC - MMWR",
+   "type_source": "institution",
+   "publie": "2026-12-10T18:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "b7a43b5d7681",
+   "cat": "sante",
+   "titre": "Genomes and genetics department and Microbiology deparment joint seminar : Professor Rotem Sorek “The immune system of bacteria: new horizons”",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/event/genomes-and-genetics-department-and-microbiology-deparment-joint-seminar-professor-rotem-sorek-the-immune-system-of-bacteria-new-horizons/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-10T16:32:08+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "98ee887ea875",
+   "cat": "sante",
+   "titre": "Décision n° 2026.0238/DC/SG du 10 décembre 2026 du collège de la Haute Autorité de santé relative aux conditions générales de passation des contrats, conventions et marchés",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4632490/fr/decision-n-2026-0238/dc/sg-du-10-decembre-2026-du-college-de-la-haute-autorite-de-sante-relative-aux-conditions-generales-de-passation-des-contrats-conventions-et-marches",
+   "source": "HAS bulletin officiel",
+   "type_source": "organisation",
+   "publie": "2026-12-10T13:16:52+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "ea114bfbd6a6",
+   "cat": "sante",
+   "titre": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results",
+   "resume": "Nature Medicine, Published online: 10 December 2026; doi:10.1038/s41591-026-04780-1 In an interim analysis of the phase 2 Can-Prevent-Lung trial, the IL-1β-neutralizing antibody canakinumab was well tolerated and altered lung nodule trajectories in 10 of 15 patients with persistent or progressive lu",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04780-1",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-10T00:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "be11b04b6055",
+   "cat": "sante",
+   "titre": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 23, Page 2384-2386, December 10, 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2612946?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-09T10:11:37+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "470e0e7127ae",
+   "cat": "sante",
+   "titre": "Severe Pertussis - United States, 2016-2024",
+   "resume": "This report describes the percentage of patients with pertussis who were hospitalized.",
+   "limite": 0,
+   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036",
+   "source": "CDC - MMWR",
+   "type_source": "institution",
+   "publie": "2026-12-10T18:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "d80ee302e8c3",
+   "cat": "sante",
+   "titre": "Olivier Schaetzle",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/member/olivier-schaetzle/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-10T13:55:34+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "9cf0ec04eb6c",
+   "cat": "sante",
+   "titre": "Décision n° 2026.0227/DC/SESPEV du 3 décembre 2026 du collège de la Haute Autorité de santé portant adoption des recommandations vaccinales intitulées « Stratégie vaccinale contre l’encéphalite à tiques chez les personnes à risque d’exposition au virus de l’encéphalite à tiques »",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4632429/fr/decision-n-2026-0227/dc/sespev-du-3-decembre-2026-du-college-de-la-haute-autorite-de-sante-portant-adoption-des-recommandations-vaccinales-intitulees-strategie-vaccinale-contre-l-encephalite-a-tiques-chez-les-personnes-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques",
+   "source": "HAS bulletin officiel",
+   "type_source": "organisation",
+   "publie": "2026-12-10T10:18:39+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "93e68ed44580",
+   "cat": "sante",
+   "titre": "Single-cell and spatial transcriptomic atlas of skin pathological niches",
+   "resume": "Nature Medicine, Published online: 10 December 2026; doi:10.1038/s41591-026-04738-3 A spatially resolved single-cell and spatial transcriptomic atlas of 3.7 million skin cells reveals 26 skin niches correlating with histopathological features in health and disease.",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04738-3",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-10T00:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "0cb5119a177b",
+   "cat": "sante",
+   "titre": "Functional Coronary Angiography in STEMI",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 23, Page 2387-2388, December 10, 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2613283?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-09T10:11:37+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "2985d3a1b581",
+   "cat": "economie",
+   "titre": "Frank Elderson: Interview with Milano Finanza",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "source": "BCE - communiqués",
+   "type_source": "institution",
+   "publie": "2026-12-10T07:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "825ff3c93440",
+   "cat": "economie",
+   "titre": "En centre d’hébergement, à l’hôtel ou sans abri : 343 000 personnes sans domicile au printemps 2025",
+   "resume": "Au printemps 2025, 343 000 personnes sont sans domicile en France métropolitaine. L’enquête auprès des personnes fréquentant des services d’aide, dite « Sans Domicile », permet de mieux connaître la situation de celles vivant dans les agglomérations de 5 000 habitants ou plus. Au total, 332 000 pers",
+   "limite": 0,
+   "lien": "https://www.insee.fr/fr/statistiques/9182850",
+   "source": "INSEE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T16:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "19f085754b6e",
+   "cat": "economie",
+   "titre": "Modèle de Convention fiscale concernant le revenu et la fortune 2025 (version complète)",
+   "resume": "Cette publication est la 11e édition de la version complète du Modèle de Convention fiscale concernant le revenu et la fortune de l’OCDE, un texte de référence essentiel utilisé par les Membres et non Membres de l’OCDE comme base pour la négociation, l’application et l’interprétation des conventions",
+   "limite": 0,
+   "lien": "https://www.oecd.org/fr/publications/modele-de-convention-fiscale-concernant-le-revenu-et-la-fortune-2025-version-complete_f5dea3b0-fr.html",
+   "source": "OCDE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T23:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "32d98fc10f67",
+   "cat": "economie",
+   "titre": "Madagascar - EASTERN AND SOUTHERN AFRICA- P178701- Digital and Energy Connectivity for Inclusion in Madagascar Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026012010969",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "18fd921a7a11",
+   "cat": "economie",
+   "titre": "Cambodia - EAST ASIA AND PACIFIC- P163264- Cambodia Agricultural Sector Diversification Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026030523712",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "4c08602fbc88",
+   "cat": "economie",
+   "titre": "Environmental and Social Commitment Plan (ESCP) - Digital Malawi Acceleration Project (DMAP) - P505095",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026074022351",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "624fa952ca1c",
+   "cat": "economie",
+   "titre": "Tajikistan - EUROPE AND CENTRAL ASIA- P177475- Learning Environment ? Foundation of Quality Education - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026080515592",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "ff600f594515",
+   "cat": "economie",
+   "titre": "Guinea-Bissau - WESTERN AND CENTRAL AFRICA- P179509- Guinea-Bissau Human Capital Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026102514859",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "931b1ec70d8b",
+   "cat": "economie",
+   "titre": "Official Documents- Disbursement and Financial Information Letter for Grant TF0D3240.pdf",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026115037852",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "e598a37924e8",
+   "cat": "economie",
+   "titre": "Initial Project Information Document (PID) - DRC Improve Access Resilience and quAlity Primary Health Care (IMARA-PHC) Project using the Multi-phase Programmatic Approach - P518709",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026055526491",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "8f4529ae9879",
+   "cat": "economie",
+   "titre": "Uzbekistan - EUROPE AND CENTRAL ASIA- P176060- Clean Energy for Buildings in Uzbekistan - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026061573066",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "3aa1a28ad920",
+   "cat": "economie",
+   "titre": "Nigeria - WESTERN AND CENTRAL AFRICA- P170664- Adolescent Girls Initiative for Learning and Empowerment - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121026070033942",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-10T05:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "9a7a9cd66af6",
+   "cat": "geopolitique",
+   "titre": "En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l’invasion russe",
+   "resume": "Le nombre de civils tués ou blessés dans les territoires contrôlés par Kiev a bondi de 76 % en un an, selon un nouveau rapport des Nations Unies publié mercredi. La multiplication des attaques de drones et des bombardements, conjuguée à l’intensification des frappes contre les infrastructures énergé",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159987",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-09T12:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "95799f60cb47",
+   "cat": "geopolitique",
+   "titre": "Media advisory - Environment Council of 11 December 2026",
+   "resume": "Main agenda items, approximate timing, public sessions and press opportunities.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T16:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "2fb6c37bb08c",
+   "cat": "geopolitique",
+   "titre": "Du Soudan à l’Ukraine, l’ONU alerte sur l’aggravation des violences contre les civils",
+   "resume": "À la veille de la journée internationale des droits de l’homme, le chef des droits humains à l'ONU dénonce l’intensification des violences dans plusieurs zones de conflit. Au Soudan, en particulier, la sophistication croissante des drones fait craindre une escalade comparable à celle observée en Ukr",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159981",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-09T12:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "f7cdceb2451a",
+   "cat": "geopolitique",
+   "titre": "Eurogroup statement on the draft budgetary plans for 2027",
+   "resume": "The Eurogroup issued a statement on the draft budgetary plans for 2027. The statement reiterated that economic activity in 2026 exceeded expectations, supported by sustained consumption, public investment, exports and strong labour markets. It also highlighted that prudent fiscal policies are necess",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T16:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "b1cedb2ee86d",
+   "cat": "geopolitique",
+   "titre": "Mozambique : une nouvelle flambée de violences déplace des dizaines de milliers de personnes",
+   "resume": "Près de 55 000 personnes ont été contraintes de fuir leur domicile dans le nord du Mozambique entre le 28 novembre et le 7 décembre, à la suite d’une série d’attaques attribuées à des groupes armés non étatiques. Les violences, qui touchent plusieurs districts de la province de Cabo Delgado, ont éga",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159982",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-09T12:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "b742d64fe7f8",
+   "cat": "geopolitique",
+   "titre": "Macroeconomic dialogue with the social partners on 10 December 2026",
+   "resume": "The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chosen by the Irish Presidency: “Adapting Europe’s Economy to Demographic Change: Lab",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T13:55:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "0cbfeb2d42a0",
+   "cat": "geopolitique",
+   "titre": "Paludisme : les décès repartent à la hausse, la lutte menacée par le manque de financements",
+   "resume": "Le paludisme a fait 634.000 morts dans le monde en 2025, soit environ 6.000 de plus qu’en 2024, tandis que le nombre de cas a également progressé, atteignant 287 millions. Dans son dernier rapport publié mercredi, l’Organisation mondiale de la santé (OMS) met en garde contre un ralentissement, voire",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159980",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-09T12:00:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "23dd7c30ba70",
+   "cat": "geopolitique",
+   "titre": "Press briefing - Foreign Affairs Council of 14 December 2026",
+   "resume": "Press briefing ahead of the upcoming Foreign Affairs Council will take place on Friday, 11 December 2026 at 16.15.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/press-briefing-foreign-affairs-council-of-14-december-2026/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T12:44:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "7b3dba1d88d2",
+   "cat": "geopolitique",
+   "titre": "Conseil européen des 17 et 18 décembre: déclaration de la porte-parole du président du Conseil européen",
+   "resume": "Déclaration de la porte-parole du président du Conseil européen.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T12:38:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "50f419f43fab",
+   "cat": "geopolitique",
+   "titre": "Électricité abordable: le Conseil arrête sa position sur les redevances de réseau",
+   "resume": "Le Conseil a arrêté sa position de négociation sur la proposition de règlement relatif aux redevances de réseau, qui vise à réduire les coûts du système et à favoriser l'électrification et la numérisation.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T11:32:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "1f61947ea9ce",
+   "cat": "geopolitique",
+   "titre": "Agriculture biologique: le Conseil adopte des règles actualisées visant à simplifier les exigences et soutenir les producteurs de l'UE",
+   "resume": "Le Conseil adopte des règles actualisées en matière de production, d'étiquetage, de certification et de commerce des produits biologiques. L'objectif est de soutenir la compétitivité du secteur biologique de l'UE tout en maintenant des normes élevées et en préservant la confiance des consommateurs.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T10:18:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "5aaeb1179317",
+   "cat": "geopolitique",
+   "titre": "Methane regulation: Council greenlights updated import rules to safeguard security of supply",
+   "resume": "Methane regulation: Councils greenlights updated import rules to safeguard security of supply.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-10T10:15:00+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "0de4b210205d",
+   "cat": "jobs",
+   "titre": "2026-18276 - Chargé de projets scientifiques internationaux - H/F/X",
+   "resume": "Métier : Pilotage/Cadre administratif confirmé (Pilotage) Type de contrat : Contrat à durée déterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Paris (15è arrondissemen",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18276&idOrigine=502&LCID=1036&offerReference=2026-18276",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-10T17:14:41+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "46e309fcb081",
+   "cat": "jobs",
+   "titre": "2026-18329 - Technicien de maintenance des équipements scientifiques H/F/X",
+   "resume": "Métier : Batiment process/Technicien supérieur (Batiment process) Type de contrat : Contrat à durée indéterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Paris (15è arr",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18329&idOrigine=502&LCID=1036&offerReference=2026-18329",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-10T15:33:16+00:00",
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "1dd9a2895928",
+   "cat": "jobs",
+   "titre": "2026-18302 - Technicien de recherche H/F/X",
+   "resume": "Métier : Autres domaines Ingénierie de la recherche/Technicien supérieur de recherche Type de contrat : Contrat à durée déterminée Description du poste : Sur la base des concepts originaux déjà générés, l'unité \" Réservoirs viraux et contrôle immunitaire\" met en œuvre des études pilotes précliniques",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18302&idOrigine=502&LCID=1036&offerReference=2026-18302",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-10T14:34:07+00:00",
+   "lot": "2026-12-10"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-09"
+   "derniere_activite": "2026-12-10"
   }
  },
  "sources_silencieuses": [
