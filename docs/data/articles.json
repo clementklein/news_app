@@ -1,439 +1,7 @@
 {
- "maj": "2026-12-12T19:18:04.634567+00:00",
- "lot": "2026-12-12",
+ "maj": "2026-12-13T18:50:42.370712+00:00",
+ "lot": "2026-12-13",
  "articles": [
-  {
-   "id": "d12dc2060ff6",
-   "cat": "sante",
-   "titre": "Don’t leave public health leaders isolated and exposed",
-   "resume": "Nature Medicine, Published online: 04 December 2026; doi:10.1038/s41591-026-04778-9 Health officials need support when political decisions conflict with scientific advice.",
-   "limite": 0,
-   "lien": "https://www.nature.com/articles/s41591-026-04778-9",
-   "source": "Nature Medicine",
-   "type_source": "revue",
-   "publie": "2026-12-04T00:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "c0492223b443",
-   "cat": "sante",
-   "titre": "DSCB Dpt – Christmas Seminar “The Biodiversity Crisis : Facts, Consequences & Solutions ” by Emmanuelle PORCHER",
-   "resume": "Invited speaker : Emmanuelle PORCHER, Ph.D. Centre d’Écologie et des Sciences de la Conservation, Muséum National d’Histoire Naturelle, CNRS, SU, Paris, France Hosted by : Cécile Peltekian & Romain Levayer Short Biograpgy: Emmanuelle Porcher […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/event/dscb-dpt-christmas-seminar-the-biodiversity-crisis-facts-consequences-solutions-by-emmanuelle-porcher/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-04T17:21:49+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "7077af5a5c99",
-   "cat": "sante",
-   "titre": "Recueillir et prendre en compte le point de vue des personnes en situation de grande précarité",
-   "resume": "Ce guide fournit aux professionnels des méthodes et conseils pratiques pour la mise en œuvre de la démarche de recueil et de prise en compte du point de vue des personnes en situation de grande précarité.",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4627153/fr/recueillir-et-prendre-en-compte-le-point-de-vue-des-personnes-en-situation-de-grande-precarite",
-   "source": "HAS guides",
-   "type_source": "organisation",
-   "publie": "2026-12-03T15:49:53+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "b175ac31fa80",
-   "cat": "sante",
-   "titre": "Post-CAR T enterocolitis and the risks of living drugs",
-   "resume": "Nature Medicine, Published online: 04 December 2026; doi:10.1038/s41591-026-04769-w Enterocolitis following treatment with ciltacabtagene autoleucel highlights the potential risks of persistent CAR T cells, in which tissue inflammation and clonal evolution challenge the assumption that long-term per",
-   "limite": 0,
-   "lien": "https://www.nature.com/articles/s41591-026-04769-w",
-   "source": "Nature Medicine",
-   "type_source": "revue",
-   "publie": "2026-12-04T00:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "ea5aa9e445de",
-   "cat": "sante",
-   "titre": "Chengyao Zhang",
-   "resume": "x",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/member/chengyao-zhang/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-04T10:44:06+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "df71e7702b90",
-   "cat": "sante",
-   "titre": "[World Report] Remembering Sabra and Shatila",
-   "resume": "The scale of the killing of Palestinian refugees and Lebanese civilians in 1982 was exposed by health workers. Saleyha Ahsan reports.",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02447-5/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-05T00:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "36ad0f2740c2",
-   "cat": "sante",
-   "titre": "HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs - Penobscot County, Maine, 2023-2026",
-   "resume": "This report describes community interventions during an outbreak of HIV infections among people who inject drugs in Maine.",
-   "limite": 0,
-   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974",
-   "source": "CDC - MMWR",
-   "type_source": "institution",
-   "publie": "2026-12-03T18:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "00085a36e99c",
-   "cat": "sante",
-   "titre": "Pourya Toranj Simin",
-   "resume": "x",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/member/elizabeth-goult/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-04T10:40:13+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "d70788e845c3",
-   "cat": "sante",
-   "titre": "[Perspectives] Ramani Atkuri: a forever optimist in rural India",
-   "resume": "“The fact that we do not invest enough in public health services is well known”, notes Ramani Atkuri, an independent public health physician based in Bangalore, India. “When health-care access is already difficult due to distance and poor connectivity, and the public hospital is poorly equipped and ",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02416-5/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-05T00:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "586117199f2e",
-   "cat": "sante",
-   "titre": "Charlotte Burgers",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/member/charlotte-burgers/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-04T10:29:22+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "60b684d346cb",
-   "cat": "sante",
-   "titre": "[Perspectives] A call for activism and health justice",
-   "resume": "In May, 2026, The Lancet announced the formation of a Commission on activism and health. Describing the need for this work, Rochelle A Burgess and colleagues noted: “Given the irrefutable influences of power and political and commercial interests in all areas of health, activism should be seen by me",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02417-7/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-05T00:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "f2a2ca651db6",
-   "cat": "sante",
-   "titre": "Author Correction: Anti-LAG-3 with or without anti-PD-1 in recurrent glioblastoma: a phase 1 trial",
-   "resume": "Nature Medicine, Published online: 03 December 2026; doi:10.1038/s41591-026-04815-7 Author Correction: Anti-LAG-3 with or without anti-PD-1 in recurrent glioblastoma: a phase 1 trial",
-   "limite": 0,
-   "lien": "https://www.nature.com/articles/s41591-026-04815-7",
-   "source": "Nature Medicine",
-   "type_source": "revue",
-   "publie": "2026-12-03T00:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "107afbc3ab7a",
-   "cat": "economie",
-   "titre": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "source": "BCE - communiqués",
-   "type_source": "institution",
-   "publie": "2026-12-04T13:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "b4388548771b",
-   "cat": "economie",
-   "titre": "Les entreprises en France",
-   "resume": "Cet espace recense les analyses structurelles sur les entreprises en France, leurs caractéristiques, leur diversité, leur dynamique de croissance et de renouvellement, leurs performances, l’emploi qu’elles génèrent. Les analyses traitent également des grands enjeux de l’économie française (mondialis",
-   "limite": 0,
-   "lien": "https://www.insee.fr/fr/statistiques/7667330",
-   "source": "INSEE",
-   "type_source": "organisation",
-   "publie": "2026-12-04T15:06:48+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "056bd101c536",
-   "cat": "economie",
-   "titre": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "source": "BCE - communiqués",
-   "type_source": "institution",
-   "publie": "2026-12-04T08:15:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "bf65869a6b7a",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Malaysia Kigali Implementation Plan for HFC Phasedown - Stage I Project - P177789 - Sequence No : 3",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120526001514241",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-05T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "8ef982f43bf3",
-   "cat": "economie",
-   "titre": "Nigeria - WESTERN AND CENTRAL AFRICA- P170664- Adolescent Girls Initiative for Learning and Empowerment - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120526054540461",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-05T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "82f3cccb067e",
-   "cat": "economie",
-   "titre": "Mozambique - EASTERN AND SOUTHERN AFRICA- P511558- Mozambique Health Emergency Preparedness, Response and Resilience Project Using the Multiphase Programmatic Approach - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120526053565555",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-05T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "b2d1c0f33695",
-   "cat": "economie",
-   "titre": "Samoa - EAST ASIA AND PACIFIC- P507749- Pacific Region Preparedness, Adaptation and Resilience - Samoa Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120326205535681",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-04T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "e4a3fc8427c9",
-   "cat": "economie",
-   "titre": "Kenya - EASTERN AND SOUTHERN AFRICA- P179381- Kenya Jobs and Economic Transformation (KJET) Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120426014028351",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-04T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "5a2b8ccb7322",
-   "cat": "economie",
-   "titre": "Nigeria - WESTERN AND CENTRAL AFRICA- P179684- Sustainable Power and Irrigation for Nigeria Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120426020519199",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-04T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "8d016908643d",
-   "cat": "economie",
-   "titre": "Honduras - LATIN AMERICA AND CARIBBEAN- P174328- Innovation for Rural Competitiveness Project - COMRURAL III - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120426095514952",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-04T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "bf1093ebb7a5",
-   "cat": "economie",
-   "titre": "Official Documents- Amendment No. 4 to the Administration Agreement with the Government of Denmark represented by the Danish Ministry of Foreign Affairs for TF073253.pdf",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120426103514746",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-04T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "8cee57f2c496",
-   "cat": "economie",
-   "titre": "Mauritania - WESTERN AND CENTRAL AFRICA- P171125- Social Safety Net System Project II - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120426111511233",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-04T05:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "76beec3ed5da",
-   "cat": "geopolitique",
-   "titre": "Yémen : un premier convoi humanitaire de l’ONU se dirige vers Taëz encerclée",
-   "resume": "Un premier convoi humanitaire organisé par les Nations Unies depuis l’escalade des hostilités entre les rebelles houthistes et les forces progouvernementales au Yémen a quitté vendredi Aden en direction de Taëz, dans le sud-ouest du pays, s’est félicité un porte-parole du Secrétaire général de l’ONU",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159960",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-04T12:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "1cd642f69efa",
-   "cat": "geopolitique",
-   "titre": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
-   "resume": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-04T22:05:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "45e67b0eb1a2",
-   "cat": "geopolitique",
-   "titre": "Cannabis fumé : un lien possible avec certaines tumeurs du testicule",
-   "resume": "Fumer du cannabis sans tabac est « probablement cancérogène », selon une évaluation du Centre international de recherche sur le cancer (CIRC). Ce classement s’appuie sur des preuves solides concernant les mécanismes biologiques du cancer, ainsi que sur des données encore limitées en faveur d’un lien",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159953",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-04T12:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "ea28834dee6c",
-   "cat": "geopolitique",
-   "titre": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
-   "resume": "The High Representative issued a statement on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-04T21:20:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "945ae4ce5f7e",
-   "cat": "geopolitique",
-   "titre": "Kiev sous les drones russes, l’ONU dénonce des attaques « inacceptables »",
-   "resume": "Les Nations Unies dénoncent une nouvelle intensification des frappes russes contre les grandes villes ukrainiennes, notamment Kiev, où les attaques de drones ont fait de nombreuses victimes civiles et endommagé des immeubles d’habitation, des bâtiments commerciaux et culturels ainsi que des infrastr",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159958",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-04T12:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "58c0a0eeac8b",
-   "cat": "geopolitique",
-   "titre": "Calendrier à venir: 7 – 20 décembre 2026",
-   "resume": "Aperçu des principaux sujets qui seront examinés lors des sessions du Conseil de l'UE au cours des deux prochaines semaines et événements médias à venir.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/forward-look-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-04T17:05:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "93858e9289aa",
-   "cat": "geopolitique",
-   "titre": "Conférence d'Abou Dhabi sur l'eau : ce qui compte, « c’est ce que nous ferons après »",
-   "resume": "Les États qui participeront la semaine prochaine à la Conférence des Nations Unies sur l’eau, à Abou Dhabi, devront être prêts à prendre des engagements et à les traduire en actes à leur retour, estime le représentant permanent des Émirats arabes unis, pays co-organisateur de l’événement.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159956",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-04T12:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "191ddf50f674",
-   "cat": "geopolitique",
-   "titre": "Media advisory - Employment and Social Policy Council of 7 December 2026",
-   "resume": "Main agenda items, approximate timing, public sessions and press opportunities.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/media-advisory-employment-and-social-policy-council-of-7-december-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-04T15:50:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "ba54d4790dcb",
-   "cat": "geopolitique",
-   "titre": "Engrais, carburants, El Niño : les menaces s’accumulent sur les récoltes de 2027",
-   "resume": "Alors que les prix alimentaires mondiaux ont reculé en novembre, la hausse des coûts de production agricole et la menace d’un puissant épisode El Niño assombrissent les perspectives pour 2027. L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) s’inquiète des conséquences sur",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159954",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-04T12:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "204cc1f1f801",
-   "cat": "geopolitique",
-   "titre": "Weekly schedule of President António Costa",
-   "resume": "Weekly schedule of President António Costa, 7-13 December 2026.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/weekly-schedule-of-president-antonio-costa/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-04T15:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "4b794d833a12",
-   "cat": "geopolitique",
-   "titre": "Gaza : les cas de méningite quadruplent, les nourrissons en première ligne",
-   "resume": "Les cas de méningite connaissent une forte hausse dans la bande de Gaza, où les conditions de vie désastreuses favorisent la propagation de la maladie, a alerté vendredi l’Organisation mondiale de la santé (OMS). Le nombre de cas présumés a été multiplié par quatre depuis la mi-octobre, les nourriss",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159952",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-04T12:00:00+00:00",
-   "lot": "2026-12-05"
-  },
-  {
-   "id": "994bb2a4522a",
-   "cat": "geopolitique",
-   "titre": "Space: Council agrees to strengthen the EU’s space programme agency",
-   "resume": "Council adopts its negotiating position on the proposed regulation on the European Union Space Services Agency (EUSPA).",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-04T13:53:00+00:00",
-   "lot": "2026-12-05"
-  },
   {
    "id": "fac424363277",
    "cat": "sante",
@@ -3313,59 +2881,395 @@
    "type_source": "entreprise",
    "publie": "2026-12-12T00:02:16+00:00",
    "lot": "2026-12-12"
+  },
+  {
+   "id": "a85360aa17dc",
+   "cat": "sante",
+   "titre": "What Attention Denies",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2607683?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T12:30:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "b18d4fceefb4",
+   "cat": "sante",
+   "titre": "Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T12:30:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "d088fd9ae635",
+   "cat": "sante",
+   "titre": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2612437?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T12:30:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "471537939125",
+   "cat": "sante",
+   "titre": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2613982?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T12:30:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "1024f46d9cee",
+   "cat": "sante",
+   "titre": "Metoclopramide-Induced Parkinsonism",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMicm2607939?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T12:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "ef385b7f5f8d",
+   "cat": "sante",
+   "titre": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610130?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T08:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "b8e35f1ce837",
+   "cat": "sante",
+   "titre": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606549?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T03:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "1102086ad8d1",
+   "cat": "sante",
+   "titre": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-12T01:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "ec47d9b650aa",
+   "cat": "sante",
+   "titre": "[Correspondence] HIV as an overlooked modifier of sickle cell disease – Authors' reply",
+   "resume": "We thank Michele Bibas and colleagues for highlighting the complex relationship between HIV and sickle cell disease. We agree that HIV acquisition in people with sickle cell disease warrants specific consideration. Given the breadth and space constraints of a Seminar, detailed consideration of every",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02339-1/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-12T00:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "5863a2adc9a2",
+   "cat": "sante",
+   "titre": "[Correspondence] The RATE trial: anticoagulation during ECMO",
+   "resume": "The principle is old, yet it remains central in the setting of extracorporeal membrane oxygenation (ECMO): anticoagulation must balance the competing risks of bleeding and thrombosis. We congratulate the RATE investigators for conducting a high-quality trial comparing three anticoagulation strategie",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01993-8/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-12T00:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "216f40fe8ef4",
+   "cat": "sante",
+   "titre": "[Correspondence] The RATE trial: anticoagulation during ECMO",
+   "resume": "In the RATE trial, Olivier van Minnen and colleagues1 show that therapeutic low-molecular-weight heparin (LMWH) is non-inferior to standard-dose unfractionated heparin during extracorporeal membrane oxygenation (ECMO), providing the first randomised evidence supporting this strategy. As centres adop",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01994-X/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-12T00:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "bbfcdf6c7037",
+   "cat": "sante",
+   "titre": "[Correspondence] The RATE trial: anticoagulation during ECMO – Authors' reply",
+   "resume": "We agree with Gabor Erdoes and colleagues that anti-factor Xa has theoretical advantages over activated partial thromboplastin time (aPTT) for monitoring unfractionated heparin. However, RATE was designed to compare anticoagulation strategies rather than monitoring assays.1 We therefore do not belie",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02289-0/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-12T00:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "e40fa4563b01",
+   "cat": "economie",
+   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326043584526",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "55a4be76c2d6",
+   "cat": "economie",
+   "titre": "Bangladesh - SOUTH ASIA- P178985- Bangladesh Resilient Urban and Territorial Development Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326000534253",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "6a993eaa9858",
+   "cat": "economie",
+   "titre": "Liberia - WESTERN AND CENTRAL AFRICA- P149279- Southeastern Corridor Road Asset Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326113532870",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "0de92e0a5f84",
+   "cat": "economie",
+   "titre": "Sri Lanka - SOUTH ASIA- P505241- Integrated Rurban Development and Climate Resilience Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326041038960",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "f6a119457df5",
+   "cat": "economie",
+   "titre": "Nigeria - WESTERN AND CENTRAL AFRICA- P160865- Livestock Productivity and Resilience Support Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326101564195",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "0eb0d0e76056",
+   "cat": "economie",
+   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326043541034",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "015049a0e9ed",
+   "cat": "economie",
+   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326043545422",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "874e5be46a71",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Comoros Post-Kenneth Recovery and Resilience Project - P171361",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121226195028736",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "02a22f869516",
+   "cat": "economie",
+   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121326043515458",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-13T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "61274bba1349",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Togo Improving Quality and Equity of Basic Education Project - P172674 - Sequence No : 11",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121226182074653",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-12T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "93b2573b8261",
+   "cat": "economie",
+   "titre": "Lebanon - MID EAST,NORTH AFRICA,AFG,PAK- P509428- Lebanon Emergency Assistance Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121226180533968",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-12T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "200771bcbe67",
+   "cat": "economie",
+   "titre": "Viet Nam - Country Partnership Framework for the Period FY27-32 : Annex 1 - Results Framework : Intervention Logic",
+   "resume": "Viet Nam faces slowing productivity growth, an aging demographic profile, pervasive informality, skills mismatches, high logistics costs, infrastructure bottlenecks, mounting climate risks, and rising energy transition needs alongside constrained fiscal space and limited domestic linkages in global ",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099724512112650222",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-11T05:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "84745b50b9f5",
+   "cat": "geopolitique",
+   "titre": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
+   "resume": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer l",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-12T12:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "ee5e3b9af5eb",
+   "cat": "geopolitique",
+   "titre": "Syrie : quatre millions de retours, mais une transition encore fragile",
+   "resume": "Deux ans après la chute de Bachar Al-Assad, près de quatre millions de réfugiés et de déplacés internes sont rentrés chez eux en Syrie. Mais derrière ce retour à l’espoir, le pays reste confronté à des besoins humanitaires considérables, tandis que la réussite de sa transition politique dépendra de ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160002",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-11T12:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "8b656e4fa15f",
+   "cat": "geopolitique",
+   "titre": "L’UNICEF a 80 ans : les enfants veulent aussi façonner le présent",
+   "resume": "Pourquoi certains enfants peuvent-ils aller à l’école quand d’autres en sont privés ? Pourquoi certains mangent-ils à leur faim tandis que d’autres souffrent de malnutrition ? Et pourquoi doivent-ils subir les conséquences de guerres qu’ils n’ont aucun pouvoir d’arrêter ? Autant de questions que Cat",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160003",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-11T12:00:00+00:00",
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "bfaceeff6fa4",
+   "cat": "jobs",
+   "titre": "Customer Success Manager",
+   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
+   "limite": 0,
+   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5075052101",
+   "source": "Aidoc",
+   "type_source": "entreprise",
+   "publie": "2026-12-13T02:31:52-05:00",
+   "lot": "2026-12-13"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-12"
+   "derniere_activite": "2026-12-13"
   }
  },
  "sources_silencieuses": [
