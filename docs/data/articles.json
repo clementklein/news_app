@@ -1,739 +1,7 @@
 {
- "maj": "2026-12-14T20:26:39.123289+00:00",
- "lot": "2026-12-14",
+ "maj": "2026-12-16T00:01:59.723024+00:00",
+ "lot": "2026-12-16",
  "articles": [
-  {
-   "id": "566e2b3cabd9",
-   "cat": "sante",
-   "titre": "The National Clinical Research Program: a new chapter for clinical research in Brazil",
-   "resume": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04788-7 The National Clinical Research Program: a new chapter for clinical research in Brazil",
-   "limite": 0,
-   "lien": "https://www.nature.com/articles/s41591-026-04788-7",
-   "source": "Nature Medicine",
-   "type_source": "revue",
-   "publie": "2026-12-07T00:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "19a1f1169f5e",
-   "cat": "sante",
-   "titre": "Hugo Raimundo-Bernard",
-   "resume": "Sorry, this entry is only available in FR.",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/member/hugo-raimundo-bernard/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-07T12:15:07+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "3e081fb5cdcd",
-   "cat": "sante",
-   "titre": "Décision n° 2026.0224/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé prenant acte de la renonciation à l’accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
-   "resume": "Décision n° 2026.0224/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé prenant acte de la renonciation à l’accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4630048/fr/decision-n-2026-0224/dc/sevoqss-du-26-novembre-2026-du-college-de-la-haute-autorite-de-sante-prenant-acte-de-la-renonciation-a-l-accreditation-de-la-qualite-de-la-pratique-professionnelle-des-medecins-et-des-equipes-medicales",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-07T09:15:01+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "cc9747d5b41e",
-   "cat": "sante",
-   "titre": "Acute infections and long-term conditions",
-   "resume": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04779-8 Drawing on common mechanisms underlying the relationship between acute infections and long-term health conditions, this Perspective highlights the need for clinical guidelines and health systems to take an integrated",
-   "limite": 0,
-   "lien": "https://www.nature.com/articles/s41591-026-04779-8",
-   "source": "Nature Medicine",
-   "type_source": "revue",
-   "publie": "2026-12-07T00:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "e5eb36143782",
-   "cat": "sante",
-   "titre": "Décision n° 2026.0218/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
-   "resume": "Décision n° 2026.0218/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4630041/fr/decision-n-2026-0218/dc/sevoqss-du-26-novembre-2026-du-college-de-la-haute-autorite-de-sante-portant-accreditation-de-la-qualite-de-la-pratique-professionnelle-des-medecins-et-des-equipes-medicales",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-07T08:57:41+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "e5c81ba8790c",
-   "cat": "sante",
-   "titre": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial",
-   "resume": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04763-2 Adeno-associated virus gene therapy targeting the ear inner hair cells showed no dose-limiting toxicities and led to hearing improvements in eight participants, at 26 weeks of follow-up.",
-   "limite": 0,
-   "lien": "https://www.nature.com/articles/s41591-026-04763-2",
-   "source": "Nature Medicine",
-   "type_source": "revue",
-   "publie": "2026-12-07T00:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "cadddf540772",
-   "cat": "sante",
-   "titre": "Décision n° 2026.0219/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
-   "resume": "Décision n° 2026.0219/DC/SEVOQSS du 26 novembre 2026 du collège de la Haute Autorité de santé portant accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4630026/fr/decision-n-2026-0219/dc/sevoqss-du-26-novembre-2026-du-college-de-la-haute-autorite-de-sante-portant-accreditation-de-la-qualite-de-la-pratique-professionnelle-des-medecins-et-des-equipes-medicales",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-07T08:36:47+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "c76ebc5a7acf",
-   "cat": "sante",
-   "titre": "[Correspondence] LatAm-FINGERS: from evidence to equitable implementation",
-   "resume": "Crivelli and colleagues provide landmark evidence that a culturally adapted multidomain intervention improves cognitive performance among Latin American populations at increased dementia risk.1 The magnitude of the cognitive effect was notable relative to earlier multidomain trials in high-income co",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01992-6/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-05T00:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "cb64807da87f",
-   "cat": "sante",
-   "titre": "[Correspondence] LatAm-FINGERS: from evidence to equitable implementation – Authors' reply",
-   "resume": "We thank Barbosa and colleagues for their thoughtful comments on LatAm-FINGERS1 and agree that translating efficacy into equitable access is an essential next challenge. However, the distinction between a randomised controlled trial and health-system delivery is important. Implementation will have i",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02288-9/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-05T00:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "68a0e9ba74d5",
-   "cat": "sante",
-   "titre": "[Department of Error] Department of Error",
-   "resume": "Briggs AM, Bowden JL, Risberg MA, et al. Strengthening health systems to prioritise, provide care, and prevent osteoarthritis: a roadmap for global health policy. Lancet 2026; 408: 2475–92—In this Health Policy, the colours of the key representing the prevalence per 100 000 people in figure 1 have b",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02451-7/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-05T00:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "a10255dccded",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Nurek Hydropower Rehabilitation Project Phase 2 - P173804 - Sequence No : 13",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120626213593560",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "ed7a9bbdffca",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - The Resilient Kerala Program - P174778 - Sequence No : 12",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726014019646",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "2eee13a08692",
-   "cat": "economie",
-   "titre": "Madagascar - EASTERN AND SOUTHERN AFRICA- P178701- Digital and Energy Connectivity for Inclusion in Madagascar Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726040515720",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "e02744f56078",
-   "cat": "economie",
-   "titre": "Kenya - EASTERN AND SOUTHERN AFRICA- P509738- Kenya Watershed Services Improvement Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726055030047",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "c3950c66e6a0",
-   "cat": "economie",
-   "titre": "Bangladesh - SOUTH ASIA- P170688- Bangladesh Private Investment  and  Digital Entrepreneurship Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726065067683",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "c45ff6c12e80",
-   "cat": "economie",
-   "titre": "Angola - EASTERN AND SOUTHERN AFRICA- P180693- Angola Digital Acceleration Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726050025500",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "df2cafe4fe1b",
-   "cat": "economie",
-   "titre": "Kyrgyz Republic - EUROPE AND CENTRAL ASIA- P177871- Electricity Sector Modernization and Sustainability Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726055083596",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "e914a625c2e1",
-   "cat": "economie",
-   "titre": "China - EAST ASIA AND PACIFIC- P162178- China Food Safety Improvement Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726042589243",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "17c41d9558bc",
-   "cat": "economie",
-   "titre": "Niger - WESTERN AND CENTRAL AFRICA- P167543- Niger: Smart Villages for rural growth and digital inclusion - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726050523611",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "c6bf84561948",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Albania National Water Supply and Sanitation Sector Modernization Program - P170891 - Sequence No : 9",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726051526242",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "04a54dd7d67e",
-   "cat": "economie",
-   "titre": "Djibouti - MID EAST,NORTH AFRICA,AFG,PAK- P180696- Economic and Financial Governance Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726072025751",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "c6558874dade",
-   "cat": "economie",
-   "titre": "Congo, Democratic Republic of - EASTERN AND SOUTHERN AFRICA- P168756- DRC Multisectoral Nutrition and Health Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726033512312",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-07T05:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "bb1eed74d7e8",
-   "cat": "geopolitique",
-   "titre": "Lac Baïkal : un observatoire du changement climatique",
-   "resume": "Le lac Baïkal, véritable mer intérieure dans le sud de la Sibérie, s’invite à des milliers de kilomètres de ses rives, au siège new-yorkais des Nations Unies. Une exposition artistique consacrée au plus profond et plus ancien lac du monde, qui renferme à lui seul près d’un cinquième des réserves d’e",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159939",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-06T12:00:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "75209e97b5d5",
-   "cat": "geopolitique",
-   "titre": "ESSPASS: Council backs digital social security documents to facilitate free movement in the EU",
-   "resume": "The Council has agreed its position on the European Social Security Pass (ESSPASS), which will enable EU citizens to request, store and present their social security documents digitally.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/esspass-council-backs-digital-social-security-documents-to-facilitate-free-movement-in-the-eu/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-07T10:55:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "2733c05af663",
-   "cat": "geopolitique",
-   "titre": "Press briefing - Transport, Telecommunications and Energy Council (Energy) of 10 December and Environment Council of 11 December 2026",
-   "resume": "The press briefing ahead of the upcoming Transport, Telecommunications and Energy Council (Energy) and Environment Council will take place on Tuesday, 8 December 2026 at 12.45.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/press-briefing-transport-telecommunications-and-energy-council-energy-of-10-december-and-environment-council-of-11-december-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-07T10:36:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "557ef7b53c69",
-   "cat": "geopolitique",
-   "titre": "Adoption par le Conseil de nouvelles règles visant à moderniser la législation de l'UE relative aux matériels de reproduction des végétaux",
-   "resume": "Le Conseil adopte formellement une nouvelle réglementation actualisant les règles de l'UE relatives à la production et à la commercialisation des matériels de reproduction des végétaux.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/council-adopts-new-rules-to-modernise-eu-legislation-on-plant-reproductive-material/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-07T08:50:00+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "2f49b5753e4e",
-   "cat": "jobs",
-   "titre": "2026-18071 - Chargé·e du référentiel et de la planification maintenance - H/F/X",
-   "resume": "Métier : Batiment process/Technicien supérieur (Batiment process) Type de contrat : Contrat à durée déterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Paris (15è arron",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18071&idOrigine=502&LCID=1036&offerReference=2026-18071",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-07T13:04:56+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "30386284cf70",
-   "cat": "jobs",
-   "titre": "2026-18301 - Médecin H/F/X - Centre de Santé (infectiologie)",
-   "resume": "Métier : Medecin/Cadre médical (Medecin) Type de contrat : Contrat à durée indéterminée Description du poste : Le Centre médical de l'Institut Pasteur est un centre de santé ouvert au grand public. Médecins généralistes et spécialistes proposent une offre de soins à destination des voyageurs (vaccin",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18301&idOrigine=502&LCID=1036&offerReference=2026-18301",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-07T10:16:15+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "3aed91178743",
-   "cat": "jobs",
-   "titre": "2026-17058 - Ingénieur système Linux H/F/X",
-   "resume": "Métier : Informatique/Ingénieur technique confirmé (Informatique) Type de contrat : Contrat à durée indéterminée Description du poste : 🔬 L'Institut Pasteur, Institut de recherche Interdisciplinaire et International, contribue depuis plus de 130 ans à l'histoire de la science, de la médecine et de l",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17058&idOrigine=502&LCID=1036&offerReference=2026-17058",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-07T00:01:54+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "7f2cbd8dc321",
-   "cat": "jobs",
-   "titre": "2026-17852 - Responsable du Service Prévention des Risques de l'Institut Pasteur - H/F/X",
-   "resume": "Métier : Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur./Aide technique (Qualité, Hygiène, Sécurité, Sureté, Environnement, Dev.Dur.) Type de contrat : Contrat à durée indéterminée Description du poste : Le/la Responsable Service SPR met en œuvre la politique de Prévention des Risques et",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17852&idOrigine=502&LCID=1036&offerReference=2026-17852",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-04T16:40:35+00:00",
-   "lot": "2026-12-07"
-  },
-  {
-   "id": "e208bd26b01b",
-   "cat": "sante",
-   "titre": "Romain Koszul was awarded the CNRS Silver Medal in April 2026 for his research on the three-dimensional (3D) spatial organization of genomes.",
-   "resume": "Read the full article here.",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/news/romain-koszul-was-awarded-the-cnrs-silver-medal-in-april-2026-for-his-research-on-the-three-dimensional-3d-spatial-organization-of-genomes/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-08T15:02:58+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "e0a7f7b297ea",
-   "cat": "sante",
-   "titre": "Retrouvez ci-dessous les présentations faites lors du colloque Chercheurs, médecins et participants aux recherche du 27 juin 2025",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/news/retrouvez-ci-dessous-les-presentations-faites-lors-du-colloque-chercheurs-medecins-et-participants-aux-recherche-du-27-juin-2025/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-08T15:02:12+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "31f99447c68a",
-   "cat": "sante",
-   "titre": "Romain KOSZUL is a 2026 laureate of the Impulscience® program awarded by the Fondation Bettencourt Schueller",
-   "resume": "Read the full article here. Watch the video documenting his research, here.",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/news/romain-koszul-is-a-2026-laureate-of-the-impulscience-program-awarded-by-the-fondation-bettencourt-schueller/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-08T14:57:56+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "080d072cc8ad",
-   "cat": "sante",
-   "titre": "Immunogénicité de Porphromonas uenonis (ImmunoPu)",
-   "resume": "Quel est objectif de l’étude ImmunoPu? L’hidradénite suppurée (HS) est une maladie inflammatoire chronique de la peau qui provoque des nodules douloureux, le plus souvent au niveau des plis (aisselles, aine). Dans les formes […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/project/immunopu/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-08T14:35:59+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "07dfcd167f2c",
-   "cat": "sante",
-   "titre": "Philippe Aymard",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/member/phlippe-aymard/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-08T13:50:06+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "2f1804a42f3f",
-   "cat": "sante",
-   "titre": "Alexandre Myara",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/member/alexandre-myara/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-08T13:40:17+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "635da17e8575",
-   "cat": "economie",
-   "titre": "Philip R. Lane: Interview with Le Monde",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "source": "BCE - communiqués",
-   "type_source": "institution",
-   "publie": "2026-12-08T07:30:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "2343287a5aaa",
-   "cat": "economie",
-   "titre": "Perspectives mondiales de l’investissement (version abrégée) : De profondes mutations, des gains incertains",
-   "resume": "Où va l’investissement international, et à qui profitera-t-il ? Cette première édition des Perspectives mondiales de l’investissement examine comment l’intensification de la concurrence géoéconomique, les évolutions technologiques rapides et les préoccupations croissantes en matière de sécurité écon",
-   "limite": 0,
-   "lien": "https://www.oecd.org/fr/publications/perspectives-mondiales-de-l-investissement-version-abregee_bf585065-fr.html",
-   "source": "OCDE",
-   "type_source": "organisation",
-   "publie": "2026-12-08T08:15:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "c0bc830133bb",
-   "cat": "economie",
-   "titre": "Indonesia - EAST ASIA AND PACIFIC- P180811- Indonesia Health Systems Strengthening Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726235041988",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "446258d6537e",
-   "cat": "economie",
-   "titre": "Kyrgyz Republic - EUROPE AND CENTRAL ASIA- P178592- Higher Education Quality and Innovation Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120826031515812",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "ce5fa8563765",
-   "cat": "economie",
-   "titre": "Kyrgyz Republic - EUROPE AND CENTRAL ASIA- P163711- Tax Administration and Statistical System Modernization Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120826043033207",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "d1005bcb975c",
-   "cat": "economie",
-   "titre": "Initial Project Information Document (PID) - Albania Integrated Tourism Development Project  - P518880",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120826043091279",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "f3ec0f75d3ea",
-   "cat": "economie",
-   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120826073028557",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "abd656835c5c",
-   "cat": "economie",
-   "titre": "Pacific 1 - EAST ASIA AND PACIFIC- P508550- Pacific Healthy Islands Transformation Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726213053956",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "78f19c24c366",
-   "cat": "economie",
-   "titre": "Indonesia - EAST ASIA AND PACIFIC- P180811- Indonesia Health Systems Strengthening Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120726213539696",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "4cbc6b076184",
-   "cat": "economie",
-   "titre": "Madagascar - EASTERN AND SOUTHERN AFRICA- P508924- Madagascar Contingent and Emergency Response Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120826014570615",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "b8e5377821ae",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Somalia Contingent Emergency Response Project - P509224 - Sequence No : 1",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120826050013032",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "af646aaa05bd",
-   "cat": "economie",
-   "titre": "Additional Financing Environmental and Social Review Summary (ESRS) - Integrated Economic Development and Community Resilience Project - P173688 - AF No: 1",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099120826051538768",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-08T05:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "3e07eb771606",
-   "cat": "geopolitique",
-   "titre": "« Pour nos enfants et petits-enfants » : au Mexique, des communautés affrontent le changement climatique",
-   "resume": "Dans l'État de Tabasco, au Mexique, des communautés locales restaurent les écosystèmes côtiers afin de renforcer leur résilience et de réduire les risques de catastrophe.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159968",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-07T12:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "a1b0a74e863e",
-   "cat": "geopolitique",
-   "titre": "Council backs simpler EU rules for medical devices while safeguarding patient safety",
-   "resume": "The Council has agreed its position on the proposed revision of the regulations on medical devices and in vitro diagnostic devices, which aims to streamline the current regulatory framework to foster availability of devices, competitiveness of EU manufacturers and innovation, whilst retaining a high",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/08/council-backs-simpler-eu-rules-for-medical-devices-while-safeguarding-patient-safety/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-08T13:55:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "c48c6eaf3358",
-   "cat": "geopolitique",
-   "titre": "Nucléaire iranien : le Conseil de sécurité toujours enlisé dans la querelle des sanctions",
-   "resume": "Plus d’un an après le rétablissement des sanctions internationales contre l’Iran, dont Moscou et Pékin contestent la légalité, le Conseil de sécurité de l’ONU peine à en assurer l’application. Dans le même temps, les inspecteurs internationaux restent privés d’accès aux installations nucléaires iran",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159966",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-07T12:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "971fba5c8c37",
-   "cat": "geopolitique",
-   "titre": "Press briefing - Agriculture and Fisheries Council of 14 and 15 December 2026",
-   "resume": "Press briefing ahead of the upcoming Agriculture and Fisheries Council will take place on 10 December 2026 at 13:30.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/08/press-briefing-agriculture-and-fisheries-council-of-14-and-15-december-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-08T11:25:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "f7e1d6255ce1",
-   "cat": "geopolitique",
-   "titre": "Liban : rentrer chez soi ne signifie pas encore pouvoir reconstruire sa vie",
-   "resume": "Dans le sud du Liban, les salles de classe se remplissent à nouveau, malgré les murs éventrés par les bombardements. À Zawtar al-Gharbiyeh, les écoliers sont impatients de rattraper les cours perdus pendant la guerre entre le Hezbollah et Israël. Mais derrière ce retour à une apparente normalité, de",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159967",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-07T12:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "c27a44bd7904",
-   "cat": "geopolitique",
-   "titre": "Council recommends regular health checks to prevent deaths from heart disease",
-   "resume": "The Council has adopted a recommendation that aims to reduce the number of deaths caused by heart disease in Europe by improving early detection and screening of key risk factors.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-08T10:25:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "93d9207906c5",
-   "cat": "geopolitique",
-   "titre": "Ebola en RDC : l’ONU réclame un cessez-le-feu face aux violences",
-   "resume": "L’intensification des violences dans l’est de la République démocratique du Congo (RDC) menace directement la riposte contre l’épidémie d’Ebola. L’Organisation mondiale de la santé (OMS) appelle à un « cessez-le-feu immédiat », alors que les affrontements entravent les opérations sanitaires en Ituri",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159963",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-07T12:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "06f6a132721d",
-   "cat": "geopolitique",
-   "titre": "Fight against illicit drugs: Council and Parliament agree on new rules for chemicals used to make illegal drugs",
-   "resume": "The Council and Parliament reached provisional agreement on new rules aimed at monitoring and controlling illicit drug pre-cursors - chemicals that can be used to make illegal drugs.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-07T18:55:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "6c65601a2387",
-   "cat": "geopolitique",
-   "titre": "Conflits, épidémies, climat : l’ONU sollicite 37 milliards de dollars pour l’aide humanitaire en 2027",
-   "resume": "Face aux conflits, aux crises climatiques et aux épidémies, l’ONU et ses partenaires sollicitent 37 milliards de dollars pour financer l’aide humanitaire en 2027 à travers le monde. Cette enveloppe, en hausse de 4 milliards sur un an, vise à soutenir 148 millions de personnes dans 41 pays, à travers",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159962",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-07T12:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "75003b5d1526",
-   "cat": "geopolitique",
-   "titre": "Media advisory - Health Council of 8 December 2026",
-   "resume": "Main agenda items, approximate timing, public sessions and press opportunities.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/media-advisory-health-council-of-8-december-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-07T17:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "95225468db7a",
-   "cat": "geopolitique",
-   "titre": "Génocide des Rohingya : le Conseil de sécurité à l’épreuve du verdict de La Haye",
-   "resume": "Près de trois semaines après la condamnation du Myanmar pour génocide par la Cour internationale de justice, plusieurs hauts responsables de l'ONU appellent le Conseil de sécurité à traduire ce jugement en actes. Alors que les bombardements de la junte s’intensifient, les efforts diplomatiques régio",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159965",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-07T12:00:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "4972ec4f48ff",
-   "cat": "geopolitique",
-   "titre": "Simplification: Council and Parliament strike deal to streamline environmental rules on spatial data",
-   "resume": "Council and Parliament reach agreement to modernise directive on infrastructure for spatial information (INSPIRE).",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-07T16:37:00+00:00",
-   "lot": "2026-12-08"
-  },
-  {
-   "id": "cbcd5c7cadbc",
-   "cat": "jobs",
-   "titre": "2026-18312 - Data Analyst senior - Philanthropie H/F/X",
-   "resume": "Métier : Collecte de fonds/Cadre administratif confirmé (Collecte de fonds) Type de contrat : Contrat à durée indéterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Pari",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18312&idOrigine=502&LCID=1036&offerReference=2026-18312",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-08T14:20:07+00:00",
-   "lot": "2026-12-08"
-  },
   {
    "id": "be331cff848e",
    "cat": "sante",
@@ -3241,59 +2509,431 @@
    "type_source": "entreprise",
    "publie": "2026-12-14T00:02:11+00:00",
    "lot": "2026-12-14"
+  },
+  {
+   "id": "b65654ba2d88",
+   "cat": "sante",
+   "titre": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+   "resume": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety ",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04802-y",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-15T00:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "f0d95cb74f0b",
+   "cat": "sante",
+   "titre": "Leukemia-Restricted FOLR1 CAR T Cells for Acute Myeloid Leukemia",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2612743?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-14T10:30:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "cc82729c364c",
+   "cat": "sante",
+   "titre": "Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns - United States, 2018-2024",
+   "resume": "This report describes cryptosporidiosis outbreaks and primary transmission patterns in the United States during 2018-2024.",
+   "limite": 0,
+   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114",
+   "source": "CDC - MMWR",
+   "type_source": "institution",
+   "publie": "2026-12-15T18:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "efa137d3e73f",
+   "cat": "sante",
+   "titre": "François Gravey",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/member/francois-gravey/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-15T09:56:06+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "eed1f857f36a",
+   "cat": "sante",
+   "titre": "Label – Flash Sécurité Patient - « Prise en charge des patients polytraumatisés. Quand un parcours s’enraye, l’organisation déraille ! »",
+   "resume": "Ce flash sécurité patient, élaboré par le Centre hospitalier de Sens et labellisé par la HAS, sensibilise aux risques liés à la prise en charge des patients polytraumatisés. Il souligne l’importance d’une orientation adaptée, d’une coordination efficace entre professionnels et d’une anticipation des",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4635173/fr/label-flash-securite-patient-prise-en-charge-des-patients-polytraumatises-quand-un-parcours-s-enraye-l-organisation-deraille",
+   "source": "HAS guides",
+   "type_source": "organisation",
+   "publie": "2026-12-14T07:59:25+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "eb0dc8d17d55",
+   "cat": "sante",
+   "titre": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+   "resume": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04801-z The final analysis of the phase 3 CLIMB THAL-111 trial with up to 7.4 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved transfusion independence with a positive safety profile i",
+   "limite": 0,
+   "lien": "https://www.nature.com/articles/s41591-026-04801-z",
+   "source": "Nature Medicine",
+   "type_source": "revue",
+   "publie": "2026-12-15T00:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "b4388548771b",
+   "cat": "economie",
+   "titre": "Les entreprises en France",
+   "resume": "Cet espace recense les analyses structurelles sur les entreprises en France, leurs caractéristiques, leur diversité, leur dynamique de croissance et de renouvellement, leurs performances, l’emploi qu’elles génèrent. Les analyses traitent également des grands enjeux de l’économie française (mondialis",
+   "limite": 0,
+   "lien": "https://www.insee.fr/fr/statistiques/7667330",
+   "source": "INSEE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T16:07:17+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "691c7231f6db",
+   "cat": "economie",
+   "titre": "Les Estimations d’emploi provisoires en 2025",
+   "resume": "En 2025, l’emploi continue de ralentir en France : +21 000 emplois entre fin 2024 et fin 2025, après +155 000 en 2024 et +234 000 en 2023. D’une part, l’emploi salarié se replie (‑49 000 emplois en 2025, après +44 000 en 2024), notamment du fait de baisses dans l’industrie, la construction et le ter",
+   "limite": 0,
+   "lien": "https://www.insee.fr/fr/statistiques/9184197",
+   "source": "INSEE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T16:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "46d05e31fcb8",
+   "cat": "economie",
+   "titre": "Chad - Chad - Refugees and Host Communities",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121426192012328",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "945066cd0ede",
+   "cat": "economie",
+   "titre": "Additional Financing Stakeholder Engagement Plan (SEP) - Pathways to Sustainable Livelihoods Project - P177814 - AF No: 1",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121426220529202",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "1134a44f38cd",
+   "cat": "economie",
+   "titre": "Sri Lanka - SOUTH ASIA- P511828- Tourism for Heritage, Resilience, Inclusion, and Value-driven Employment Project (THRIVE) Colombo - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121426231528293",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "4f24cbdeefe9",
+   "cat": "economie",
+   "titre": "Micronesia, Federated States of - EAST ASIA AND PACIFIC- P172225- Federated States of Micronesia Prioritized Road Investment and Management Enhancements Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121526020014193",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "087f5b7b5d28",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Rwanda - Energy Access and Quality Improvement Project - P172594 - Sequence No : 16",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121526024513076",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "4d09fa5790a8",
+   "cat": "economie",
+   "titre": "Initial Project Information Document (PID) - Mexico Pandemic Prevention Preparedness and Response through a One Health Approach  - P520018",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121526055036262",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "0088bb22cbe9",
+   "cat": "economie",
+   "titre": "Nigeria - WESTERN AND CENTRAL AFRICA- P170664- Adolescent Girls Initiative for Learning and Empowerment - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121526064534634",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "6934ee9e3886",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Real Estate Cadastre and Geospatial Infrastructure Project - P164555",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121526070023124",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "9364d9cc14f7",
+   "cat": "economie",
+   "titre": "Djibouti - MID EAST,NORTH AFRICA,AFG,PAK- P180696- Economic and Financial Governance Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121526094037322",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "08799f035497",
+   "cat": "economie",
+   "titre": "Official Documents- Financing Agreement for Credit (A) 8182-TG and Credit (B) 8183-TG.pdf",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121526104529365",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-15T05:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "3f00451f9586",
+   "cat": "geopolitique",
+   "titre": "L'IA va plus vite que les règles, avertit le chef de l'ONU au Forum sur l'Internet à Nairobi",
+   "resume": "Les pays en développement, les jeunes et les personnes les plus touchées par les changements technologiques doivent avoir leur mot à dire dans l'encadrement de l'intelligence artificielle, a déclaré le Secrétaire général de l'ONU dans un message adressé aux participants d'un Forum mondial consacré à",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160021",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-15T12:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "e26ed4102dba",
+   "cat": "geopolitique",
+   "titre": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026",
+   "resume": "G20 leaders met in Miami, United States, on 14-15 December 2026 and endorsed a declaration.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T21:22:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "024721bb2be6",
+   "cat": "geopolitique",
+   "titre": "Amérique latine et Caraïbes : le taux d’homicides chez les enfants trois fois supérieur à la moyenne mondiale",
+   "resume": "En Amérique latine et dans les Caraïbes, le taux d’homicides chez les enfants et les adolescents est plus de trois fois supérieur à la moyenne mondiale, selon un rapport publié mardi par l’UNICEF. À mesure que les groupes armés étendent leur emprise sur les quartiers, jusque dans les écoles et les f",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160013",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-15T12:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "ebe83f087c6e",
+   "cat": "geopolitique",
+   "titre": "Remarks by President António Costa at G20 Session II: \"Energy Abundance\"",
+   "resume": "European Council President, António Costa, delivered his remarks at the Session II of the G20 summit in Miami on energy abundance, on 15 December 2026.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/15/remarks-by-president-antonio-costa-at-g20-session-ii-energy-abundance/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T18:23:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "f9e9b3f19d5e",
+   "cat": "geopolitique",
+   "titre": "En Libye, cinq ans de blocage électoral et une économie qui se dégrade",
+   "resume": "A l’approche du cinquième anniversaire de l’annulation des élections générales en Libye, le pays reste engluée dans ses divisions institutionnelles. Si l’émissaire de l’ONU à Tripoli souligne une avancée dans les tractations politiques, elle dresse un tableau alarmant de la gestion des finances publ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160020",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-15T12:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "1f4e5cc60add",
+   "cat": "geopolitique",
+   "titre": "Media advisory - EU-India Leaders' meeting and European Council meeting of 16 December 2026",
+   "resume": "Approximate timing and press opportunities.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/15/media-advisory-eu-india-leaders-meeting-and-european-council-meeting-of-16-december-2026/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T17:40:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "febf6c3d78dd",
+   "cat": "geopolitique",
+   "titre": "IA : l’ONU veut éviter une nouvelle fracture numérique mondiale",
+   "resume": "L’intelligence artificielle (IA) représente une formidable promesse de progrès, mais risque aussi de creuser les inégalités entre les pays si ses bénéfices et les moyens de la maîtriser restent concentrés entre les mains de quelques-uns. C’est l’avertissement lancé mardi par le président de l’Assemb",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160017",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-15T12:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "ddb028575dd4",
+   "cat": "geopolitique",
+   "titre": "Council reaffirms importance of EU’s maritime security strategy",
+   "resume": "The Council approved today conclusions on the implementation of the EU maritime security strategy.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T11:36:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "0faaf148d91a",
+   "cat": "geopolitique",
+   "titre": "Haïti : les soutiens des gangs échappent encore largement aux sanctions",
+   "resume": "Quatre ans après l’instauration d’un régime de sanctions onusiennes contre les fauteurs de trouble en Haïti, seuls neuf individus et deux entités figurent sur la liste noire du Conseil de sécurité. Mardi, plusieurs de ses membres ont plaidé pour que les mesures frappent davantage les réseaux politiq",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160018",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-15T12:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "bb81e4304915",
+   "cat": "geopolitique",
+   "titre": "Sahel: Council establishes a new EU security and defence initiative in Mauritania and Chad to support their security needs",
+   "resume": "The Council has established a European Union Security and Defence Initiative in support of Sahel countries (EUSDI Sahel) in Mauritania and Chad to strengthen their security and defence capacities, helping them build their capacities to address terrorism, organised crime and irregular migration.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T10:05:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "3881adbc2ed9",
+   "cat": "geopolitique",
+   "titre": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
+   "resume": "Les autorités russes ont commis un crime contre l’humanité de persécution en imposant leur système éducatif et un enseignement patriotique et militaire aux enfants ukrainiens dans les territoires occupés, afin d’effacer leur identité nationale et de les rallier à la Russie. C’est la conclusion d’un ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160015",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-15T12:00:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "e9c1ff7a04d1",
+   "cat": "geopolitique",
+   "titre": "Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy",
+   "resume": "The EU and Montenegro provisionally closed accession negotiations on financial services (chapter 9) and transport policy (chapter 14).",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-15T09:35:00+00:00",
+   "lot": "2026-12-16"
+  },
+  {
+   "id": "823370f570bf",
+   "cat": "jobs",
+   "titre": "Senior Talent Acquisition Partner (ML Replacement)",
+   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
+   "limite": 0,
+   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5057794101",
+   "source": "Aidoc",
+   "type_source": "entreprise",
+   "publie": "2026-12-15T10:10:39-05:00",
+   "lot": "2026-12-16"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-14"
+   "derniere_activite": "2026-12-16"
   }
  },
  "sources_silencieuses": [
