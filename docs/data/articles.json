@@ -1,343 +1,7 @@
 {
- "maj": "2026-12-20T09:55:22.563832+00:00",
- "lot": "2026-12-20",
+ "maj": "2026-12-21T11:31:41.841704+00:00",
+ "lot": "2026-12-21",
  "articles": [
-  {
-   "id": "a85360aa17dc",
-   "cat": "sante",
-   "titre": "What Attention Denies",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2607683?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T12:30:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "b18d4fceefb4",
-   "cat": "sante",
-   "titre": "Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T12:30:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "d088fd9ae635",
-   "cat": "sante",
-   "titre": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2612437?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T12:30:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "471537939125",
-   "cat": "sante",
-   "titre": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2613982?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T12:30:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "1024f46d9cee",
-   "cat": "sante",
-   "titre": "Metoclopramide-Induced Parkinsonism",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMicm2607939?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T12:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "ef385b7f5f8d",
-   "cat": "sante",
-   "titre": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610130?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T08:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "b8e35f1ce837",
-   "cat": "sante",
-   "titre": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606549?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T03:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "1102086ad8d1",
-   "cat": "sante",
-   "titre": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-12T01:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "ec47d9b650aa",
-   "cat": "sante",
-   "titre": "[Correspondence] HIV as an overlooked modifier of sickle cell disease – Authors' reply",
-   "resume": "We thank Michele Bibas and colleagues for highlighting the complex relationship between HIV and sickle cell disease. We agree that HIV acquisition in people with sickle cell disease warrants specific consideration. Given the breadth and space constraints of a Seminar, detailed consideration of every",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02339-1/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-12T00:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "5863a2adc9a2",
-   "cat": "sante",
-   "titre": "[Correspondence] The RATE trial: anticoagulation during ECMO",
-   "resume": "The principle is old, yet it remains central in the setting of extracorporeal membrane oxygenation (ECMO): anticoagulation must balance the competing risks of bleeding and thrombosis. We congratulate the RATE investigators for conducting a high-quality trial comparing three anticoagulation strategie",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01993-8/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-12T00:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "216f40fe8ef4",
-   "cat": "sante",
-   "titre": "[Correspondence] The RATE trial: anticoagulation during ECMO",
-   "resume": "In the RATE trial, Olivier van Minnen and colleagues1 show that therapeutic low-molecular-weight heparin (LMWH) is non-inferior to standard-dose unfractionated heparin during extracorporeal membrane oxygenation (ECMO), providing the first randomised evidence supporting this strategy. As centres adop",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01994-X/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-12T00:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "bbfcdf6c7037",
-   "cat": "sante",
-   "titre": "[Correspondence] The RATE trial: anticoagulation during ECMO – Authors' reply",
-   "resume": "We agree with Gabor Erdoes and colleagues that anti-factor Xa has theoretical advantages over activated partial thromboplastin time (aPTT) for monitoring unfractionated heparin. However, RATE was designed to compare anticoagulation strategies rather than monitoring assays.1 We therefore do not belie",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02289-0/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-12T00:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "e40fa4563b01",
-   "cat": "economie",
-   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326043584526",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "55a4be76c2d6",
-   "cat": "economie",
-   "titre": "Bangladesh - SOUTH ASIA- P178985- Bangladesh Resilient Urban and Territorial Development Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326000534253",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "6a993eaa9858",
-   "cat": "economie",
-   "titre": "Liberia - WESTERN AND CENTRAL AFRICA- P149279- Southeastern Corridor Road Asset Management Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326113532870",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "0de92e0a5f84",
-   "cat": "economie",
-   "titre": "Sri Lanka - SOUTH ASIA- P505241- Integrated Rurban Development and Climate Resilience Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326041038960",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "f6a119457df5",
-   "cat": "economie",
-   "titre": "Nigeria - WESTERN AND CENTRAL AFRICA- P160865- Livestock Productivity and Resilience Support Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326101564195",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "0eb0d0e76056",
-   "cat": "economie",
-   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326043541034",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "015049a0e9ed",
-   "cat": "economie",
-   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326043545422",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "874e5be46a71",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - Comoros Post-Kenneth Recovery and Resilience Project - P171361",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121226195028736",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "02a22f869516",
-   "cat": "economie",
-   "titre": "India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121326043515458",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-13T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "61274bba1349",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Togo Improving Quality and Equity of Basic Education Project - P172674 - Sequence No : 11",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121226182074653",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-12T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "93b2573b8261",
-   "cat": "economie",
-   "titre": "Lebanon - MID EAST,NORTH AFRICA,AFG,PAK- P509428- Lebanon Emergency Assistance Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121226180533968",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-12T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "200771bcbe67",
-   "cat": "economie",
-   "titre": "Viet Nam - Country Partnership Framework for the Period FY27-32 : Annex 1 - Results Framework : Intervention Logic",
-   "resume": "Viet Nam faces slowing productivity growth, an aging demographic profile, pervasive informality, skills mismatches, high logistics costs, infrastructure bottlenecks, mounting climate risks, and rising energy transition needs alongside constrained fiscal space and limited domestic linkages in global ",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099724512112650222",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-11T05:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "84745b50b9f5",
-   "cat": "geopolitique",
-   "titre": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
-   "resume": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer l",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-12T12:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "ee5e3b9af5eb",
-   "cat": "geopolitique",
-   "titre": "Syrie : quatre millions de retours, mais une transition encore fragile",
-   "resume": "Deux ans après la chute de Bachar Al-Assad, près de quatre millions de réfugiés et de déplacés internes sont rentrés chez eux en Syrie. Mais derrière ce retour à l’espoir, le pays reste confronté à des besoins humanitaires considérables, tandis que la réussite de sa transition politique dépendra de ",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160002",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-11T12:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "8b656e4fa15f",
-   "cat": "geopolitique",
-   "titre": "L’UNICEF a 80 ans : les enfants veulent aussi façonner le présent",
-   "resume": "Pourquoi certains enfants peuvent-ils aller à l’école quand d’autres en sont privés ? Pourquoi certains mangent-ils à leur faim tandis que d’autres souffrent de malnutrition ? Et pourquoi doivent-ils subir les conséquences de guerres qu’ils n’ont aucun pouvoir d’arrêter ? Autant de questions que Cat",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160003",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-11T12:00:00+00:00",
-   "lot": "2026-12-13"
-  },
-  {
-   "id": "bfaceeff6fa4",
-   "cat": "jobs",
-   "titre": "Customer Success Manager",
-   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
-   "limite": 0,
-   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5075052101",
-   "source": "Aidoc",
-   "type_source": "entreprise",
-   "publie": "2026-12-13T02:31:52-05:00",
-   "lot": "2026-12-13"
-  },
   {
    "id": "f4fa24e14045",
    "cat": "sante",
@@ -3061,59 +2725,359 @@
    "type_source": "organisation",
    "publie": "2026-12-18T12:00:00+00:00",
    "lot": "2026-12-20"
+  },
+  {
+   "id": "bc8834adc47c",
+   "cat": "sante",
+   "titre": "2027 Pasteur Vallery-Radot Prize",
+   "resume": "Call for nominations ABOUT THE PRIZE The Pasteur Vallery-Radot Prize was established in 2007 by Jacqueline Pasteur Vallery-Radot; wife of the grandson of Louis Pasteur. She designated the Bibliothèque nationale de France (BnF) as her […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/call/2027-pasteur-vallery-radot-prize/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-20T20:34:44+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "0c2cfb3c5f04",
+   "cat": "sante",
+   "titre": "2027 René and Andrée Duquesne Prize",
+   "resume": "Call for nominations ABOUT THE PRIZE Madame Andrée Duquesne designated the Comité de Paris de la Ligue contre le Cancer and the Institut Pasteur as joint legatees. According to her testamentary dispositions, the income […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/call/2027-rene-and-andree-duquesne-prize/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-20T19:54:18+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "dd09460cda5a",
+   "cat": "sante",
+   "titre": "[Perspectives] Highlights 2026: health and humanity in focus",
+   "resume": "The Lancet is grateful to everyone who entered photographs for our 2026 Highlights competition. The submitted images were fascinating and thought provoking. In this issue we publish 37 winning photographs that highlight a rich array of health stories.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02553-5/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "01a8901a049e",
+   "cat": "sante",
+   "titre": "[Correspondence] Medical neutrality: the courage to think",
+   "resume": "As the world enters 2027, medical neutrality is collapsing across most recent conflict zones. A principle once regarded as near-universal has eroded to the point where clinicians themselves have become deliberate targets.1,2",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02368-8/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "b1f69111c422",
+   "cat": "sante",
+   "titre": "[Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302)",
+   "resume": "Clinical trial results are scientifically valuable, even when trials fail to show efficacy. The phase 3 COAST (NCT04757636) and ShORe (NCT04757610) trials provide an important example.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02444-X/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "382e49ec8027",
+   "cat": "sante",
+   "titre": "[Correspondence] Medical science leaders should not amplify the sales pitch",
+   "resume": "In their Perspectives piece, Victoria Ekstrom and John Launer describe what is implicit in medical consultations and already missing from many paper and electronic records.1 They explain why machine learning is a challenge to complacency and an opportunity to articulate expertise that has delivered ",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02452-9/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "57dad532ea44",
+   "cat": "sante",
+   "titre": "[Correspondence] Addressing misconceptions in nuclear risk assessment",
+   "resume": "In their Correspondence opposing nuclear energy, Philip J Landrigan and Brita E Lundberg rely on disputed metrics and statistical outliers.1 By framing obsolete lifecycle data and unverified disease associations as established health risks, their commentary misrepresents both consensus climate scien",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02100-8/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "9908df627ae4",
+   "cat": "sante",
+   "titre": "[Correspondence] Addressing misconceptions in nuclear risk assessment – Authors' reply",
+   "resume": "We agree with Joshua Boushy that rigorous, evidence-based science is essential to guiding public policy in the transition from fossil fuels to clean energy. Boushy's critique of our analysis1 is, however, factually inaccurate and appears to be grounded in the misleading narrative that nuclear power ",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02551-1/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "1e86b5aec71c",
+   "cat": "sante",
+   "titre": "[Correspondence] The RACER-Knee trial: precision and clinical outcomes",
+   "resume": "Helen Parsons and colleagues conclude that robotic-arm-assisted total knee replacement (rTKR) offers no clinically meaningful benefit over conventional instrumentation.1 Our concern is not internal validity, but the gap between what was tested and what the conclusions imply.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02101-X/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "189a34a4dc4d",
+   "cat": "sante",
+   "titre": "[Correspondence] The RACER-Knee trial: precision and clinical outcomes",
+   "resume": "We read with great interest the report of the pragmatic multicentre randomised controlled trial by Helen Parsons and colleagues (RACER-Knee) comparing robotic-arm-assisted total knee replacement with conventional instrumentation.1 The investigators should be commended for conducting a rigorous study",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02102-1/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "b90c39be5fa2",
+   "cat": "sante",
+   "titre": "[Correspondence] The RACER-Knee trial: precision and clinical outcomes – Authors' reply",
+   "resume": "We thank the authors for their interest in our Article1 and thoughtful Correspondence addressing the wider interpretation of the study and the potential for hidden outliers in the data. We broadly agree with Gautier Beckers and colleagues that further research on personalised alignment is needed. Th",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02338-X/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "ebb96367589c",
+   "cat": "sante",
+   "titre": "[Department of Error] Department of Error",
+   "resume": "Hauser SL, Giovannoni G, Montalban X. Efficacy and safety of a bodyweight-adjusted higher dose of ocrelizumab in relapsing (MUSETTE) and primary progressive (GAVOTTE) multiple sclerosis: two multicentre, randomised, double-blind, parallel-group phase 3b trials. Lancet 2026; 407: 2180–94—For this Art",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02587-0/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2026-12-19T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "462ec4034e1b",
+   "cat": "economie",
+   "titre": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "source": "BCE - communiqués",
+   "type_source": "institution",
+   "publie": "2026-12-21T11:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "6f91ca6b1bbd",
+   "cat": "economie",
+   "titre": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "source": "BCE - communiqués",
+   "type_source": "institution",
+   "publie": "2026-12-21T11:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "04e12cdd669f",
+   "cat": "economie",
+   "titre": "Philip R. Lane: The December 2026 monetary policy decision",
+   "resume": "",
+   "limite": 0,
+   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "source": "BCE - communiqués",
+   "type_source": "institution",
+   "publie": "2026-12-21T00:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "6e04a6b83748",
+   "cat": "economie",
+   "titre": "India - SOUTH ASIA- P168310- State of Maharashtra's Agribusiness and Rural Transformation Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126013510354",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "fdf2326c4707",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Nepal Emission Reductions Program in the Terai Arc Landscape - P165375",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126034521426",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "ea92df1ffc04",
+   "cat": "economie",
+   "titre": "Madagascar - EASTERN AND SOUTHERN AFRICA- P179466-  Madagascar Safety Nets and Resilience Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126040012792",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "b621727e39c0",
+   "cat": "economie",
+   "titre": "Turkiye - EUROPE AND CENTRAL ASIA- P179867- Public and Municipal Renewable Energy Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126025044560",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "706af5dc7769",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Primary Education Improvement Project - P171973 - Sequence No : 12",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126025084489",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "f0ec6db811ea",
+   "cat": "economie",
+   "titre": "Pakistan - MID EAST,NORTH AFRICA,AFG,PAK- P176780- Khyber Pakhtunkhwa Rural Investment and Institutional Support Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126025035085",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "39a5b7e3c2db",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Nigeria: State Action on Business Enabling Reforms (SABER) Program - P177442 - Sequence No : 9",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126033036648",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "9e7524c78732",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Oromia Forested Landscape Program – Emission Reduction Project - P151294",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122026235533098",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "465316a4f536",
+   "cat": "economie",
+   "titre": "India - SOUTH ASIA- P179935- Enhancing Landscape and Ecosystem Management (ELEMENT) Project  - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122126020035411",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-21T05:00:00+00:00",
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "f8fc10e2b460",
+   "cat": "jobs",
+   "titre": "Clinical Experts Team Lead",
+   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
+   "limite": 0,
+   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5085389101",
+   "source": "Aidoc",
+   "type_source": "entreprise",
+   "publie": "2026-12-21T04:17:15-05:00",
+   "lot": "2026-12-21"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-20"
+   "derniere_activite": "2026-12-21"
   }
  },
  "sources_silencieuses": [
