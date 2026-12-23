@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-22T10:59:39.637429+00:00",
- "lot": "2026-12-22",
+ "maj": "2026-12-23T11:10:10.636304+00:00",
+ "lot": "2026-12-23",
  "articles": [
   {
    "id": "b65654ba2d88",
@@ -2929,6 +2929,258 @@
    "type_source": "organisation",
    "publie": "2026-12-20T12:00:00+00:00",
    "lot": "2026-12-22"
+  },
+  {
+   "id": "9e684ad762c4",
+   "cat": "sante",
+   "titre": "Department of Parasites and Insect Vectors Seminar : Sara Silva Pereira “The vascular frontier: How African trypanosomes interact with their host’s vasculature”",
+   "resume": "Abstract : African trypanosomes are traditionally viewed as extracellular parasites circulating in the bloodstream. However, growing evidence suggests that their interactions with the vascular endothelium play a critical role for parasite survival, tissue distribution […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/event/department-of-parasites-and-insect-vectors-seminar-sara-silva-pereira-the-vascular-frontier-how-african-trypanosomes-interact-with-their-hosts-vasculature/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-22T15:24:23+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "214824fa9f1c",
+   "cat": "sante",
+   "titre": "Décision n° 2026.0264/DC/SEM du 17 décembre 2026 du collège de la Haute Autorité de santé portant refus d’accès précoce de la spécialité PYRUKYND (mitapivat)",
+   "resume": "Autorisation d’accès précoce refusée à la spécialité PYRUKYND (mitapivat) dans l'indication « traitement du déficit en pyruvate kinase (déficit en PK) chez les patients adultes ».",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4644793/fr/decision-n-2026-0264/dc/sem-du-17-decembre-2026-du-college-de-la-haute-autorite-de-sante-portant-refus-d-acces-precoce-de-la-specialite-pyrukynd-mitapivat",
+   "source": "HAS bulletin officiel",
+   "type_source": "organisation",
+   "publie": "2026-12-22T08:40:42+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "81d878f2a456",
+   "cat": "economie",
+   "titre": "Partnerska Inicjatywa Miast : Zrównoważony Rozwój Polskich Miast w Zakresie Dostępności Mieszkań, Efektywności Energetycznej i Kompaktowości - 2024 - 2026",
+   "resume": "Partnerska Inicjatywa Miast (PIM) to flagowy projekt Ministerstwa Funduszy i Polityki Regionalnej (MFiPR), którego celem jest wspieranie zrównoważonego rozwoju miejskiego. PIM przyczynia się do realizacji celów Krajowej Polityki Miejskiej 2030 (KPM 2030). Trzecia edycja projektu została zrealizowana",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122226164039700",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "90b47fb1abba",
+   "cat": "economie",
+   "titre": "Tuvalu - TV: Telecoms   ICT Development Project",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122226211020620",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "45308c579a45",
+   "cat": "economie",
+   "titre": "Serbia - EUROPE AND CENTRAL ASIA- P174251- Serbia Local Infrastructure and Institutional Development Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122226224019746",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "30546e411ff4",
+   "cat": "economie",
+   "titre": "Bhutan - SOUTH ASIA- P181278- Accelerating Transport and Trade Connectivity in Eastern South Asia Phase 2 - Bhutan Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122226230027232",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "ba0bd214670f",
+   "cat": "economie",
+   "titre": "Micronesia, Federated States of - EAST ASIA AND PACIFIC- P518944- Digital Federated States of Micronesia 2 - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122226234517434",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "d8583e6f21c5",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - RIGHTS: Inclusion Accessibility and Opportunities for Persons with Disabilities in Tamil Nadu - P176404",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122326003515893",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "7f1c12e1dc92",
+   "cat": "economie",
+   "titre": "China Economic Update : Bridging Divides, Building Demand",
+   "resume": "China’s growth picked up in the third quarter, supported by strong exports, particularly of technology-intensive products, while domestic demand remained subdued. However, the macroeconomic policy mix has been less supportive than economic conditions warrant, with fiscal tightening and financial-sec",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099536312232620699",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "d3075e29ee31",
+   "cat": "economie",
+   "titre": "North Macedonia - EUROPE AND CENTRAL ASIA- P518411- North Macedonia Building Resilient, Integrated, Digitally-Enabled Hospital and Long-Term Care Services Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122326041542595",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "85ca6c829a83",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Second Ethiopia Urban Water Supply and Sanitation Project - P156433 - Sequence No : 21",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122326021519956",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "c6a2afa7fe60",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Learning Environment – Foundation of Quality Education - P177475 - Sequence No : 8",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122326030520871",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "dad06ce77f5f",
+   "cat": "economie",
+   "titre": "Indonesia - EAST ASIA AND PACIFIC- P173671- Indonesia: National Urban Flood Resilience Project (NUFReP) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122326031539727",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "1a8faa082873",
+   "cat": "economie",
+   "titre": "Georgia - EUROPE AND CENTRAL ASIA- P513957- Trans-Caspian Transport Corridor - Georgia Accessibility and Transport Enhancement Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122326042042882",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-23T05:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "04674581e92d",
+   "cat": "geopolitique",
+   "titre": "Catherine Pollard : une carrière dans les coulisses des Nations Unies",
+   "resume": "Catherine Pollard, haute fonctionnaire de l'ONU forte de plusieurs décennies d'expérience au sein de l'Organisation, a été recommandée par le Conseil de sécurité au poste de Secrétaire générale des Nations Unies par intérim. Si l'Assemblée générale la nomme, elle deviendra la première femme à dirige",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160056",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-22T12:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "a94b4b18fd00",
+   "cat": "geopolitique",
+   "titre": "Yemen: EU 27 statement on the humanitarian situation",
+   "resume": "The EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access. The EU condemns the siege and demands its immediate lift, unimpeded aid delivery, release of 70 detained aid workers, and compliance with internati",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2026-12-22T18:35:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "85baaa115376",
+   "cat": "geopolitique",
+   "titre": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
+   "resume": "Les attaques incessantes contraignent des centaines de milliers d’enfants à travers l’Ukraine à passer une part toujours plus importante de leur enfance sous terre, a alerté mardi le Fonds des Nations Unies pour l’enfance (UNICEF).",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160052",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-22T12:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "290f5b8a1a61",
+   "cat": "geopolitique",
+   "titre": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
+   "resume": "La situation s’aggrave et les besoins augmentent fortement à Gaza et en Cisjordanie, deux territoires ravagés par la guerre, a averti mardi à Genève Ramiz Alakbarov, coordinateur spécial par intérim de l’ONU pour le processus de paix au Moyen-Orient, lors du lancement d’un plan de réponse aux besoin",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160054",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-22T12:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "6e475c72acb8",
+   "cat": "geopolitique",
+   "titre": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027",
+   "resume": "L’actuel épisode El Niño record approche de son pic et devrait rester « très intense » de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météorologique de l’ONU. Mais ses effets sur le climat mondial devraient se prolonge",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160053",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-22T12:00:00+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "c909dbb4d976",
+   "cat": "jobs",
+   "titre": "2026-18430 - Coordinateur de projet scientifique H/F/X",
+   "resume": "Métier : Biologiste/Cadre médical (Biologiste) Type de contrat : Contrat à durée indéterminée Description du poste : L'Institut Pasteur est l'un des 8 instituts qui constituent l'EURL-PH-RESVIR, consortium des Laboratoires de Référence en Santé Publique de l'UE pour les Virus Respiratoires. En tant ",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18430&idOrigine=502&LCID=1036&offerReference=2026-18430",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-23T07:01:17+00:00",
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "86ed54efc101",
+   "cat": "jobs",
+   "titre": "EU Health Economics & Value Strategy Expert",
+   "resume": "EU. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016, Aidoc has raised over $500 million a",
+   "limite": 0,
+   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5054466101",
+   "source": "Aidoc",
+   "type_source": "entreprise",
+   "publie": "2026-12-22T12:42:20-05:00",
+   "lot": "2026-12-23"
   }
  ],
  "etat_sources": {
@@ -2936,52 +3188,52 @@
    "derniere_activite": "2026-12-22"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-22"
+   "derniere_activite": "2026-12-23"
   }
  },
  "sources_silencieuses": [
