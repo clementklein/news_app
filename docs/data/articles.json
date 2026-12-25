@@ -1,451 +1,7 @@
 {
- "maj": "2026-12-24T11:10:48.361346+00:00",
- "lot": "2026-12-24",
+ "maj": "2026-12-25T11:19:44.920001+00:00",
+ "lot": "2026-12-25",
  "articles": [
-  {
-   "id": "3474e3ee5499",
-   "cat": "sante",
-   "titre": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2424-2435, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "7422889536af",
-   "cat": "sante",
-   "titre": "Postdoctoral position: Statistical Genetics & Causal Inference",
-   "resume": "Developing a robust causal inference framework to elucidate the role of sex hormones in asthma risk Context: Asthma is one of the main non-communicable diseases, with 262 million people affected across the world. Asthma […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/job/postdoctoral-position-statistical-genetics-causal-inference/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-17T10:20:24+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "89c9b661ce9d",
-   "cat": "sante",
-   "titre": "PARI BOY PRO FRANCE / PARI LC SPRINT SP BABY",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4638452/fr/pari-boy-pro-france-/-pari-lc-sprint-sp-baby",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:30:47+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "c6883f7562f3",
-   "cat": "sante",
-   "titre": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2486-2488, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2612076?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "376cba2053f6",
-   "cat": "sante",
-   "titre": "PARI BOY PRO FRANCE / PARI LC SPRINT SP",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4638439/fr/pari-boy-pro-france-/-pari-lc-sprint-sp",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:14:39+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "3e96289db602",
-   "cat": "sante",
-   "titre": "Weekly Survodutide Treatment of Adults with Obesity",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2490-2492, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2612296?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "68b07cc7f5c9",
-   "cat": "sante",
-   "titre": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2488-2490, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2613618?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "07a136c53bcd",
-   "cat": "sante",
-   "titre": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2481-2483, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2609139?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "e77510bb38ad",
-   "cat": "sante",
-   "titre": "Hepatopathic Brain Arteriovenous Malformations",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2484-2486, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2610882?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "7fd3b80f4011",
-   "cat": "sante",
-   "titre": "Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the “P” in P Value Stand for “Patient”?",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2478-2480, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMe2610380?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "832fc8cbfd56",
-   "cat": "sante",
-   "titre": "Personal Neoantigens and Cancer",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2475-2478, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMe2613049?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "46734e1e3f4e",
-   "cat": "sante",
-   "titre": "Skin Findings in Classic Ehlers–Danlos Syndrome",
-   "resume": "New England Journal of Medicine, Volume 395, Issue 24, Page 2461-2461, December 17, 2026.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMicm2607708?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-16T10:00:01+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "fffbcd4ced0a",
-   "cat": "economie",
-   "titre": "Maldives - Maldives ASPIRE Project",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121626210013450",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "99b48103247a",
-   "cat": "economie",
-   "titre": "Kyrgyz Republic - EUROPE AND CENTRAL ASIA- P180909- National Community Initiatives Project  - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726005538755",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "5504d6424e42",
-   "cat": "economie",
-   "titre": "Lao People's Democratic Republic - EAST ASIA AND PACIFIC- P176088- Southeast Asia Regional Economic Corridor and Connectivity Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726024028566",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "5044d125c940",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Collaborative Approach for Resilient Surveillance and Pandemic Preparedness in Indonesia Project - P508811 - Sequence No : 3",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726042021197",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "4b85d87b9f4a",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - Khyber Pakhtunkhwa Citizen-Centered Service Delivery Project - P180707",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726013593503",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "635e4fbf29a7",
-   "cat": "economie",
-   "titre": "Central Asia - EUROPE AND CENTRAL ASIA- P177407- RESILAND CA+ Program: Kyrgyz Republic Resilient Landscape Restoration Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726032540178",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "056bbe480d37",
-   "cat": "economie",
-   "titre": "Concept Project Information Document (PID)",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726040034329",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "f9ea9bd11002",
-   "cat": "economie",
-   "titre": "The A&R Finance Triangle : Turning Adaptation and Resilience Priorities into Financing Strategies - Summary for Decisionmakers",
-   "resume": "This summary for decisionmakers presents the Adaptation and Resilience (A&R) Finance Triangle, the framework at the center of a forthcoming report on how low- and middle-income countries can turn climate adaptation priorities into actionable, country-led financing strategies. Recognizing that large ",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099536211062615390",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "62b7f8cfc510",
-   "cat": "economie",
-   "titre": "Lebanon - LB: Lake Qaraoun Pollution Prevention",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121626202515540",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "df5103f59866",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Forum Fisheries Agency: Pacific Islands Regional Oceanscape Program - Second Phase for Economic Resilience - P177661 - Sequence No : 7",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726025014235",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "8bef016e16b4",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - FSM Skills and Employability Enhancement Project - P176965 - Sequence No : 10",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121626235521661",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "18c6ce83c769",
-   "cat": "economie",
-   "titre": "Bangladesh - SOUTH ASIA- P178077- Economic Acceleration and Resilience for NEET (EARN) - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726021031880",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-17T05:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "56c47bf1e4dd",
-   "cat": "geopolitique",
-   "titre": "Au Conseil de sécurité, le défi d’une paix durable au-delà des cessez-le-feu",
-   "resume": "Au printemps 2003, à Monrovia, des milliers de femmes vêtues de blanc se rassemblent, sous le soleil et la pluie, pour réclamer la fin de la seconde guerre civile libérienne.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160029",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "d05d59c483d6",
-   "cat": "geopolitique",
-   "titre": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
-   "resume": "The Council adopted the 22nd package of economic and individual restrictive measures, tightening the pressure on Russia by targeting key sectors of its economy and further undermining its ability to wage its war of aggression against Ukraine; increasing Russia’s international isolation; and stepping",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-17T10:20:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "b2b781f9d89f",
-   "cat": "geopolitique",
-   "titre": "À l’heure du départ, Guterres dénonce l’impunité des grandes puissances",
-   "resume": "À quinze jours de la fin de son mandat, le chef de l’ONU a dressé, mercredi, un sombre bilan de dix années marquées par la multiplication des conflits armés et le recul de la coopération internationale. Dans une critique à peine voilée des grandes puissances, le Portugais a dénoncé la banalisation d",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160027",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "353df659b6eb",
-   "cat": "geopolitique",
-   "titre": "Remarks by President António Costa at the press conference following the European Council meeting of 16 December 2026",
-   "resume": "During the press conference held after at the end of the European Council meeting of 16 December 2026, President António Costa presented the main results of the discussions on Ukraine and the progress review of the “One Europe, One Market” agenda.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-16T23:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "e11ae3d90f3f",
-   "cat": "geopolitique",
-   "titre": "IA : qui répondra quand la machine fera des dégâts ?",
-   "resume": "Le développement de l’intelligence artificielle (IA) autonome, capable d’agir avec une supervision humaine limitée, fait peser des risques croissants sur les droits humains, de la surveillance de masse aux cyberattaques, en passant par les applications militaires. Face à ces menaces, le Haut-Commiss",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160028",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "fdc1a07a8d61",
-   "cat": "geopolitique",
-   "titre": "Conclusions du Conseil européen, 16 décembre 2026",
-   "resume": "Le 16 décembre, le Conseil européen a adopté des conclusions sur l'Ukraine, la République de Moldavie et l'élargissement.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-16T22:22:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "78bd25632bfb",
-   "cat": "geopolitique",
-   "titre": "Somalie : plus de 30.000 personnes déplacées par les affrontements à Baidoa",
-   "resume": "Les violences à Baidoa, dans le sud-ouest de la Somalie, ont provoqué le déplacement de plus de 30.000 personnes et fait neuf morts et 150 blessés parmi les civils, selon une alerte publiée mardi par le Haut-Commissariat des Nations Unies pour les réfugiés (HCR).",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160025",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "f3b3b7b9742c",
-   "cat": "geopolitique",
-   "titre": "Pablo Hernández de Cos nommé à la présidence de la Banque centrale européenne",
-   "resume": "Le Conseil européen a nommé Pablo Hernández de Cos prochain président de la BCE. Laurence Boone et Markus Brunnermeier ont été nommés membres du directoire de la BCE.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-16T21:45:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "07bc54cca9b9",
-   "cat": "geopolitique",
-   "titre": "Haïti : plus de 30.000 déplacés en deux semaines à Carrefour et Port-au-Prince",
-   "resume": "Plus de 30.000 personnes ont fui les violences armées depuis le 30 novembre dans la région de Port-au-Prince, selon un bilan partiel de l'ONU. Des milliers d'autres attendent encore de pouvoir quitter Carrefour, aux portes de la capitale, où 297 personnes ont été tuées en neuf jours lors d'une opéra",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160024",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "00ca971591ee",
-   "cat": "geopolitique",
-   "titre": "EU priorities for 2027: competitiveness, resilience and affordability",
-   "resume": "The Presidents of the EU institutions signed a new Joint Declaration today on their shared legislative priorities: strengthening Europe's competitiveness, security, and social model by end of 2027.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/16/eu-priorities-for-2027-competitiveness-resilience-and-affordability/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-16T21:30:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "c3d48f97fd76",
-   "cat": "geopolitique",
-   "titre": "Fonds d’urgence de l’ONU : 275 millions de dollars promis pour sauver des vies",
-   "resume": "Trente-huit pays ont promis mardi 275 millions de dollars au Fonds central d’intervention d’urgence des Nations Unies (CERF) pour financer des opérations humanitaires en 2027. Cet engagement, annoncé lors de la conférence annuelle des donateurs au siège de l’ONU, à New York, intervient alors que les",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160026",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-16T12:00:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "8151dc5727c1",
-   "cat": "geopolitique",
-   "titre": "Joint press release following the EU-India Leaders' meeting",
-   "resume": "The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-16T20:05:00+00:00",
-   "lot": "2026-12-17"
-  },
-  {
-   "id": "2a55e3230db2",
-   "cat": "jobs",
-   "titre": "Sales Director - Neurovascular and Cardiovascular",
-   "resume": "US. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016, Aidoc has raised over $500 million a",
-   "limite": 0,
-   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082222101",
-   "source": "Aidoc",
-   "type_source": "entreprise",
-   "publie": "2026-12-16T15:19:53-05:00",
-   "lot": "2026-12-17"
-  },
   {
    "id": "ce4e31d5fdc3",
    "cat": "sante",
@@ -2797,50 +2353,206 @@
    "type_source": "organisation",
    "publie": "2026-12-23T12:00:00+00:00",
    "lot": "2026-12-24"
+  },
+  {
+   "id": "8d20bec59c0b",
+   "cat": "sante",
+   "titre": "Innovation Seminar: Startup Breakfast with Dr.Solange CORRIOL-ROHOU and Dr.François MEYER",
+   "resume": "The next Startup Breakfast will be held on Thursday, January 26, 2027, at 9.00 am in rooms 432-433, Institut Imagine (28 rue du Docteur Roux, Paris) The theme is “Regulatory Challenge and Market Access: […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/event/innovation-seminar-startup-breakfast-with-dr-solange-corriol-rohou-and-dr-francois-meyer/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-24T15:29:31+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "a8fc6737d998",
+   "cat": "economie",
+   "titre": "Madagascar - EASTERN AND SOUTHERN AFRICA- P174477- Madagascar National Water Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526025573353",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "63d537d10944",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Cambodia: Solid Waste and Plastic Management Improvement Project - P170976 - Sequence No : 8",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122426232572779",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "961480067d3c",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - RESILAND Mali Landscape Restoration Project - P177041 - Sequence No : 8",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122426224533376",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "cce1a4cd2aba",
+   "cat": "economie",
+   "titre": "Initial Environmental and Social Review Summary (ESRS) - Digital Republic of the Marshall Islands 2 - P520528",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526041516680",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "2edc5f48c4e7",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - China HCFC Phaseout Project Stage II - P156397 - Sequence No : 16",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526025069404",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "bb076abb21e4",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Improving Public Expenditure Accountability and Tax Administration in North Macedonia (IMPACT) - P513182 - Sequence No : 1",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122426195535583",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "654835e2dc0b",
+   "cat": "economie",
+   "titre": "Turkiye - EUROPE AND CENTRAL ASIA- P180781- T?rkiye Preparedness for Public Health Emergencies Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526022030466",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "240514efcbe7",
+   "cat": "economie",
+   "titre": "Initial Project Information Document (PID) - Digital Republic of the Marshall Islands 2 - P520528",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526041510950",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "66be533f4377",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Angola - Electricity Sector Improvement and Access Project - P166805 - Sequence No : 12",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122426221025953",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "3a66b2cc8df4",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Angola - Electricity Sector Improvement and Access Project - P166805 - Sequence No : 12",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122426221051407",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "14acf361fb54",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Paraiba Improving Water Resources Management and Services Provision - P165683 - Sequence No : 16",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122426211535179",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "b51348bc406f",
+   "cat": "economie",
+   "titre": "Uzbekistan - EUROPE AND CENTRAL ASIA- P181602- Uzbekistan Education System Capacity Building (SCB) Project  - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526040529374",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-25"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "ONU Info": {
    "derniere_activite": "2026-12-24"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "Nature Medicine": {
    "derniere_activite": "2026-12-24"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-25"
   },
   "HAS guides": {
    "derniere_activite": "2026-12-24"
