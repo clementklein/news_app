@@ -1,415 +1,7 @@
 {
- "maj": "2026-12-25T11:19:44.920001+00:00",
- "lot": "2026-12-25",
+ "maj": "2026-12-26T10:48:53.437259+00:00",
+ "lot": "2026-12-26",
  "articles": [
-  {
-   "id": "ce4e31d5fdc3",
-   "cat": "sante",
-   "titre": "[Editorial] Science cannot be judged by volume or speed",
-   "resume": "A recent report from Elsevier (The Lancet's publisher) and Jisc found that annual global research output has grown eight-fold from approximately 500 000 publications in 1975 to 4 million in 2025, and is showing no signs of slowing down. According to the paper, the overall growth rate has been stable",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-19T00:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "f18d1031d3a5",
-   "cat": "sante",
-   "titre": "Erratum: Vol. 75, No. SS-2",
-   "resume": "This report describes an erratum for Vol. 75, No. SS-2.",
-   "limite": 0,
-   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767136",
-   "source": "CDC - MMWR",
-   "type_source": "institution",
-   "publie": "2026-12-17T18:15:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "6a6787ae3006",
-   "cat": "sante",
-   "titre": "P2T grant: looking inside the Legionella vacuole",
-   "resume": "I received a P2T grant from the Technology Training Program, thanks to the Scientific Programming and Incentive Actions Department (SPAIS) at the Institut Pasteur, for my project DUALMET. The grant allowed me to spend […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/project/p2t-grant-looking-inside-the-legionella-vacuole/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-18T08:51:21+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "91f28c248c97",
-   "cat": "sante",
-   "titre": "LYV ENDO",
-   "resume": "Thérapie numérique destinée aux patientes adultes atteintes d'endométriose",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4639452/fr/lyv-endo",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-17T14:30:33+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "69397d555364",
-   "cat": "sante",
-   "titre": "Décision n°2026.0259/DC/SEM du 17 décembre 2026 du collège de la Haute Autorité de santé portant adoption de la fiche de bon usage du médicament intitulée « Les médicaments biosimilaires »",
-   "resume": "Le document ci-dessous est la décision du Collège de la Haute Autorité de santé adoptant la publication accessible par le lien situé dans l'encadré \"En savoir +\".",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4640695/fr/decision-n2026-0259/dc/sem-du-17-decembre-2026-du-college-de-la-haute-autorite-de-sante-portant-adoption-de-la-fiche-de-bon-usage-du-medicament-intitulee-les-medicaments-biosimilaires",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-18T08:59:39+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "9eef1fa2a1a3",
-   "cat": "sante",
-   "titre": "[Comment] Preservation of muscle mass during weight loss: a new era of obesity pharmacotherapies?",
-   "resume": "Obesity is a chronic disease that requires an integrated and frequently escalating treatment approach ranging from personalised behaviour interventions to pharmacological treatments and surgical interventions.1",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-19T00:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "2898332a7140",
-   "cat": "sante",
-   "titre": "Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site - California, August 2024-April 2025",
-   "resume": "This report describes seven confirmed and six probable coccidioidomycosis cases among construction workers at a California solar farm.",
-   "limite": 0,
-   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135",
-   "source": "CDC - MMWR",
-   "type_source": "institution",
-   "publie": "2026-12-17T18:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "fb3fe4023453",
-   "cat": "sante",
-   "titre": "ICEFORCE 2.1 CX 90°",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4639307/fr/iceforce-2-1-cx-90",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-17T11:10:02+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "75d033fe60e9",
-   "cat": "sante",
-   "titre": "Décision n°2026.0262/DC/SG du 17 décembre 2026 du collège de la Haute Autorité de santé relative aux frais occasionnés par les déplacements temporaires des agents, des membres du collège et des collaborateurs non permanents",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4639510/fr/decision-n2026-0262/dc/sg-du-17-decembre-2026-du-college-de-la-haute-autorite-de-sante-relative-aux-frais-occasionnes-par-les-deplacements-temporaires-des-agents-des-membres-du-college-et-des-collaborateurs-non-permanents",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-17T15:40:54+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "ffc108a2a63f",
-   "cat": "sante",
-   "titre": "[Comment] 2026 Wakley Prize: learning to belong",
-   "resume": "Earlier this year we invited essay submissions for the Wakley Prize about a formative learning experience in your medical career. We asked “What challenges did you face? What—and who—helped you to overcome them? How did you acquire not only knowledge, but wisdom? There could be a specific incident, ",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02510-9/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-19T00:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "56268a5a102f",
-   "cat": "sante",
-   "titre": "Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider - New York City, 2024",
-   "resume": "This report describes cases of hepatitis C virus outbreak among patients at an office-based surgery center in New York City.",
-   "limite": 0,
-   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767134",
-   "source": "CDC - MMWR",
-   "type_source": "institution",
-   "publie": "2026-12-17T18:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "7ec80db29f4b",
-   "cat": "sante",
-   "titre": "ICESPHERE 1.5 CX 90°",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4639301/fr/icesphere-1-5-cx-90",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-17T11:10:02+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "6f01335ae08c",
-   "cat": "economie",
-   "titre": "ECB wage tracker at 2.7% in 2027",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-   "source": "BCE - communiqués",
-   "type_source": "institution",
-   "publie": "2026-12-18T09:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "979719e8d97a",
-   "cat": "economie",
-   "titre": "Comptes nationaux",
-   "resume": "Cet espace recense les publications de la comptabilité nationale, représentation globale détaillée et chiffrée de l’activité économique de la France. Son principal agrégat est le produit intérieur brut (PIB). Elle se décline en comptes annuels, trimestriels et thématiques, ainsi qu’en comptes « augm",
-   "limite": 0,
-   "lien": "https://www.insee.fr/fr/statistiques/8071406",
-   "source": "INSEE",
-   "type_source": "organisation",
-   "publie": "2026-12-17T16:11:18+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "3c8f4cb24b86",
-   "cat": "economie",
-   "titre": "Inclusive Business in Action : Initial Analyses of ABERA Cohort 2 Financial and Agricultural Service Providers",
-   "resume": "This reading deck presents initial findings from the Accelerating Business to Empower Rural Women in Agriculture (ABERA) initiative, a collaboration between CGAP and IDH, examining how financial and agricultural service providers can develop commercially viable business models while improving rural ",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121626213023553",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2027-01-01T05:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "0e2da7c80598",
-   "cat": "economie",
-   "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "source": "BCE - communiqués",
-   "type_source": "institution",
-   "publie": "2026-12-17T14:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "a918da5c0ce0",
-   "cat": "economie",
-   "titre": "Monetary policy decisions",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-   "source": "BCE - communiqués",
-   "type_source": "institution",
-   "publie": "2026-12-17T13:15:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "d94c64565c76",
-   "cat": "economie",
-   "titre": "Economie et Statistique / Economics and Statistics no 551 - 2026",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.insee.fr/fr/statistiques/9193603",
-   "source": "INSEE",
-   "type_source": "organisation",
-   "publie": "2026-12-17T16:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "2e74f6fbd963",
-   "cat": "economie",
-   "titre": "Les populations de référence des communes au 1er janvier 2025",
-   "resume": "Au 1er janvier 2025, la population de la France hors Mayotte s’établit officiellement à 68 664 292 habitants. Elle augmente en moyenne de +0,41 % par an entre 2019 et 2025, un rythme proche de celui connu entre 2013 et 2019. D’une période à l’autre, la contribution du solde naturel passe de +0,29 % ",
-   "limite": 0,
-   "lien": "https://www.insee.fr/fr/statistiques/9195882",
-   "source": "INSEE",
-   "type_source": "organisation",
-   "publie": "2026-12-17T11:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "97a654d2fa1a",
-   "cat": "economie",
-   "titre": "The Business Case for Serving Rural Women : Design Choices That Unlock Value",
-   "resume": "This Focus Note examines the business case for providing financial and agricultural services to rural women and identifies business model design choices that can improve commercial performance while strengthening women's incomes, livelihoods, and climate resilience. Drawing on evidence from the Acce",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121626213017835",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-31T05:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "192026d17fbf",
-   "cat": "economie",
-   "titre": "Appraisal Environmental and Social Review Summary (ESRS) - Bihar Rural Transformation Project  - P512959",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726230034040",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-18T05:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "7deecdcf67ce",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Accelerating Transport and Trade Connectivity in Eastern South Asia – Nepal Phase 1 Project - P177902 - Sequence No : 11",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121826013023394",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-18T05:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "c24e4a29bb5d",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Costa Rica Fiscal Management Improvement Project - P172352 - Sequence No : 13",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726211039905",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-18T05:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "922adfc6e4d1",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Indonesia: National Urban Flood Resilience Project (NUFReP) - P173671 - Sequence No : 8",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121726215529488",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-18T05:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "f6ef7e46bb7b",
-   "cat": "geopolitique",
-   "titre": "Corne de l’Afrique : le chef de l’ONU s’inquiète des répercussions régionales de la guerre au Soudan",
-   "resume": "Le Secrétaire général des Nations Unies, António Guterres, s'est dit vivement préoccupé par la dégradation de la situation sécuritaire au Soudan et par le risque d'une nouvelle escalade régionale du conflit, sur fond de tensions croissantes dans la Corne de l'Afrique.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160032",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-17T12:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "bcbe0db88f3d",
-   "cat": "geopolitique",
-   "titre": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
-   "resume": "The EU and Ukraine opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5).",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-18T09:30:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "0f0f16ef4b22",
-   "cat": "geopolitique",
-   "titre": "Yémen : un million de civils pris au piège dans Taëz assiégée",
-   "resume": "Le chef des droits de l'homme de l'ONU a averti jeudi que la situation des civils pris au piège à Taëz, ville assiégée du Yémen, atteignait un point critique. Coupeés des approvisionnements essentiels et exposées aux hostilités, un million de personnes voient leur survie de plus en plus menacée.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160030",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-17T12:00:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "6d1e4124bcc6",
-   "cat": "geopolitique",
-   "titre": "Simplification: Council greenlights law to cut red tape for small packaging producers",
-   "resume": "Council adopts a new regulation suspending extended producer responsibility for small packaging producers.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-17T16:43:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "04fc519a3150",
-   "cat": "geopolitique",
-   "titre": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
-   "resume": "Approximate timings and press opportunities.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-17T16:25:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "c667ecff3f61",
-   "cat": "geopolitique",
-   "titre": "Déclaration à la presse du président António Costa en amont de la réunion des dirigeants UE-Inde",
-   "resume": "Le président du Conseil européen, António Costa, s'est adressé à la presse avant la réunion des dirigeants UE-Inde tenue à Bruxelles le 16 décembre 2026.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-16T15:35:00+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "0de4b210205d",
-   "cat": "jobs",
-   "titre": "2026-18276 - Chargé de projets scientifiques internationaux - H/F/X",
-   "resume": "Métier : Pilotage/Cadre administratif confirmé (Pilotage) Type de contrat : Contrat à durée déterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Paris (15è arrondissemen",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18276&idOrigine=502&LCID=1036&offerReference=2026-18276",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-17T15:54:27+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "d222bd9d7233",
-   "cat": "jobs",
-   "titre": "Director of Clinical Operations",
-   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
-   "limite": 0,
-   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082774101",
-   "source": "Aidoc",
-   "type_source": "entreprise",
-   "publie": "2026-12-17T07:26:38-05:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "73eddaa1ab72",
-   "cat": "jobs",
-   "titre": "2026-18392 - Chef de projet européen H/F/X",
-   "resume": "Métier : Pilotage/Cadre administratif confirmé (Pilotage) Type de contrat : Contrat à durée indéterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. L'Institut Pasteur coordonne YERSIVAX, projet collaboratif eur",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18392&idOrigine=502&LCID=1036&offerReference=2026-18392",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-17T15:52:07+00:00",
-   "lot": "2026-12-18"
-  },
-  {
-   "id": "59ff11deac29",
-   "cat": "jobs",
-   "titre": "IT Support Specialist",
-   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
-   "limite": 0,
-   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082867101",
-   "source": "Aidoc",
-   "type_source": "entreprise",
-   "publie": "2026-12-17T07:25:48-05:00",
-   "lot": "2026-12-18"
-  },
   {
    "id": "5ceb1eeedd00",
    "cat": "sante",
@@ -2509,59 +2101,263 @@
    "type_source": "organisation",
    "publie": "2026-12-25T05:00:00+00:00",
    "lot": "2026-12-25"
+  },
+  {
+   "id": "3c8f4cb24b86",
+   "cat": "economie",
+   "titre": "Inclusive Business in Action : Initial Analyses of ABERA Cohort 2 Financial and Agricultural Service Providers",
+   "resume": "This reading deck presents initial findings from the Accelerating Business to Empower Rural Women in Agriculture (ABERA) initiative, a collaboration between CGAP and IDH, examining how financial and agricultural service providers can develop commercially viable business models while improving rural ",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121626213023553",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "97a654d2fa1a",
+   "cat": "economie",
+   "titre": "The Business Case for Serving Rural Women : Design Choices That Unlock Value",
+   "resume": "This Focus Note examines the business case for providing financial and agricultural services to rural women and identifies business model design choices that can improve commercial performance while strengthening women's incomes, livelihoods, and climate resilience. Drawing on evidence from the Acce",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099121626213017835",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "e54bd4e5a690",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Bangladesh Regional Connectivity Project 1 - P154580",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526195535663",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-26T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "33d4df85006d",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - KH - Road Asset Management Project II - P150572",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122626003045684",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-26T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "0fcb7c93728b",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Education Support Program - P167619 - Sequence No : 14",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526081524293",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "ed17f1aed15b",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Türkiye Flood and Drought Management Project - P179313 - Sequence No : 5",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526082542060",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "2a627f95bfe8",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Lao PDR Climate Resilient Road Connectivity Improvement Project - P179284 - Sequence No : 5",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526180524647",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "ef26bf1a540b",
+   "cat": "economie",
+   "titre": "Uzbekistan - EUROPE AND CENTRAL ASIA- P181937- Tashkent- Andijan toll Road - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526083537896",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "ebf20e6ffb50",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Nigeria: Improved Child Survival Program for Human Capital MPA - P167156 - Sequence No : 14",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526103044368",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "ca51c72730c3",
+   "cat": "economie",
+   "titre": "Readiness Environmental and Social Review Summary (ESRS) - Nigeria Early Childhood Development - P519039",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526140038692",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "47cdb013c8ff",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Building Institutional Foundations for an Effective Public Service Project - P500500 - Sequence No : 4",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526124021175",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "b160a7228beb",
+   "cat": "economie",
+   "titre": "Initial Environmental and Social Review Summary (ESRS) - Tonga Digital Transformation Project - P520329",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122526124513154",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-25T05:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "99a993ebf5e2",
+   "cat": "geopolitique",
+   "titre": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
+   "resume": "Alors que le conflit au Yémen s’enlise, les services de santé, mis à rude épreuve, continueront de bénéficier d’un soutien médical spécialisé dont ils ont cruellement besoin dans trois gouvernorats du pays, a annoncé jeudi l’Organisation mondiale de la santé (OMS).",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160068",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-24T12:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "79e1296e2ac3",
+   "cat": "geopolitique",
+   "titre": "Coronavirus MERS : trois cas en Chine soulèvent la question de la propagation du virus",
+   "resume": "Trois cas d’infection par le coronavirus responsable du syndrome respiratoire du Moyen-Orient (MERS), dont un mortel, ont été recensés dans le nord-ouest de la Chine. Alors que l’origine de ces contaminations reste inconnue, l’Organisation mondiale de la santé (OMS) appelle à renforcer la surveillan",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160067",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-24T12:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "ec55e04eeb8b",
+   "cat": "geopolitique",
+   "titre": "Washington pressée de renoncer à son projet d’expulsion de milliers de Somaliens",
+   "resume": "Le chef des droits humains de l’ONU a dénoncé jeudi la décision de l’administration américaine de contraindre 4 400 Somaliens à quitter les États-Unis d’ici à la mi-février, sous peine d’expulsion. La mesure, temporairement suspendue par la justice du pays, risque, selon lui, de contrevenir aux obli",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160066",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-24T12:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "08c18d26d3d1",
+   "cat": "geopolitique",
+   "titre": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
+   "resume": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS),",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160065",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-24T12:00:00+00:00",
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "ebb1860bc3db",
+   "cat": "geopolitique",
+   "titre": "Face à l’essor de la cybercriminalité, l’ONU presse les États de ratifier son traité",
+   "resume": "Des rançongiciels aux centres d’escroquerie d’Asie du Sud-Est, les réseaux criminels exploitent les technologies numériques pour étendre leurs activités au-delà des frontières. Deux ans après l’adoption de la Convention des Nations Unies contre la cybercriminalité, l’ONU a appelé jeudi les États à a",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-24T12:00:00+00:00",
+   "lot": "2026-12-26"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-26"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "Nature Medicine": {
    "derniere_activite": "2026-12-24"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "OCDE": {
    "derniere_activite": "2026-12-25"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-25"
+   "derniere_activite": "2026-12-26"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-26"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-26"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-26"
   }
  },
  "sources_silencieuses": [
