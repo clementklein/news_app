@@ -1,367 +1,7 @@
 {
- "maj": "2026-12-27T10:57:13.684835+00:00",
- "lot": "2026-12-27",
+ "maj": "2026-12-28T12:48:48.151141+00:00",
+ "lot": "2026-12-28",
  "articles": [
-  {
-   "id": "15d677c77b4d",
-   "cat": "sante",
-   "titre": "Examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
-   "resume": "Anus, rectum, anesthésie locorégionale, voie anale, chirurgie proctologique, proctologie",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4640910/fr/examen-de-l-anus-et-du-rectum-sous-anesthesie-locoregionale-par-voie-anale",
-   "source": "HAS guides",
-   "type_source": "organisation",
-   "publie": "2026-12-18T09:56:58+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "fad27db8124e",
-   "cat": "sante",
-   "titre": "ICEROD 1.5 CX 90°, ICEROD 1.5 MRI 90°",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4639289/fr/icerod-1-5-cx-90-icerod-1-5-mri-90",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-17T11:10:01+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "9357c1897c28",
-   "cat": "sante",
-   "titre": "Avis n°2026.0086/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des tumeurs kystiques pancréatiques",
-   "resume": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des tumeur",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4641063/fr/avis-n2026-0086/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-d-endomicroscopie-confocale-par-aiguille-de-ponction-pour-la-caracterisation-des-tumeurs-kystiques-pancreatiques",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-18T10:57:13+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "b539c668eb36",
-   "cat": "sante",
-   "titre": "[World Report] UN seeks $37 billion for emergency aid in 2027",
-   "resume": "Global humanitarian needs are expected to rise in 2027, as conflicts, the climate emergency, and disease outbreaks are deepening crises worldwide. John Zarocostas reports from Geneva.",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02589-4/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-19T00:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "74c75b769d55",
-   "cat": "sante",
-   "titre": "Thermoablation hémorroïdaire par radiofréquence ou laser",
-   "resume": "Thermoablation hémorroïdaire, radiofréquence, laser, proctologie",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4640858/fr/thermoablation-hemorroidaire-par-radiofrequence-ou-laser",
-   "source": "HAS guides",
-   "type_source": "organisation",
-   "publie": "2026-12-18T09:49:12+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "791546c8aea0",
-   "cat": "sante",
-   "titre": "ICESEED 1.5 90°, ICESEED 1.5 MRI; ICESEED 1.5 CX 90°, ICESEED 1.5 CX S 90°",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4639286/fr/iceseed-1-5-90-iceseed-1-5-mri-iceseed-1-5-cx-90-iceseed-1-5-cx-s-90",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-17T11:10:01+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "6c84c7dce0fd",
-   "cat": "sante",
-   "titre": "Avis n°2026.0087/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif au projet d’arrêté relatif à la prise en charge par l’assurance maladie de la dermopigmentation de l’aréole mammaire à visée reconstructrice réalisée par un professionnel exerçant une activité de tatouage",
-   "resume": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé concernant le projet d’arrêté relatif à la prise en charge par l’assurance maladie de la dermopigmentation de l’aréole mammaire à visée reconstructrice réalisée par un professionnel exerçant une activité de tatouage",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4641040/fr/avis-n2026-0087/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-au-projet-d-arrete-relatif-a-la-prise-en-charge-par-l-assurance-maladie-de-la-dermopigmentation-de-l-areole-mammaire-a-visee-reconstructrice-realisee-par-un-professionnel-exercant-une-activite-de-tatouage",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-18T10:43:30+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "c4d5f5a229ba",
-   "cat": "sante",
-   "titre": "[World Report] Iran facing huge mental health burden",
-   "resume": "Iranian's are reporting depression and suicide after economic crises, war, and repression. Sharmila Devi reports.",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02590-0/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-19T00:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "54c4bba38dc4",
-   "cat": "sante",
-   "titre": "Traitement d’un sinus pilonidal périnéo-fessier par excision d’une ou plusieurs fossettes cutanées, puis curetage et sclérose du ou des kystes sous-jacents, avec ou sans procédé physique (laser ou autre)",
-   "resume": "Sinus pilonidal périnéo-fessier, sclérose par laser, proctologie",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4640819/fr/traitement-d-un-sinus-pilonidal-perineo-fessier-par-excision-d-une-ou-plusieurs-fossettes-cutanees-puis-curetage-et-sclerose-du-ou-des-kystes-sous-jacents-avec-ou-sans-procede-physique-laser-ou-autre",
-   "source": "HAS guides",
-   "type_source": "organisation",
-   "publie": "2026-12-18T09:41:16+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "a51503ec6b66",
-   "cat": "sante",
-   "titre": "ICEPEARL 2.1 CX 90°",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4639280/fr/icepearl-2-1-cx-90",
-   "source": "HAS DM",
-   "type_source": "organisation",
-   "publie": "2026-12-17T11:10:01+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "6228bf3295af",
-   "cat": "sante",
-   "titre": "Avis n°2026.0081/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la résection de la muqueuse rectale avec plicature hémicirconférentielle antérieure de la musculeuse par voie anale, avec anoplastie muqueuse postérieure",
-   "resume": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la résection de la muqueuse rectale avec plicature hémicirconférentielle antérieure de la m",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4641036/fr/avis-n2026-0081/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-anterieure-de-la-musculeuse-par-voie-anale-avec-anoplastie-muqueuse-posterieure",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-18T10:41:04+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "519c426c0230",
-   "cat": "sante",
-   "titre": "[World Report] Research focus: Our Future Health",
-   "resume": "The world's largest longitudinal research cohort hopes to provide unprecedented insights into health. Talha Burki reports.",
-   "limite": 0,
-   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02591-2/fulltext?rss=yes",
-   "source": "The Lancet",
-   "type_source": "revue",
-   "publie": "2026-12-19T00:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "faf395524c6d",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - Djibouti Integrated Slum Upgrading Project - P162901",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122026021593498",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-20T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "080fdb598f7c",
-   "cat": "economie",
-   "titre": "Turkiye - EUROPE AND CENTRAL ASIA- P171471- Support for Transition to Labor Market Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926055513104",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "a03612d8f4d4",
-   "cat": "economie",
-   "titre": "India - SOUTH ASIA- P177876- West Bengal Accelerated Development of Minor Irrigation Project - Phase II - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926124067895",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "091357c77438",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Digital Innovation and Green Technology Project - P180755 - Sequence No : 7",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926154031221",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "511dcc7e9077",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Restoring Essential Services for Health and Advancing Preparedness for Emergencies Project - P176532 - Sequence No : 9",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926071021359",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "1a2ed679e16d",
-   "cat": "economie",
-   "titre": "India - SOUTH ASIA- P177876- West Bengal Accelerated Development of Minor Irrigation Project - Phase II - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926124584270",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "510b375c5ae8",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Women Entrepreneurship Development and Access to Finance Program  - P500561 - Sequence No : 2",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926044039226",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "39af799f8bcd",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Accelerating Innovation and Catalyzing Capacity for Resilience in Africa - FSRP Phase 4 - P515128 - Sequence No : 2",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926084040787",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "958c638fb6ca",
-   "cat": "economie",
-   "titre": "- - P517113-  - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926061530003",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "90678acf81fd",
-   "cat": "economie",
-   "titre": "Georgia - EUROPE AND CENTRAL ASIA- P175629- Georgia Resilient Agriculture, Irrigation, and Land Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926115521466",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "07bcf80174aa",
-   "cat": "economie",
-   "titre": "Pacific 1 - EAST ASIA AND PACIFIC- P508550- Pacific Healthy Islands Transformation Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926050040804",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "e8f531501388",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Technology for Youth and Jobs - P172571 - Sequence No : 12",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099121926084528880",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-19T05:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "6fdefa738883",
-   "cat": "geopolitique",
-   "titre": "Afghanistan : la double peine des femmes",
-   "resume": "Malgré la prise en charge d’un million d’enfants contre la malnutrition aiguë cette année en Afghanistan, la crise nutritionnelle s'aggrave alors que les financements font défaut. Dans un pays où les restrictions imposées aux femmes et aux filles limitent déjà l'accès aux soins et à l'éducation, l'U",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160040",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-18T12:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "7f9065e31b58",
-   "cat": "geopolitique",
-   "titre": "En RDC, le Conseil de sécurité ouvre la voie à un retour des Casques bleus au Sud-Kivu",
-   "resume": "Deux ans et demi après leur retrait du Sud-Kivu, les soldats de la paix de l’ONU pourraient reprendre pied dans cette province de l’est de la République démocratique du Congo, dont de vastes pans sont aux mains des rebelles. Le Conseil de sécurité a renouvelé à l’unanimité, vendredi, le mandat de sa",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160045",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-18T12:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "7439f040269a",
-   "cat": "geopolitique",
-   "titre": "Gaza : faute de moyens, l’OMS prévoit jusqu’à six ans d’attente pour équiper les amputés de prothèse",
-   "resume": "Alors que les intempéries hivernales accentuent la détresse des personnes handicapées à Gaza, l’Organisation mondiale de la santé (OMS) alerte sur l’ampleur des besoins en matière de réadaptation. Quelque 6 600 personnes amputées ont besoin de prothèses et de soins spécialisés. Faute de matériel, de",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160039",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-18T12:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "a962a75f6c58",
-   "cat": "geopolitique",
-   "titre": "Avant son départ, Guterres appelle à poursuivre la réforme de l’ONU",
-   "resume": "À moins de deux semaines de son départ, le chef des Nations Unies a présenté, vendredi, le bilan de son initiative de réforme « ONU80 ». Si les réductions d’effectifs, les coupes budgétaires et la refonte des services administratifs ont profondément modifié le fonctionnement de l’organisation, la po",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160043",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-18T12:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "e7ab46cd1a85",
-   "cat": "geopolitique",
-   "titre": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",
-   "resume": "Après 48 ans de présence dans le sud du Liban, la force de maintien de la paix de l’ONU verra son mandat expirer le 31 décembre. Une résolution adoptée vendredi par le Conseil de sécurité lui permettra de continuer à épauler l’armée libanaise durant son retrait en 2027. Mais la question du dispositi",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160041",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-18T12:00:00+00:00",
-   "lot": "2026-12-20"
-  },
-  {
-   "id": "070785a7f7c9",
-   "cat": "geopolitique",
-   "titre": "Près de la moitié des migrants internationaux vivent dans leur région d’origine",
-   "resume": "Contrairement aux idées reçues, près de 45 % des migrants internationaux vivent dans leur région d'origine. À l'occasion de la Journée internationale des migrants, célébrée le 18 décembre, l'Organisation internationale pour les migrations (OIM) invite à porter un autre regard sur les réalités migrat",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160038",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-18T12:00:00+00:00",
-   "lot": "2026-12-20"
-  },
   {
    "id": "bc8834adc47c",
    "cat": "sante",
@@ -2065,59 +1705,275 @@
    "type_source": "organisation",
    "publie": "2026-12-26T05:00:00+00:00",
    "lot": "2026-12-27"
+  },
+  {
+   "id": "96fef1e0d061",
+   "cat": "economie",
+   "titre": "Ukraine - EUROPE AND CENTRAL ASIA- P181604- Center for Advancement in Restoration and Modernization Capacity - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726195028570",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-28T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "9f48734631bf",
+   "cat": "economie",
+   "titre": "Bolivia - LATIN AMERICA AND CARIBBEAN- P175672- Innovation for Resilient Food Systems (Alianzas Rurales - PAR III) Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726203522181",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-28T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "ac3633a6e481",
+   "cat": "economie",
+   "titre": "Tajikistan - EUROPE AND CENTRAL ASIA- P175356- Tajikistan Strengthening Water and Irrigation Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122826034518834",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-28T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "fefa0bcd21ea",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Virtual Cooperatives of Pastoral Livestock Communities - P174733",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122826001531218",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-28T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "1e7e7df0ab7c",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Integration of Social Accountability into National and Subnational Systems Phase II - P178921 - Sequence No : 7",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122826004017164",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-28T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "3c1824090a77",
+   "cat": "economie",
+   "titre": "Uganda - EASTERN AND SOUTHERN AFRICA- P511300- Uganda Cities and Municipalities Infrastructure Development (UCMID) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122826015538306",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-28T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "fe37bdf08275",
+   "cat": "economie",
+   "titre": "Pakistan - MID EAST,NORTH AFRICA,AFG,PAK- P170230- Electricity Distribution Efficiency Improvement Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726073017867",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-27T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "bc854deb6499",
+   "cat": "economie",
+   "titre": "Ethiopia - EASTERN AND SOUTHERN AFRICA- P175167- Ethiopia Program for Results (Hybrid) for Strengthening  Primary Health Care Services. - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726103563711",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-27T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "49c12fc60402",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Rural Electrification Project - P170132 - Sequence No : 14",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726161555478",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-27T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "2c11b6751c57",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - China Partnership for Market Implementation Project - P504267 - Sequence No : 2",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726052517891",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-27T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "4d0697bf50ad",
+   "cat": "economie",
+   "titre": "Bangladesh - SOUTH ASIA- P506691- Strengthening Institutions for Transparency and Accountability (SITA) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726063514742",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-27T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "fec99e93f2d3",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Ethiopia Digital ID for Inclusion and Services Project - P179040 - Sequence No : 6",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122726185042378",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-27T05:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "da3cf3901e4a",
+   "cat": "geopolitique",
+   "titre": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
+   "resume": "Alors que la reprise des combats au Yémen a jeté sur les routes plus de 400 000 personnes et que l’accès humanitaire se restreint, des femmes enceintes accouchent sans assistance médicale. Faute de financements, les structures d’accueil des victimes de violences sexistes et sexuelles sont, elles aus",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160072",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-27T12:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "260f73b94770",
+   "cat": "geopolitique",
+   "titre": "Soudan : la guerre gagne l’est du pays, où des milliers de civils avaient trouvé refuge",
+   "resume": "Des milliers de civils ont fui ces derniers jours les combats entre l’armée soudanaise et les paramilitaires des Forces de soutien rapide dans l’État de Gedaref, à la frontière avec l’Éthiopie. Dimanche, l’ONU s’est alarmée du sort de plus de 200 000 réfugiés et déplacés déjà installés dans cette ré",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160071",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-27T12:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "e9da5b1f3f3a",
+   "cat": "geopolitique",
+   "titre": "Noël à Gaza : des vœux de paix et de justice pour tous",
+   "resume": "Dans l’église de la Sainte-Famille, au cœur de la vieille ville de Gaza, des Palestiniens se sont réunis jeudi pour célébrer la messe de la nuit de Noël, dans des conditions humanitaires difficiles, avec l’espoir de voir la paix revenir et leurs enfants grandir en sécurité.",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160070",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-26T12:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "34023a8bdc35",
+   "cat": "geopolitique",
+   "titre": "À Dubaï, les vétérans de l’humanitaire au cœur de l’aide d’urgence de l’ONU",
+   "resume": "Parmi les 22 personnes qui assurent le fonctionnement du plus grand des cinq entrepôts d’aide d’urgence des Nations Unies, situé à Dubaï, figurent des humanitaires chevronnés qui ont participé à des opérations de terrain aux quatre coins du monde.",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160069",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-26T12:00:00+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "3aed91178743",
+   "cat": "jobs",
+   "titre": "2026-17058 - Ingénieur système Linux H/F/X",
+   "resume": "Métier : Informatique/Ingénieur technique confirmé (Informatique) Type de contrat : Contrat à durée indéterminée Description du poste : 🔬 L'Institut Pasteur, Institut de recherche Interdisciplinaire et International, contribue depuis plus de 130 ans à l'histoire de la science, de la médecine et de l",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17058&idOrigine=502&LCID=1036&offerReference=2026-17058",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-28T10:23:16+00:00",
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "23eb99ee321b",
+   "cat": "jobs",
+   "titre": "2026-17987 - Comptable Fournisseurs H/F/X",
+   "resume": "Métier : Finance/Technicien administratif (Finance) Type de contrat : Contrat à durée indéterminée Description du poste : 🔬L'Institut Pasteur, Institut de recherche Interdisciplinaire et International, contribue depuis plus de 130 ans à l'histoire de la science, de la médecine et de la santé publiqu",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=17987&idOrigine=502&LCID=1036&offerReference=2026-17987",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-28T10:12:33+00:00",
+   "lot": "2026-12-28"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "Nature Medicine": {
    "derniere_activite": "2026-12-24"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-27"
+   "derniere_activite": "2026-12-28"
   }
  },
  "sources_silencieuses": [
