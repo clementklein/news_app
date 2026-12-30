@@ -1,295 +1,7 @@
 {
- "maj": "2026-12-29T12:00:06.756724+00:00",
- "lot": "2026-12-29",
+ "maj": "2026-12-30T11:34:11.171851+00:00",
+ "lot": "2026-12-30",
  "articles": [
-  {
-   "id": "b6c37a098b03",
-   "cat": "sante",
-   "titre": "Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
-   "resume": "Nature Medicine, Published online: 21 December 2026; doi:10.1038/s41591-026-04865-x Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
-   "limite": 0,
-   "lien": "https://www.nature.com/articles/s41591-026-04865-x",
-   "source": "Nature Medicine",
-   "type_source": "revue",
-   "publie": "2026-12-21T00:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "4578a5f1490c",
-   "cat": "sante",
-   "titre": "Bryan Jimenez Araya",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/member/bryan-jimenez-araya/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-21T12:38:42+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "c1cf0772eda3",
-   "cat": "sante",
-   "titre": "Séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie - rapport d'évaluation",
-   "resume": "Evaluer l’intérêt clinique de l’utilisation du SHD ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4641713/fr/sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie-rapport-d-evaluation",
-   "source": "HAS guides",
-   "type_source": "organisation",
-   "publie": "2026-12-21T10:00:44+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "75611bddbfe7",
-   "cat": "sante",
-   "titre": "Avis n°2026.0091/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie",
-   "resume": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique ",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4641984/fr/avis-n2026-0091/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-de-sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-21T10:13:55+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "8ab693546335",
-   "cat": "sante",
-   "titre": "Décision n 2026.0272/DC/SEAP du 17 décembre 2026 du collège de la HAS portant adoption du rapport d’évaluation technologique intitulé « Séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie »",
-   "resume": "Le document ci-dessous est la décision du collège de la Haute Autorité de santé adoptant le rapport qui est accessible par le lien situé dans la rubrique « Voir aussi »",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4641883/fr/decision-n-2026-0272/dc/seap-du-17-decembre-2026-du-college-de-la-has-portant-adoption-du-rapport-d-evaluation-technologique-intitule-sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-21T10:10:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "7f1f5a60d006",
-   "cat": "economie",
-   "titre": "Official Documents- Amendment No. 2 to the GPE Grant Agreement for Grant TF0B0846.pdf",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099010125191591417",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-31T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "5194f770ea4a",
-   "cat": "economie",
-   "titre": "Official Documents- Loan Agreement for Loan 9619-BR.pdf",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099010125194536043",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-31T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "29adad54cc69",
-   "cat": "economie",
-   "titre": "Official Documents- Amendment  No. 1 to the GRPBA Grant Agreement for Grant TF0B3026.pdf",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099010125183538911",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-31T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "a5985fd294ec",
-   "cat": "economie",
-   "titre": "Official Documents- Disbursement and Financial Information Letter for Additional Financing for TF0C6881 and TF0C6868.pdf",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099010125183017477",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-30T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "23bbdf207502",
-   "cat": "economie",
-   "titre": "Gabon - WESTERN AND CENTRAL AFRICA- P177372- Gabon Urban Development Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122126210531540",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "2b51fc28f807",
-   "cat": "economie",
-   "titre": "Pakistan - MID EAST,NORTH AFRICA,AFG,PAK- P176594- Getting Results: Access and Delivery of Quality Education Services in Punjab Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226004536928",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "92000cc4a0f5",
-   "cat": "economie",
-   "titre": "Stakeholder Engagement Plan (SEP) - Pakistan Bold Reforms for Investment-Driven Growth and Employment Program - P517511",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226021518510",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "faef2cf82fb5",
-   "cat": "economie",
-   "titre": "Ethiopia - EASTERN AND SOUTHERN AFRICA- P174385- Second Ethiopia Resilient Landscapes and Livelihoods Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226040535558",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "60c909db6785",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - Lao Health and Nutrition Services Access Project II - P178957",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122126230017364",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "898e2240335b",
-   "cat": "economie",
-   "titre": "Environmental and Social Commitment Plan (ESCP) - Pakistan Bold Reforms for Investment-Driven Growth and Employment Program - P517511",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226021534884",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "7ca7720c39b2",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Tajikistan Millati Solim Project - P178831 - Sequence No : 7",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226025036586",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "2128236495d9",
-   "cat": "economie",
-   "titre": "Readiness Environmental and Social Review Summary (ESRS) - Pakistan Bold Reforms for Investment-Driven Growth and Employment Program - P517511",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226021577716",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-22T05:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "28ccb834bb7e",
-   "cat": "geopolitique",
-   "titre": "Liban : un risque « réel » de vide sécuritaire à l'approche du départ des Casques bleus",
-   "resume": "Le risque d'un vide sécuritaire au Liban après le retrait des Casques bleus « est réel », a déclaré lundi le chef des opérations de paix de l'ONU, alors que le mandat de la Force intérimaire des Nations Unies au Liban (FINUL) expire à la fin du mois.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160051",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-21T12:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "7ff05f6c948f",
-   "cat": "geopolitique",
-   "titre": "Déclaration du président Costa sur l'adoption de la loi MATCH par le Congrès des États-Unis",
-   "resume": "Le président du Conseil européen, António Costa, a fait une déclaration à la suite de l'adoption de la loi MATCH par le Congrès des États-Unis, le 21 décembre 2026.",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-21T21:49:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "d5a9895d13a6",
-   "cat": "geopolitique",
-   "titre": "Le Conseil de sécurité recommande la nomination de Catherine Pollard au poste de Secrétaire générale par intérim de l’ONU",
-   "resume": "Le Conseil de sécurité des Nations Unies a adopté lundi une résolution recommandant à l’Assemblée générale de nommer Catherine Pollard au poste de Secrétaire générale par intérim des Nations Unies, alors que le processus de sélection du successeur d’António Guterres se poursuit.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160050",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-21T12:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "58f689f37427",
-   "cat": "geopolitique",
-   "titre": "Soudan du Sud : la famine aux portes de trois comtés de Jonglei",
-   "resume": "Au Soudan du Sud, la famine menace trois comtés de l'État de Jonglei d'ici à mars 2027. Face à une crise alimentaire aggravée par les conflits, les déplacements de population et l'effondrement des moyens de subsistance, les agences de l'ONU réclament une mobilisation immédiate. Sans aide d'urgence, ",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160048",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-21T12:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "8e423d3b87eb",
-   "cat": "geopolitique",
-   "titre": "Bien plus qu'un jeu, le basketball ouvre de nouveaux horizons aux jeunes",
-   "resume": "Des rues de Brooklyn aux terrains du monde entier, le basketball offre aux jeunes un sentiment d’appartenance, de la confiance en soi et des perspectives d’avenir. À l’occasion de la Journée mondiale du basketball, les Nations Unies et la Fédération internationale de basketball (FIBA) unissent leurs",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160049",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-21T12:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "226f04547a1d",
-   "cat": "geopolitique",
-   "titre": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
-   "resume": "Au Soudan, les combats s'étendent à l'État du Nil Bleu, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l'Éthiopie voisine s'accentuent. Le Conseil de sécurité s'est réuni lundi, alors que les efforts visant à obtenir un cessez-le-feu restent au point mort et q",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-21T12:00:00+00:00",
-   "lot": "2026-12-22"
-  },
-  {
-   "id": "ade1e143e8a3",
-   "cat": "geopolitique",
-   "titre": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
-   "resume": "Des centres de santé pillés et incendiés, des soignants en fuite, des malades d'Ebola introuvables : dans l'est de la République démocratique du Congo (RDC), la violence armée nourrit l'épidémie. Une dizaine de jours après avoir appelé le Conseil de sécurité de l'ONU à soutenir une trêve d'au moins ",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160046",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-20T12:00:00+00:00",
-   "lot": "2026-12-22"
-  },
   {
    "id": "9e684ad762c4",
    "cat": "sante",
@@ -1801,59 +1513,239 @@
    "type_source": "entreprise",
    "publie": "2026-12-29T08:56:57+00:00",
    "lot": "2026-12-29"
+  },
+  {
+   "id": "2a30c61ad740",
+   "cat": "sante",
+   "titre": "QuickStats: Percentage of Adults Aged ≥18 Years with Any Difficulty Seeing Even When Wearing Glasses or Contact Lenses, by Age Group - United States, 2025",
+   "resume": "This report describes the percentage of adults with vision difficulties.",
+   "limite": 0,
+   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767393",
+   "source": "CDC - MMWR",
+   "type_source": "institution",
+   "publie": "2026-12-29T18:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "7b3a26b0b61e",
+   "cat": "sante",
+   "titre": "Institut Imagine and Pasteur Titre TBC",
+   "resume": "Marco Colonna CCIB, Massachusetts General Hospital & the Broad Institute, Harvard Medical School Invited by Yasmine Belkaid (joint Immunoloy and Neurosciences) ABSTRACT TBC",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/event/institut-imagine-and-pasteur-titre-tbc/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-29T13:20:03+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "646c4973ee33",
+   "cat": "sante",
+   "titre": "Emergency Department Visits Related to Anxiety and Depression - United States, 2022-2025",
+   "resume": "This report describes proportions of anxiety-related and depression-related ED visits during January 2022-December 2025.",
+   "limite": 0,
+   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767392",
+   "source": "CDC - MMWR",
+   "type_source": "institution",
+   "publie": "2026-12-29T18:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "fe1878818c9a",
+   "cat": "sante",
+   "titre": "Designing and translating new biomaterials for advanced therapeutics and ultrasensitivebiosensing",
+   "resume": "Prof. Molly Stevens Biomedical Engineering and Biophysics, University of Oxford, UK Invited by Paola Arimondo Abstract “ This talk will highlight recent advances in engineering bio interfaces in nanomaterials for therapeutic delivery and ultrasensitive […]",
+   "limite": 0,
+   "lien": "https://research.pasteur.fr/en/event/designing-and-translating-new-biomaterials-for-advanced-therapeutics-and-ultrasensitivebiosensing/",
+   "source": "Institut pasteur",
+   "type_source": "institution",
+   "publie": "2026-12-29T13:09:55+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "f2d61a8d85d2",
+   "cat": "sante",
+   "titre": "Injuries and Deaths Related to Pedal Bicycles, Electric Bicycles, and Electric Scooters - Washington, 2020-2025",
+   "resume": "This report describes an analysis of trends in e-scooter-related and bike-related deaths and injuries.",
+   "limite": 0,
+   "lien": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767391",
+   "source": "CDC - MMWR",
+   "type_source": "institution",
+   "publie": "2026-12-29T18:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "7f1f5a60d006",
+   "cat": "economie",
+   "titre": "Official Documents- Amendment No. 2 to the GPE Grant Agreement for Grant TF0B0846.pdf",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010125191591417",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "5194f770ea4a",
+   "cat": "economie",
+   "titre": "Official Documents- Loan Agreement for Loan 9619-BR.pdf",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010125194536043",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "29adad54cc69",
+   "cat": "economie",
+   "titre": "Official Documents- Amendment  No. 1 to the GRPBA Grant Agreement for Grant TF0B3026.pdf",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010125183538911",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "a5985fd294ec",
+   "cat": "economie",
+   "titre": "Official Documents- Disbursement and Financial Information Letter for Additional Financing for TF0C6881 and TF0C6868.pdf",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010125183017477",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "e06c0edf8f8a",
+   "cat": "geopolitique",
+   "titre": "En Afrique, le trafic de drogue devient une menace pour les Etats",
+   "resume": "Dans une déclaration adoptée lundi, le Conseil de sécurité s’est alarmé de l’emprise croissante des réseaux criminels liés au trafic de drogue sur le continent africain, en particulier en Afrique de l’Ouest et au Sahel. Du financement des groupes armés à la corruption des institutions, l’ONU redoute",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160085",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-29T12:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "1da8ae10f7ec",
+   "cat": "geopolitique",
+   "titre": "Moyen-Orient : faute de financements, des millions de personnes privées de soins",
+   "resume": "De l’Afghanistan au Soudan, en passant par la Syrie et le Yémen, le manque de financements humanitaires fragilise les systèmes de santé et menace directement des vies dans la région de la Méditerranée orientale. À l’approche de 2027, l’Organisation mondiale de la Santé (OMS) alerte sur la fermeture ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160084",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-29T12:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "e7d6db6446b2",
+   "cat": "geopolitique",
+   "titre": "Produits forestiers : le commerce mondial se stabilise, les équilibres régionaux évoluent",
+   "resume": "489 milliards de dollars : c'est la valeur du commerce mondial du bois, de la pâte à papier et des produits papetiers en 2025. Après la forte baisse de 2023 et une légère reprise en 2024, les échanges se stabilisent, avec une hausse de 0,3 %. Mais derrière cette stabilité se dessinent d'importants c",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160080",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-29T12:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "2b641162941b",
+   "cat": "geopolitique",
+   "titre": "Frappes contre Cuba : Washington se défend devant le Conseil de sécurité",
+   "resume": "Au lendemain de l’attaque américaine contre Cuba, les représentants des deux pays se sont livrés à une virulente passe d’armes mardi, au Conseil de sécurité de l’ONU. Alors que Washington justifie son intervention au nom de sa sécurité nationale, La Havane affiche sa détermination à se défendre. La ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160078",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-29T12:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "f6092974ce43",
+   "cat": "geopolitique",
+   "titre": "Haïti : sans relèvement, pas de paix durable",
+   "resume": "La paix ne pourra être durable en Haïti sans sécurité, mais aussi sans services publics, emplois et perspectives pour la population. C’est le message porté par la Vice-Secrétaire générale des Nations Unies, Amina J. Mohammed, à l’issue d’une visite de trois jours dans ce pays des Caraïbes, plongé da",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160079",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-29T12:00:00+00:00",
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "858bcd748a86",
+   "cat": "jobs",
+   "titre": "2026-18209 - Assistant administratif - relation donateurs H/F/X",
+   "resume": "Métier : Pilotage/Technicien Supérieur administratif (Pilotage) Type de contrat : Contrat à durée déterminée Description du poste : L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Paris (15è arrondiss",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18209&idOrigine=502&LCID=1036&offerReference=2026-18209",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-30T00:02:33+00:00",
+   "lot": "2026-12-30"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-24"
+   "derniere_activite": "2026-12-30"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-29"
+   "derniere_activite": "2026-12-30"
   }
  },
  "sources_silencieuses": [
