@@ -1,259 +1,7 @@
 {
- "maj": "2026-12-30T11:34:11.171851+00:00",
- "lot": "2026-12-30",
+ "maj": "2026-12-31T11:56:17.293152+00:00",
+ "lot": "2026-12-31",
  "articles": [
-  {
-   "id": "9e684ad762c4",
-   "cat": "sante",
-   "titre": "Department of Parasites and Insect Vectors Seminar : Sara Silva Pereira “The vascular frontier: How African trypanosomes interact with their host’s vasculature”",
-   "resume": "Abstract : African trypanosomes are traditionally viewed as extracellular parasites circulating in the bloodstream. However, growing evidence suggests that their interactions with the vascular endothelium play a critical role for parasite survival, tissue distribution […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/event/department-of-parasites-and-insect-vectors-seminar-sara-silva-pereira-the-vascular-frontier-how-african-trypanosomes-interact-with-their-hosts-vasculature/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-22T15:24:23+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "214824fa9f1c",
-   "cat": "sante",
-   "titre": "Décision n° 2026.0264/DC/SEM du 17 décembre 2026 du collège de la Haute Autorité de santé portant refus d’accès précoce de la spécialité PYRUKYND (mitapivat)",
-   "resume": "Autorisation d’accès précoce refusée à la spécialité PYRUKYND (mitapivat) dans l'indication « traitement du déficit en pyruvate kinase (déficit en PK) chez les patients adultes ».",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4644793/fr/decision-n-2026-0264/dc/sem-du-17-decembre-2026-du-college-de-la-haute-autorite-de-sante-portant-refus-d-acces-precoce-de-la-specialite-pyrukynd-mitapivat",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-22T08:40:42+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "81d878f2a456",
-   "cat": "economie",
-   "titre": "Partnerska Inicjatywa Miast : Zrównoważony Rozwój Polskich Miast w Zakresie Dostępności Mieszkań, Efektywności Energetycznej i Kompaktowości - 2024 - 2026",
-   "resume": "Partnerska Inicjatywa Miast (PIM) to flagowy projekt Ministerstwa Funduszy i Polityki Regionalnej (MFiPR), którego celem jest wspieranie zrównoważonego rozwoju miejskiego. PIM przyczynia się do realizacji celów Krajowej Polityki Miejskiej 2030 (KPM 2030). Trzecia edycja projektu została zrealizowana",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226164039700",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "90b47fb1abba",
-   "cat": "economie",
-   "titre": "Tuvalu - TV: Telecoms   ICT Development Project",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226211020620",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "45308c579a45",
-   "cat": "economie",
-   "titre": "Serbia - EUROPE AND CENTRAL ASIA- P174251- Serbia Local Infrastructure and Institutional Development Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226224019746",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "30546e411ff4",
-   "cat": "economie",
-   "titre": "Bhutan - SOUTH ASIA- P181278- Accelerating Transport and Trade Connectivity in Eastern South Asia Phase 2 - Bhutan Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226230027232",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "ba0bd214670f",
-   "cat": "economie",
-   "titre": "Micronesia, Federated States of - EAST ASIA AND PACIFIC- P518944- Digital Federated States of Micronesia 2 - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122226234517434",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "d8583e6f21c5",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - RIGHTS: Inclusion Accessibility and Opportunities for Persons with Disabilities in Tamil Nadu - P176404",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326003515893",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "7f1c12e1dc92",
-   "cat": "economie",
-   "titre": "China Economic Update : Bridging Divides, Building Demand",
-   "resume": "China’s growth picked up in the third quarter, supported by strong exports, particularly of technology-intensive products, while domestic demand remained subdued. However, the macroeconomic policy mix has been less supportive than economic conditions warrant, with fiscal tightening and financial-sec",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099536312232620699",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "d3075e29ee31",
-   "cat": "economie",
-   "titre": "North Macedonia - EUROPE AND CENTRAL ASIA- P518411- North Macedonia Building Resilient, Integrated, Digitally-Enabled Hospital and Long-Term Care Services Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326041542595",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "85ca6c829a83",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Second Ethiopia Urban Water Supply and Sanitation Project - P156433 - Sequence No : 21",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326021519956",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "c6a2afa7fe60",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Learning Environment – Foundation of Quality Education - P177475 - Sequence No : 8",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326030520871",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "dad06ce77f5f",
-   "cat": "economie",
-   "titre": "Indonesia - EAST ASIA AND PACIFIC- P173671- Indonesia: National Urban Flood Resilience Project (NUFReP) - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326031539727",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "1a8faa082873",
-   "cat": "economie",
-   "titre": "Georgia - EUROPE AND CENTRAL ASIA- P513957- Trans-Caspian Transport Corridor - Georgia Accessibility and Transport Enhancement Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326042042882",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-23T05:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "04674581e92d",
-   "cat": "geopolitique",
-   "titre": "Catherine Pollard : une carrière dans les coulisses des Nations Unies",
-   "resume": "Catherine Pollard, haute fonctionnaire de l'ONU forte de plusieurs décennies d'expérience au sein de l'Organisation, a été recommandée par le Conseil de sécurité au poste de Secrétaire générale des Nations Unies par intérim. Si l'Assemblée générale la nomme, elle deviendra la première femme à dirige",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160056",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-22T12:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "a94b4b18fd00",
-   "cat": "geopolitique",
-   "titre": "Yemen: EU 27 statement on the humanitarian situation",
-   "resume": "The EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access. The EU condemns the siege and demands its immediate lift, unimpeded aid delivery, release of 70 detained aid workers, and compliance with internati",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-22T18:35:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "85baaa115376",
-   "cat": "geopolitique",
-   "titre": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
-   "resume": "Les attaques incessantes contraignent des centaines de milliers d’enfants à travers l’Ukraine à passer une part toujours plus importante de leur enfance sous terre, a alerté mardi le Fonds des Nations Unies pour l’enfance (UNICEF).",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160052",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-22T12:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "290f5b8a1a61",
-   "cat": "geopolitique",
-   "titre": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
-   "resume": "La situation s’aggrave et les besoins augmentent fortement à Gaza et en Cisjordanie, deux territoires ravagés par la guerre, a averti mardi à Genève Ramiz Alakbarov, coordinateur spécial par intérim de l’ONU pour le processus de paix au Moyen-Orient, lors du lancement d’un plan de réponse aux besoin",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160054",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-22T12:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "6e475c72acb8",
-   "cat": "geopolitique",
-   "titre": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027",
-   "resume": "L’actuel épisode El Niño record approche de son pic et devrait rester « très intense » de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météorologique de l’ONU. Mais ses effets sur le climat mondial devraient se prolonge",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160053",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-22T12:00:00+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "c909dbb4d976",
-   "cat": "jobs",
-   "titre": "2026-18430 - Coordinateur de projet scientifique H/F/X",
-   "resume": "Métier : Biologiste/Cadre médical (Biologiste) Type de contrat : Contrat à durée indéterminée Description du poste : L'Institut Pasteur est l'un des 8 instituts qui constituent l'EURL-PH-RESVIR, consortium des Laboratoires de Référence en Santé Publique de l'UE pour les Virus Respiratoires. En tant ",
-   "limite": 0,
-   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18430&idOrigine=502&LCID=1036&offerReference=2026-18430",
-   "source": "Pasteur ingé",
-   "type_source": "entreprise",
-   "publie": "2026-12-23T07:01:17+00:00",
-   "lot": "2026-12-23"
-  },
-  {
-   "id": "86ed54efc101",
-   "cat": "jobs",
-   "titre": "EU Health Economics & Value Strategy Expert",
-   "resume": "EU. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016, Aidoc has raised over $500 million a",
-   "limite": 0,
-   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5054466101",
-   "source": "Aidoc",
-   "type_source": "entreprise",
-   "publie": "2026-12-22T12:42:20-05:00",
-   "lot": "2026-12-23"
-  },
   {
    "id": "12b093d5cac0",
    "cat": "sante",
@@ -1693,59 +1441,455 @@
    "type_source": "entreprise",
    "publie": "2026-12-30T00:02:33+00:00",
    "lot": "2026-12-30"
+  },
+  {
+   "id": "0bfff830476a",
+   "cat": "sante",
+   "titre": "Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2525-2537, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511031?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "62f6c57a33ba",
+   "cat": "sante",
+   "titre": "Décision n° 2026.0228/DC/SEM du 3 décembre 2026 du collège de la Haute Autorité de santé portant refus d’accès précoce de la spécialité JOENJA (léniolisib)",
+   "resume": "Autorisation d’accès précoce refusée à la spécialité JOENJA (léniolisib) dans l’indication « traitement du syndrome de la phosphoïnositide 3 kinase delta activée (APDS, pour l’anglais activated phosphoinositide 3 kinase delta syndrome) chez les adultes et les adolescents à partir de 12 ans pesant 45",
+   "limite": 0,
+   "lien": "https://www.has-sante.fr/jcms/p_4645802/fr/decision-n-2026-0228/dc/sem-du-3-decembre-2026-du-college-de-la-haute-autorite-de-sante-portant-refus-d-acces-precoce-de-la-specialite-joenja-leniolisib",
+   "source": "HAS bulletin officiel",
+   "type_source": "organisation",
+   "publie": "2026-12-30T15:31:36+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "7ef8962cb9ce",
+   "cat": "sante",
+   "titre": "Pericarditis",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2554-2569, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMra2604654?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "5652a5fea3e4",
+   "cat": "sante",
+   "titre": "Outbreak of Severe Methemoglobinemia during Maritime Migration",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2593-2594, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2613411?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "609d97d2be49",
+   "cat": "sante",
+   "titre": "Esophageal Cancer",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2594-2596, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2613553?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "6c95003cd4cb",
+   "cat": "sante",
+   "titre": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2588-2591, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2613881?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "3a28d098269a",
+   "cat": "sante",
+   "titre": "Giredestrant plus Everolimus in Advanced Breast Cancer",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2591-2592, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2614033?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "77e88b6fe7b2",
+   "cat": "sante",
+   "titre": "Harnessing the Potential of CPR to Save Lives — The RACE to Respond",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2583-2584, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMe2614337?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "fcfaa4b36998",
+   "cat": "sante",
+   "titre": "Copper Deficiency Mimicking Myelodysplastic Neoplasm",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2570-2570, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMicm2609831?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "2f3fd51d9b45",
+   "cat": "sante",
+   "titre": "Amlodipine-Induced Gingival Overgrowth",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMicm2611994?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "6eeb501f3a09",
+   "cat": "sante",
+   "titre": "Case 37-2026: A 66-Year-Old Woman with Fever, Headache, and Altered Mental Status",
+   "resume": "New England Journal of Medicine, Volume 395, Issue 25, Page 2571-2579, December 2026.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMcpc2603189?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:01+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "97373e5b8868",
+   "cat": "sante",
+   "titre": "Medicare and Multicancer Screening Tests — Coverage before Proof?",
+   "resume": "New England Journal of Medicine, Ahead of Print.",
+   "limite": 0,
+   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMp2613930?af=R&rss=currentIssue",
+   "source": "NEJM",
+   "type_source": "revue",
+   "publie": "2026-12-30T10:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "4598c2f103cd",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Burkina Faso Contingent Emergency Response Project (CERP) - P509526 - Sequence No : 2",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026215023395",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "b69841fbd987",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - CAR Accelerating Results in Education - P502128 - Sequence No : 6",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026214536782",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "b033b425009b",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Burundi Colline Climate Resilience Project - P180864 - Sequence No : 4",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026192555437",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "378557fa6a1f",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - RESILAND CA+ Program: Uzbekistan Resilient Landscapes Restoration Project - P174135 - Sequence No : 9",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099122926201096642",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "b5d8fcce99ed",
+   "cat": "economie",
+   "titre": "Moldova - EUROPE AND CENTRAL ASIA- P500560- Sustainable Transition through Energy Efficiency in Moldova Project (STEEM) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026065038305",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "499c6c38b233",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Kinshasa Urban Transformation and Jobs Program - P512210 - Sequence No : 2",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026091531133",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "3384714a4c34",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Dakar Bus Rapid Transit Pilot Project - P156186",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026095021847",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "f8bc65ea2b06",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - CAR - Emergency Infrastructure and Connectivity Recovery Project - P176450 - Sequence No : 10",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026090010296",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "4cde1e6f637d",
+   "cat": "economie",
+   "titre": "Disclosable Restructuring Paper - Guinea Commercial Agriculture Development Project - P164184",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026123015236",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "52de08f46e4b",
+   "cat": "economie",
+   "titre": "Eastern and Southern Africa - EASTERN AND SOUTHERN AFRICA- P163399- East Africa Skills for Transformation and Regional Integration Project (EASTRIP) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026045534116",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "57fa81ef66b9",
+   "cat": "economie",
+   "titre": "Maldives - SOUTH ASIA- P179242- Transforming Fisheries Sector Management in South-West Indian Ocean Region and Maldives Project (TransFORM, SWIOFish5) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026074077460",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "a20447c5f7bb",
+   "cat": "economie",
+   "titre": "China - EAST ASIA AND PACIFIC- P162178- China Food Safety Improvement Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123026113031824",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-30T05:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "7c2e821d942e",
+   "cat": "geopolitique",
+   "titre": "António Guterres quitte l’ONU sans renoncer à son combat pour la paix",
+   "resume": "Après une décennie à la tête des Nations Unies, António Guterres a quitté mercredi le siège de l’organisation, à New York, sous les applaudissements de ses collaborateurs. Des camps de réfugiés aux grandes enceintes diplomatiques, cet infatigable défenseur du multilatéralisme aura consacré plus de 2",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160092",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-30T12:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "7224c0de8bf6",
+   "cat": "geopolitique",
+   "titre": "Au Liban, le rideau tombe sur un demi-siècle de présence des Casques bleus",
+   "resume": "Déployée depuis 1978, la Force intérimaire des Nations Unies au Liban (FINUL) arrive officiellement au terme de son mandat, jeudi 31 décembre. Ses 7 500 Casques bleus disposent désormais d’un an pour quitter le pays, alors que les hostilités entre Israël et le Hezbollah font craindre un vide sécurit",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160090",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-30T12:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "2d8c0f930add",
+   "cat": "geopolitique",
+   "titre": "Yémen : Guterres exige la libération immédiate des humanitaires et employés de l’ONU détenus par les Houthis",
+   "resume": "Avant de quitter ses fonctions de Secrétaire général de l’ONU, António Guterres a lancé un nouvel appel aux rebelles houthistes au Yémen pour obtenir la libération immédiate et sans condition des employés des Nations Unies et des organisations humanitaires détenus arbitrairement.",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160089",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-30T12:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "b462584f86be",
+   "cat": "geopolitique",
+   "titre": "RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts",
+   "resume": "La République démocratique du Congo (RDC) continue de faire face à une épidémie d’Ebola d’une ampleur exceptionnelle. Au total, 14 196 cas confirmés et 7 184 décès ont été recensés dans huit provinces et 70 zones de santé. Parmi les personnes touchées figurent également 297 professionnels de premièr",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160087",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-30T12:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "65f7d0c771e9",
+   "cat": "geopolitique",
+   "titre": "En Thaïlande, le calvaire de 240 migrants retenus en captivité",
+   "resume": "Il aura fallu que deux ressortissants bangladais parviennent à échapper à leurs ravisseurs présumés et à gagner la côte à la nage pour que soit découverte l’ampleur du drame.",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160088",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-30T12:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "67b6070633a9",
+   "cat": "geopolitique",
+   "titre": "RDC : six ménages sur dix peinent à se nourrir, les enfants durement touchés",
+   "resume": "En République démocratique du Congo (RDC), 62 % des ménages sont confrontés à l'insécurité alimentaire, dont 11 % sous une forme sévère, selon une enquête du Programme alimentaire mondial (PAM) et des autorités congolaises. Les enfants et les populations déracinées paient un lourd tribut à cette cri",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160086",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-30T12:00:00+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "ee68fda4de13",
+   "cat": "jobs",
+   "titre": "2026-18458 - Ingénieur de recherche plateforme protéomique H/F/X",
+   "resume": "Métier : Autres domaines Ingénierie de la recherche/Ingénieur de recherche Type de contrat : Contrat à durée déterminée Description du poste : 🔬 L'Institut Pasteur conduit des recherches biomédicales de pointe et avant-gardistes depuis plus de 130 ans. Sur notre campus de 5 hectares en plein Paris (",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18458&idOrigine=502&LCID=1036&offerReference=2026-18458",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-31T09:46:11+00:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "48294a6a9be8",
+   "cat": "jobs",
+   "titre": "Strategic Finance Business Partner",
+   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
+   "limite": 0,
+   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5090997101",
+   "source": "Aidoc",
+   "type_source": "entreprise",
+   "publie": "2026-12-31T04:12:54-05:00",
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "16097cb1abe3",
+   "cat": "jobs",
+   "titre": "2026-18350 - Chef de projet de recherche clinique (H/F/X)",
+   "resume": "Métier : Chef de proj. rech. clinique/Cadre de recherche clinique (Chef de proj. rech. clinique) Type de contrat : Contrat à durée déterminée Description du poste : Le Pôle de Recherche Clinique (PCRC) de l'Institut Pasteur, est une structure d'appui de la Direction Médicale, qui accompagne la reche",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18350&idOrigine=502&LCID=1036&offerReference=2026-18350",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2026-12-30T23:12:39+00:00",
+   "lot": "2026-12-31"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-30"
+   "derniere_activite": "2026-12-31"
   }
  },
  "sources_silencieuses": [
