@@ -1,319 +1,7 @@
 {
- "maj": "2026-12-31T11:56:17.293152+00:00",
- "lot": "2026-12-31",
+ "maj": "2027-01-01T12:11:13.295743+00:00",
+ "lot": "2027-01-01",
  "articles": [
-  {
-   "id": "12b093d5cac0",
-   "cat": "sante",
-   "titre": "Ebola Virus Vaccine Eliciting Bundibugyo Virus Cross-Neutralizing Antibodies",
-   "resume": "New England Journal of Medicine, Ahead of Print.",
-   "limite": 0,
-   "lien": "https://www.nejm.org/doi/full/10.1056/NEJMc2611345?af=R&rss=currentIssue",
-   "source": "NEJM",
-   "type_source": "revue",
-   "publie": "2026-12-23T10:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "bc30f3f01f0a",
-   "cat": "sante",
-   "titre": "Etude des biomarqueurs protéomiques pour le diagnostic précoce et le pronostic des infections fongiques invasives chez les patients de réanimation (DEFI-BURN)",
-   "resume": "Sorry, this entry is only available in FR.",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/project/etude-des-biomarqueurs-proteomiques-pour-le-diagnostic-precoce-et-le-pronostic-des-infections-fongiques-invasives-chez-les-patients-de-reanimation-defi-burn/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-23T16:28:29+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "e2829cd1d135",
-   "cat": "sante",
-   "titre": "Décision n° 2026.0265/DC/SEM du 17 décembre 2026 du collège de la Haute Autorité de santé portant refus d’accès précoce de la spécialité RYTELO (imételstat)",
-   "resume": "Autorisation d’accès précoce refusée à la spécialité RYTELO (imételstat) dans l’indication « En monothérapie pour le traitement des patients adultes qui présentent une anémie dépendante de la transfusion en raison de syndromes myélodysplasiques (SMD) à risque très faible, faible ou intermédiaire san",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4645063/fr/decision-n-2026-0265/dc/sem-du-17-decembre-2026-du-college-de-la-haute-autorite-de-sante-portant-refus-d-acces-precoce-de-la-specialite-rytelo-imetelstat",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-23T13:44:10+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "6465da9606f2",
-   "cat": "sante",
-   "titre": "Décision n° 2026.0266/DC/SEM du 17 décembre 2026 du collège de la Haute Autorité de santé portant renouvellement de l’autorisation d’accès précoce de la spécialité ZIIHERA (zanidatamab)",
-   "resume": "Autorisation d’accès précoce renouvelée à la spécialité ZIIHERA (zanidatamab) dans l'indication « traitement des adultes atteints d’un cancer des voies biliaires HER2-positif IHC3+ non résécable, localement avancé ou métastatique, après au moins une précédente ligne de traitement systémique pour la ",
-   "limite": 0,
-   "lien": "https://www.has-sante.fr/jcms/p_4645037/fr/decision-n-2026-0266/dc/sem-du-17-decembre-2026-du-college-de-la-haute-autorite-de-sante-portant-renouvellement-de-l-autorisation-d-acces-precoce-de-la-specialite-ziihera-zanidatamab",
-   "source": "HAS bulletin officiel",
-   "type_source": "organisation",
-   "publie": "2026-12-23T13:10:33+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "a936c6afd891",
-   "cat": "economie",
-   "titre": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "resume": "",
-   "limite": 0,
-   "lien": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-   "source": "BCE - communiqués",
-   "type_source": "institution",
-   "publie": "2026-12-24T07:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "4ea466c4e5ab",
-   "cat": "economie",
-   "titre": "Dominican Republic - LATIN AMERICA AND CARIBBEAN- P180163- Dominican Republic Emergency Response and Resilience Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326210522947",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "ee246f019011",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - National Energy Access Transformation Project - P173194 - Sequence No : 4",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326211531108",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "5a7f72b8c0a1",
-   "cat": "economie",
-   "titre": "Kenya - EASTERN AND SOUTHERN AFRICA- P179381- Kenya Jobs and Economic Transformation (KJET) Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326235030403",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "b0a2f228fe83",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Liberia: Rural Economic Transformation Project - P175263 - Sequence No : 14",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426004521525",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "fc7613365ad1",
-   "cat": "economie",
-   "titre": "Disclosable Restructuring Paper - Second Ho Chi Minh City Environmental Sanitation Project - P127978",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426020013803",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "6712f564e0a7",
-   "cat": "economie",
-   "titre": "Nigeria - Reforms for Economic Stabilization to Enable Transformation (RESET) Development Policy Financing Project",
-   "resume": "Ratings of the Nigeria Reforms for Economic Stabilization to Enable Transformation (RESET) DPF for Nigeria were as follows: overall outcome was moderately satisfactory, relevance of prior actions was satisfactory, achievement of objectives (efficacy) was moderately satisfactory, and Bank performance",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426024071444",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "91ef51f6c25c",
-   "cat": "economie",
-   "titre": "Initial Environmental and Social Review Summary (ESRS) - Promoting Responsible Investment for Strategic Minerals in Bolivia - P520643",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326190537507",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "cf21f7e3108f",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Program to Support the Strengthening of the National Health System - P180349 - Sequence No : 6",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326202019488",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "d2f179da4e98",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Program to Support the Strengthening of the National Health System - P180349 - Sequence No : 6",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326202518613",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "12d48762b97d",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - National Energy Access Transformation Project - P173194 - Sequence No : 4",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326211530439",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "0ba11df91c10",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - RETRADE-SA MPA Phase 1: Zambia - Tanzania Interconnector Project - P507033 - Sequence No : 4",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122326221023375",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-24T05:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "91a9fc8b3166",
-   "cat": "geopolitique",
-   "titre": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
-   "resume": "La haute responsable Catherine Pollard devient la première femme à prendre les rênes des Nations Unies, après avoir été nommée mercredi Secrétaire générale par intérim pour une période de deux mois, à compter du 1er janvier 2027.",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-23T12:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "78e33deb7ce0",
-   "cat": "geopolitique",
-   "titre": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
-   "resume": "Statement by the President of the European Council, the President of the European Commission, the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland and the Prime Minister of the United ",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-24T07:55:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "1bb5e70387e7",
-   "cat": "geopolitique",
-   "titre": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
-   "resume": "Alors que plus de 39 000 personnes ont fui depuis la fin novembre les violences à Carrefour, en périphérie de la capitale haïtienne Port-au-Prince, des milliers d’autres restent piégées, privées d’eau potable, de nourriture et de soins. L’ONU et ses partenaires humanitaires ont lancé, mercredi, un a",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160061",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-23T12:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "8ed9e91fd1e3",
-   "cat": "geopolitique",
-   "titre": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays en ce qui concerne des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie",
-   "resume": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2774 du Conseil du 14 décembre 2026 modifiant la décision (PESC) 2024/2643 concernant des mesures restrictives eu égard aux activités déstabilisatrices mené",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-23T11:58:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "9ef2740804b2",
-   "cat": "geopolitique",
-   "titre": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
-   "resume": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à c",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-23T12:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "0b49776b131a",
-   "cat": "geopolitique",
-   "titre": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays concernant des mesures restrictives contre les cyberattaques qui menacent l'Union ou ses États membres",
-   "resume": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2747 du Conseil du 14 décembre 2026 modifiant la décision (PESC) 2019/797 concernant des mesures restrictives contre les cyberattaques qui menacent l'Union ",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-23T11:53:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "fe2bc67edb99",
-   "cat": "geopolitique",
-   "titre": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
-   "resume": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de per",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-23T12:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "b99b787487c0",
-   "cat": "geopolitique",
-   "titre": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays en ce qui concerne des mesures restrictives en raison de la situation en République démocratique du Congo",
-   "resume": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2729 du Conseil du 10 décembre 2026 mettant en œuvre la décision 2010/788/PESC concernant des mesures restrictives en raison de la situation en République d",
-   "limite": 0,
-   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
-   "source": "Conseil de l'UE",
-   "type_source": "organisation",
-   "publie": "2026-12-23T11:46:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "8fc6d468320a",
-   "cat": "geopolitique",
-   "titre": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
-   "resume": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le vir",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-23T12:00:00+00:00",
-   "lot": "2026-12-24"
-  },
-  {
-   "id": "872b6a01bf61",
-   "cat": "geopolitique",
-   "titre": "Soudan : dans l’État du Nil Bleu, près de 380 000 personnes contraintes de fuir",
-   "resume": "Au Darfour, dans le Kordofan et dans l’État du Nil Bleu, les combats continuent de faire fuir les populations et coupent des communautés entières d'un accès à l'aide. Depuis le début de l’année, l’escalade des violences dans le seul État du Nil Bleu, dans le sud-est du pays, a provoqué le déplacemen",
-   "limite": 0,
-   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160057",
-   "source": "ONU Info",
-   "type_source": "organisation",
-   "publie": "2026-12-23T12:00:00+00:00",
-   "lot": "2026-12-24"
-  },
   {
    "id": "8d20bec59c0b",
    "cat": "sante",
@@ -1837,59 +1525,443 @@
    "type_source": "entreprise",
    "publie": "2026-12-30T23:12:39+00:00",
    "lot": "2026-12-31"
+  },
+  {
+   "id": "7dcf0574e623",
+   "cat": "sante",
+   "titre": "[Editorial] Cybersecurity: a dimension of patient safety",
+   "resume": "Nearly one in seven cyber incidents globally in 2026 targeted the health sector—spanning hospitals to health insurance—according to the European Repository of Cyber Incidents. More than half of incidents have been aimed at health-related critical infrastructure including water and energy. The increa",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "922b649f0471",
+   "cat": "sante",
+   "titre": "[World Report] Medical neutrality declaration lacked health worker input",
+   "resume": "Civil society organisations have criticised the development of the Declaration on Preserving Humanity in War for omitting health workers from consultation. Saleyha Ahsan reports.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02640-1/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "330efc1a7ce8",
+   "cat": "sante",
+   "titre": "[World Report] HIV in Zambia: lenacapavir roll-out slows amid shortages",
+   "resume": "Lenacapavir has been hailed as a game-changer in HIV prevention. Health workers hope that the arrival of generic versions in Zambia will help overcome shortages. Kat Lay reports from Lusaka.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02641-3/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "3066b3efe6ba",
+   "cat": "sante",
+   "titre": "[World Report] Embrace: boosting mental health care in Lebanon",
+   "resume": "Mental health issues in Lebanon have risen, driven by conflict and economic stagnation. Mobile clinics are bringing care to those who need it most. Amelie David reports from Beirut.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02642-5/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "4b5a53c95a02",
+   "cat": "sante",
+   "titre": "[Perspectives] Anil Lalwani: an accidental visionary",
+   "resume": "“After flying for over 18 hours from Delhi to New York, we drove to Lansing, Michigan”, Anil Lalwani reminisces. “We had driven 9 hours, and about an hour before we reached our destination, there was an exit for Delhi. I asked my father, ‘If Delhi is so close…why did I have to fly in an aeroplane an",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02600-0/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "727375523eed",
+   "cat": "sante",
+   "titre": "[Perspectives] Dynamic learning for public health",
+   "resume": "Into the crowded field of public health textbooks comes a new entry, Understanding Public Health: Clear Thinking for Effective Action, by Julio Frenk, Claire Chaumont, and Suerie Moon, three seasoned scholar–practitioners and respected experts in public health and global health whose careers straddl",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02601-2/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "6e5a470a1547",
+   "cat": "sante",
+   "titre": "[Perspectives] Narrative medicine and its intersubjective aims",
+   "resume": "There has been an explosion of health-care training projects that use the narrative medicine workshop format since the discipline of narrative medicine was established at Columbia University, New York, NY, USA, in the early 2000s. Participants study a text or image (called the third object), discuss",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02602-4/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "62c5289cb1f7",
+   "cat": "sante",
+   "titre": "[Obituary] Death",
+   "resume": "Death has died after a long illness and millennia of healing, levelling, and inspiring.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02603-6/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "72d14b98c8ca",
+   "cat": "sante",
+   "titre": "[Correspondence] Lula's next term: will Brazil make LGBTQ+ lives safer?",
+   "resume": "Lula's re-election in October, 2026, presents a test for his next term: whether Brazil can turn LGBTQ+ rights into demonstrable protection from violence.1",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02501-8/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "c73cad311632",
+   "cat": "sante",
+   "titre": "[Correspondence] AI and the clinical research workforce",
+   "resume": "In November, 2026, Anthropic CEO Dario Amodei predicted that advances in AI would turn “cancer, Alzheimer's, heart disease, and mental illness” into “relics of the past” within a decade.1 Predictions such as his have become central to the idealist case for accelerating AI development—as have suggest",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02502-X/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "c7eda081c554",
+   "cat": "sante",
+   "titre": "[Correspondence] The hepatitis B paradox: rising deaths despite an effective vaccine",
+   "resume": "WHO warns that the world is off track to eliminate viral hepatitis as a public health threat by 2030. Paradoxically, an effective hepatitis B vaccine has been available for more than four decades, yet deaths from hepatitis B virus (HBV)-related cirrhosis and liver cancer rose by an estimated 17% bet",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02370-6/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "642ef2f6336d",
+   "cat": "sante",
+   "titre": "[Correspondence] Clinical assessment of autism spectrum disorder",
+   "resume": "Mary Doherty and colleagues1 discuss an important topic that encompasses political, historical, and clinical issues surrounding autism spectrum disorder (ASD). Although we may or may not agree with some of their arguments, as psychiatrists, we believe that several points require clarification.",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02453-0/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "b76b4b628035",
+   "cat": "economie",
+   "titre": "Eastern and Southern Africa - EASTERN AND SOUTHERN AFRICA- P178566- Food Systems Resilience Program for Eastern and Southern Africa - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127051515357",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "ad5827107abd",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Boost Primary Student Learning - P169380 - Sequence No : 11",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127052041222",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "e9d4acb3e9f9",
+   "cat": "economie",
+   "titre": "Zambia - EASTERN AND SOUTHERN AFRICA- P180337- Green, Resilient and Transformational Tourism Development Project (GREAT-TDP) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127051540155",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "77b60caba65b",
+   "cat": "economie",
+   "titre": "Morocco - MID EAST,NORTH AFRICA,AFG,PAK- P500402- Morocco Sustainable Oasis Ecosystems Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126060531800",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "a87f0aeee69e",
+   "cat": "economie",
+   "titre": "Cameroon - WESTERN AND CENTRAL AFRICA- P175846- Local Governance and Resilient Communities Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126041538771",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "bf8d365fa931",
+   "cat": "economie",
+   "titre": "Turkiye - EUROPE AND CENTRAL ASIA- P161915- Sustainable Cities Project 2 - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126083540978",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "e62ef9d070f4",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Southern Niger Connectivity and Integration Project - P179770 - Sequence No : 4",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126134021269",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "6a97dfcef9a8",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Tocantins Productive Resilient and Inclusive Development Project  - P509041 - Sequence No : 2",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126073512889",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "b2d55051cb71",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Advancing Employment and Equality in Energy Project - P513676 - Sequence No : 1",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126181027030",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "3d2e25f2e7f3",
+   "cat": "economie",
+   "titre": "Romania - EUROPE AND CENTRAL ASIA- P166302- Strengthening Disaster Risk Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126033540238",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "dbc3d4ddd8d2",
+   "cat": "economie",
+   "titre": "Cameroon - WESTERN AND CENTRAL AFRICA- P175846- Local Governance and Resilient Communities Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126041548952",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "45191d1df2e8",
+   "cat": "economie",
+   "titre": "East Asia and Pacific - EAST ASIA AND PACIFIC- P508537- Accelerating Trade Facilitation In The Pacific - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126092011707",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "1a297c75c9fe",
+   "cat": "geopolitique",
+   "titre": "Soudan : l’escalade des combats fait craindre une contagion régionale",
+   "resume": "L’intensification des combats dans l’est du Soudan, notamment dans l’État du Gedaref et le long de la frontière avec l’Éthiopie, fait craindre une extension régionale du conflit. Alors que des milliers de personnes ont déjà fui les violences, le chef des droits de l’homme de l’ONU, Volker Türk, appe",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160098",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-31T12:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "1c13ab29166b",
+   "cat": "geopolitique",
+   "titre": "Agriculture à Gaza : premiers signes d’une reprise sur des terres ravagées",
+   "resume": "Dans la bande de Gaza, des agriculteurs recommencent à cultiver malgré l'ampleur des destructions causées par le conflit. Une évaluation des Nations Unies recense 221 hectares mis ou remis en culture. Un sursaut fragile, alors que seuls 3,2 % des terres agricoles sont disponibles pour la culture et ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160093",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-31T12:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "fd17756aec26",
+   "cat": "geopolitique",
+   "titre": "Ukraine : l’ONU appelle à respecter la trêve du Nouvel An",
+   "resume": "À l’occasion de la trêve du Nouvel An entrée en vigueur dans la nuit de mercredi à jeudi, le chef des droits de l’homme de l’ONU, Volker Türk, a appelé la Russie et l’Ukraine à respecter pleinement le cessez-le-feu afin d’offrir un répit indispensable aux populations civiles, durement éprouvées par ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160097",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-31T12:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "45c0b505f92f",
+   "cat": "geopolitique",
+   "titre": "Gaza et Cisjordanie : les violences et les morts se poursuivent malgré le cessez-le-feu",
+   "resume": "Depuis octobre 2023, 75.000 Palestiniens ont été tués dans la bande de Gaza, dont plus de 1.800 depuis l’entrée en vigueur du cessez-le-feu en octobre 2025. En Cisjordanie, les attaques de colons, souvent menées avec le soutien ou la participation des forces israéliennes, continuent de faire des vic",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160096",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-31T12:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "4d7bd098ceda",
+   "cat": "geopolitique",
+   "titre": "L’ONU adopte un budget 2027 de 3,39 milliards de dollars, en baisse",
+   "resume": "Dans un contexte de contraintes financières persistantes et de réformes visant à rationaliser le fonctionnement de l’Organisation, l’Assemblée générale des Nations Unies a adopté jeudi soir un budget de 3,39 milliards de dollars pour 2027, en nette baisse par rapport à l’exercice précédent. Ce compr",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160095",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-31T12:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "ad17a65fa1ac",
+   "cat": "geopolitique",
+   "titre": "Réfugiés et migrants : moins d'arrivées, mais davantage de morts sur plusieurs routes en mer",
+   "resume": "Chaque semaine cette année, près de 90 réfugiés et migrants ont perdu la vie ou ont disparu sur les routes maritimes. Au moins 4.400 personnes au total. Malgré le recul des arrivées par la mer, le bilan humain s'alourdit sur plusieurs routes, alerte le Haut-Commissariat des Nations Unies pour les ré",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2026/12/1160094",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2026-12-31T12:00:00+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "db750a275d05",
+   "cat": "jobs",
+   "titre": "2026-18208 - Responsable dons et mécénat - H/F/X",
+   "resume": "Métier : Communication/Cadre administratif confirmé (Communication) Type de contrat : Contrat à durée déterminée Description du poste : L'Institut-Hospitalo-Universitaire reConnect a été créé en 2024. Il est le premier pôle d'excellence européen dédiés aux troubles de l'audition et de la parole. Il ",
+   "limite": 0,
+   "lien": "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18208&idOrigine=502&LCID=1036&offerReference=2026-18208",
+   "source": "Pasteur ingé",
+   "type_source": "entreprise",
+   "publie": "2027-01-01T00:01:55+00:00",
+   "lot": "2027-01-01"
+  },
+  {
+   "id": "4b713d956d6d",
+   "cat": "jobs",
+   "titre": "Senior Engineering Manager",
+   "resume": "Tel Aviv-Yafo, Tel Aviv District, Israel. About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016",
+   "limite": 0,
+   "lien": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5091216101",
+   "source": "Aidoc",
+   "type_source": "entreprise",
+   "publie": "2026-12-31T11:17:15-05:00",
+   "lot": "2027-01-01"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "The Lancet": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "NEJM": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "ONU Info": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "Nature Medicine": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "Institut pasteur": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "INSEE": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "OCDE": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "Aidoc": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "HAS guides": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "HAS DM": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2026-12-31"
+   "derniere_activite": "2027-01-01"
   }
  },
  "sources_silencieuses": [
