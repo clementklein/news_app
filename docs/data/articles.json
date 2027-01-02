@@ -1,163 +1,7 @@
 {
- "maj": "2027-01-01T12:11:13.295743+00:00",
- "lot": "2027-01-01",
+ "maj": "2027-01-02T11:05:37.335837+00:00",
+ "lot": "2027-01-02",
  "articles": [
-  {
-   "id": "8d20bec59c0b",
-   "cat": "sante",
-   "titre": "Innovation Seminar: Startup Breakfast with Dr.Solange CORRIOL-ROHOU and Dr.François MEYER",
-   "resume": "The next Startup Breakfast will be held on Thursday, January 26, 2027, at 9.00 am in rooms 432-433, Institut Imagine (28 rue du Docteur Roux, Paris) The theme is “Regulatory Challenge and Market Access: […]",
-   "limite": 0,
-   "lien": "https://research.pasteur.fr/en/event/innovation-seminar-startup-breakfast-with-dr-solange-corriol-rohou-and-dr-francois-meyer/",
-   "source": "Institut pasteur",
-   "type_source": "institution",
-   "publie": "2026-12-24T15:29:31+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "a8fc6737d998",
-   "cat": "economie",
-   "titre": "Madagascar - EASTERN AND SOUTHERN AFRICA- P174477- Madagascar National Water Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122526025573353",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "63d537d10944",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Cambodia: Solid Waste and Plastic Management Improvement Project - P170976 - Sequence No : 8",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426232572779",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "961480067d3c",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - RESILAND Mali Landscape Restoration Project - P177041 - Sequence No : 8",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426224533376",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "cce1a4cd2aba",
-   "cat": "economie",
-   "titre": "Initial Environmental and Social Review Summary (ESRS) - Digital Republic of the Marshall Islands 2 - P520528",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122526041516680",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "2edc5f48c4e7",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - China HCFC Phaseout Project Stage II - P156397 - Sequence No : 16",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122526025069404",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "bb076abb21e4",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Improving Public Expenditure Accountability and Tax Administration in North Macedonia (IMPACT) - P513182 - Sequence No : 1",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426195535583",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "654835e2dc0b",
-   "cat": "economie",
-   "titre": "Turkiye - EUROPE AND CENTRAL ASIA- P180781- T?rkiye Preparedness for Public Health Emergencies Project - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122526022030466",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "240514efcbe7",
-   "cat": "economie",
-   "titre": "Initial Project Information Document (PID) - Digital Republic of the Marshall Islands 2 - P520528",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122526041510950",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "66be533f4377",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Angola - Electricity Sector Improvement and Access Project - P166805 - Sequence No : 12",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426221025953",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "3a66b2cc8df4",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Angola - Electricity Sector Improvement and Access Project - P166805 - Sequence No : 12",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426221051407",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "14acf361fb54",
-   "cat": "economie",
-   "titre": "Disclosable Version of the ISR - Paraiba Improving Water Resources Management and Services Provision - P165683 - Sequence No : 16",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122426211535179",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
-  {
-   "id": "b51348bc406f",
-   "cat": "economie",
-   "titre": "Uzbekistan - EUROPE AND CENTRAL ASIA- P181602- Uzbekistan Education System Capacity Building (SCB) Project  - Procurement Plan",
-   "resume": "",
-   "limite": 0,
-   "lien": "http://documents.worldbank.org/curated/en/099122526040529374",
-   "source": "Banque mondiale - rapports",
-   "type_source": "organisation",
-   "publie": "2026-12-25T05:00:00+00:00",
-   "lot": "2026-12-25"
-  },
   {
    "id": "3c8f4cb24b86",
    "cat": "economie",
@@ -1909,59 +1753,323 @@
    "type_source": "entreprise",
    "publie": "2026-12-31T11:17:15-05:00",
    "lot": "2027-01-01"
+  },
+  {
+   "id": "1460d998253d",
+   "cat": "sante",
+   "titre": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
+   "resume": "Vallerie V McLaughlin and colleagues report that ralinepag reduced first clinical worsening by 55% (hazard ratio [HR] 0·45, 95% CI 0·33–0·62).1 However, this should not imply an equivalent reduction in severe outcomes. First events occurred in 64 of 350 participants in the ralinepag group versus 121",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02000-3/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "033005e78aa3",
+   "cat": "sante",
+   "titre": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES – Authors' reply",
+   "resume": "We thank Gujie Wu and colleagues for their interest in the ralinepag ADVANCE OUTCOMES study and for the opportunity to clarify design considerations related to the primary composite endpoint of time to first adjudicated clinical worsening event.1",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02503-1/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "3feb33a4558a",
+   "cat": "sante",
+   "titre": "[Correspondence] Defining the precedent for bladder–kidney transplantation",
+   "resume": "We congratulate Nima Nassiri and Inderbir S Gill on their landmark report of combined bladder–kidney transplantation with an independently vascularised composite bladder allograft (VCBA).1 Their achievement represents an important advance in genitourinary transplantation. However, their description ",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01911-2/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "0949466464e5",
+   "cat": "sante",
+   "titre": "[Correspondence] Defining the precedent for bladder–kidney transplantation – Authors' reply",
+   "resume": "We thank Javier González and Gaetano Ciancio for highlighting the historical experience of donor bladder segments in conjunction with en bloc kidney transplantation.1 We recognise these important contributions and have previously acknowledged the described bladder patch technique in our preclinical ",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02290-7/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "4a7f3fd5e889",
+   "cat": "sante",
+   "titre": "[Department of Error] Department of Error",
+   "resume": "Ziegler A-G, Achenbach P, Weiß A, et al. Efficacy of once-daily, high-dose, oral insulin immunotherapy in children genetically at risk for type 1 diabetes (POInT): a European, randomised, placebo-controlled, primary prevention trial. Lancet 2025; 406: 2564–76—In this Article, the first sentence of t",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02604-8/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "14163ae0c637",
+   "cat": "sante",
+   "titre": "[Department of Error] Department of Error",
+   "resume": "Catto JWF, Thomson R M, Griffith DM, et al. A global men's health epidemiology within an intersectional framework. Lancet 2026; 408: 1881–98—In this Series paper, the third sentence of the fourth paragraph of panel 3 should have read “As there is a 17-fold difference between older men and the most c",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02605-X/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "4b69a3b639cf",
+   "cat": "sante",
+   "titre": "[Department of Error] Department of Error",
+   "resume": "Domínguez-Rodríguez S, Tagarro A, Moraleda C, et al. Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial. Lancet 2026; 408: 2109–24—In this Article, ",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02606-1/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "8e7f9f60c942",
+   "cat": "sante",
+   "titre": "[Review] Management of lipid disorders",
+   "resume": "Extensive clinical evidence supports lowering LDL cholesterol and other atherogenic apolipoprotein B-containing lipoproteins to reduce the risk of heart attack (myocardial infarction) and stroke. Guidelines worldwide recommend lipid-lowering therapy as a key component of cardiovascular prevention. H",
+   "limite": 0,
+   "lien": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01670-3/fulltext?rss=yes",
+   "source": "The Lancet",
+   "type_source": "revue",
+   "publie": "2027-01-02T00:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "5c040aa4293c",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Ecuador: Diesel subsidy reform crediting program - P515157 - Sequence No : 1",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127202021299",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-02T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "377e6de32f8d",
+   "cat": "economie",
+   "titre": "Maldives - SOUTH ASIA- P179242- Transforming Fisheries Sector Management in South-West Indian Ocean Region and Maldives Project (TransFORM, SWIOFish5) - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127214515443",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-02T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "a41657ce5c7a",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Nigeria for Women Program Scale Up Project - P179447 - Sequence No : 6",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127091011631",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "ca6af464c255",
+   "cat": "economie",
+   "titre": "South Sudan - EASTERN AND SOUTHERN AFRICA- P177093- Enhancing Community Resilience and Local Governance Project Phase II - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127112010274",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "e262923a4fbc",
+   "cat": "economie",
+   "titre": "Disclosable Version of the ISR - Ethiopia: Climate Resilient Irrigation for Sustainable Production (CRISP) - P508364 - Sequence No : 2",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127093529425",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "be9408c119c7",
+   "cat": "economie",
+   "titre": "Sri Lanka - SOUTH ASIA- P166865- Sri Lanka Integrated Watershed and Water Resources Management Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099010127053055331",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2027-01-01T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "216681b86951",
+   "cat": "economie",
+   "titre": "Electric Mobility as a Productive Load for Mini Grids: Case Studies from Ethiopia, Kenya, and Nigeria",
+   "resume": "The report is intended for mini grid developers and investors, governments and regulators, electric mobility (E-Mobility) companies exploring opportunities in rural and peri-urban areas, and development partner practitioners considering electric vehicle (EV) demand as a productive use of electricity",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126030536627",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "8ca17eb42e20",
+   "cat": "economie",
+   "titre": "India - SOUTH ASIA- P179749- Uttarakhand Disaster Preparedness and Resilience Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126040541128",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "886c7d35e2d1",
+   "cat": "economie",
+   "titre": "Ecuador - LATIN AMERICA AND CARIBBEAN- P180361- Ecuador Inclusive and Resilient Housing and Urban Development Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126132529157",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "a9bce35b8601",
+   "cat": "economie",
+   "titre": "Guyana - LATIN AMERICA AND CARIBBEAN- P508693- Guyana One Health Project - Procurement Plan",
+   "resume": "",
+   "limite": 0,
+   "lien": "http://documents.worldbank.org/curated/en/099123126135045809",
+   "source": "Banque mondiale - rapports",
+   "type_source": "organisation",
+   "publie": "2026-12-31T05:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "77b589e07f9b",
+   "cat": "geopolitique",
+   "titre": "RDC : l’ONU salue une trêve humanitaire d’un mois, cruciale face à Ebola",
+   "resume": "Les Nations Unies se félicitent de l’accord conclu entre le gouvernement de la République démocratique du Congo (RDC) et le Front pour la refondation de la nation (FRN) sur une trêve humanitaire d’un mois dans l’est du pays, en proie aux violences et à une épidémie meurtrière d’Ebola. L’ONU appelle ",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2027/01/1160099",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2027-01-01T12:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "c95f5fd4e190",
+   "cat": "geopolitique",
+   "titre": "Statement by President Costa and President von der Leyen on the situation in the Middle East",
+   "resume": "Statement by President Costa and President von der Leyen on the situation in the Middle East, 2 January 2027.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2027/01/02/statement-by-president-costa-and-president-von-der-leyen-on-the-situation-in-the-middle-east/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2027-01-02T10:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "f17468cce99e",
+   "cat": "geopolitique",
+   "titre": "« Deepfakes » : quand prouver la vérité devient plus difficile que de créer un mensonge",
+   "resume": "Une écolière dont une photo à caractère sexuel a été fabriquée sans son consentement. Des parents confrontés à une vidéo montrant leur fille enlevée, alors que l’enlèvement n’a jamais eu lieu. Un ministre des Affaires étrangères auquel on prête des propos qu’il n’a jamais tenus. Bienvenue dans l’ère",
+   "limite": 0,
+   "lien": "https://news.un.org/feed/view/fr/story/2027/01/1160081",
+   "source": "ONU Info",
+   "type_source": "organisation",
+   "publie": "2027-01-01T12:00:00+00:00",
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "2c074e4772e6",
+   "cat": "geopolitique",
+   "titre": "Weekly schedule of President António Costa",
+   "resume": "Weekly schedule of President António Costa, 4-10 January 2027.",
+   "limite": 0,
+   "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/",
+   "source": "Conseil de l'UE",
+   "type_source": "organisation",
+   "publie": "2027-01-01T15:00:00+00:00",
+   "lot": "2027-01-02"
   }
  ],
  "etat_sources": {
   "OMS": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "The Lancet": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "NEJM": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "CDC - MMWR": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "BCE - communiqués": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "ONU Info": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "Conseil de l'UE": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "Nature Medicine": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "Institut pasteur": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "INSEE": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "OCDE": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "Banque mondiale - rapports": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "Aidoc": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "Pasteur ingé": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "HAS guides": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "HAS DM": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   },
   "HAS bulletin officiel": {
-   "derniere_activite": "2027-01-01"
+   "derniere_activite": "2027-01-02"
   }
  },
  "sources_silencieuses": [
